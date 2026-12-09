@@ -114,3 +114,20 @@ Alternativa sem geração para C-01 a C-03: banco licenciado do Magnific (Freepi
 6. H-07, H-09, D-08.
 
 Volume estimado: cerca de 14 stills com 2 a 4 variações cada e 3 clipes de 5 s com 2 tentativas cada. Custo em créditos a simular antes de aprovar o lote.
+
+## Grupo V03 · assets claros (proposta, nenhum gerado)
+
+Direção: luz natural, fundo claro, fotografia editorial, baixa saturação, escala humana, pouco processamento aparente. Ferramenta proposta: Seedream 5.5 ou Nano Banana 2.1 no Magnific; custo simulado antes de cada lote. **Nada disso substitui foto real**: onde houver registro real da MPS ou da Gávea, ele tem prioridade.
+
+| ID | Destino | Conteúdo | Observação |
+|---|---|---|---|
+| V3-S1 | Serviço 01 | Thruster azimutal suspenso em oficina clara, técnico de costas em escala | Hoje: ilustração técnica |
+| V3-S2 | Serviço 02 | Cabeçote em bancada, luz de janela, ferramentas de medição | idem |
+| V3-S3 | Serviço 03 | Rotor de turbocompressor em máquina de balanceamento | idem |
+| V3-S4 | Serviço 04 | Painel elétrico aberto, mão com luva e multímetro, sem marcas | idem |
+| V3-S5 | Serviço 05 | Pátio de shorebase de dia, contêineres, guindaste, embarcação de apoio ao fundo | idem |
+| V3-S6 | Serviço 06 | Mesa de planejamento com desenho técnico e relatório fotográfico, sem texto legível | idem |
+| V3-I1 a I3 | Indústrias | Versões diurnas de marine, offshore e power generation | Hoje: imagens do entardecer de 08/12 |
+| V3-P1 | Product explorer e IMES | Packshots claros das famílias sem foto | Só com foto real da peça como base; nunca peça inventada |
+
+Estimativa: 9 imagens × 2 variações × 65 créditos ≈ 1.170 créditos. Simular antes.

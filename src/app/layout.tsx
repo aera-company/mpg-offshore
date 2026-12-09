@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Barlow_Condensed, Inter, IBM_Plex_Mono } from "next/font/google";
+import { Barlow_Condensed, Geist, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvider";
 import { AppStateProvider } from "@/lib/app-state";
@@ -11,7 +11,9 @@ const display = Barlow_Condensed({
   subsets: ["latin"],
   weight: ["500", "600"],
 });
-const text = Inter({ variable: "--font-text", subsets: ["latin"] });
+// V03: Geist (grotesca contemporânea) para títulos e texto; Barlow Condensed
+// fica só na hero e no fechamento.
+const text = Geist({ variable: "--font-text", subsets: ["latin"] });
 const mono = IBM_Plex_Mono({
   variable: "--font-mono",
   subsets: ["latin"],

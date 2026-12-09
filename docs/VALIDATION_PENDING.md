@@ -68,15 +68,30 @@ Regra até resolver: os números aparecem sempre como "MPI institutional figures
 ## Produção
 | # | Pendência | Prio |
 |---|---|---|
-| 37 | Aprovar gasto de créditos Magnific para o lote H-03 (custo simulado antes) | A |
+| 37 | ~~Aprovar gasto para o H-03~~ Feito em 08/12 | – |
 | 38 | Recarregar Higgsfield ou seguir só com Magnific (recomendado) | A |
-| 39 | Confirmar se Seedream está disponível no Magnific ou ficar com Nano Banana 2.1 | A |
+| 39 | ~~Seedream no Magnific~~ Confirmado em 09/12: Seedream 5.5 disponível | – |
 | 40 | Hero final: frame-sequence fotorreal, tempo real refinado ou híbrido (recomendado) | A |
 | 41 | Domínio, conta Vercel e repositório | C |
 | 42 | Inteligência YUMA citada no briefing: não existe na pasta. Enviar ou desconsiderar | A |
 
-## Decisões que só o Tiago, o Leo ou a MPG podem tomar agora
-1. A direção da Hero V01 está aprovada para seguir?
-2. Pode gastar créditos no primeiro still fotorreal (H-03)?
-3. Logo e redação da JV.
-4. Taxonomia final das famílias.
+## V03 · novas pendências (09/12/2026)
+| # | Pendência | Por que importa | Como está na V03 | Prio |
+|---|---|---|---|---|
+| 43 | **Relação entre MPI (catálogo, Sharjah) e MPS (sócia da JV)**. São a mesma empresa, grupo, parceiras ou fornecedora? | Todo o catálogo, os números de estoque e as fichas são da MPI. A JV é com a MPS | Tratadas como entidades distintas; números da MPI em bloco separado e rotulado | A |
+| 44 | Escopo comercial efetivo da MPG para cada um dos seis serviços | A apresentação descreve capacidades da MPS e da Gávea | "Capability of" + nota "escopo confirmado na solicitação" | A |
+| 45 | Cases: empresa executora de cada um (MPS, Gávea, MPG?) | A apresentação não diz | "Executado por: a confirmar" | A |
+| 46 | Cases: autorização dos clientes para citar nome e escopo | Clientes citados na p.3 da apresentação | Só na prévia privada; fora da produção | A |
+| 47 | Fotos originais dos cases e dos serviços | As imagens da apresentação são processadas e de origem incerta | Nenhuma usada; serviços com ilustração técnica | A |
+| 48 | Fabricantes do painel "Clientes" da p.3 (MaK, MAN, Wärtsilä etc.) | Fabricante não é cliente | Separados como "equipamentos referenciados" | B |
+| 49 | Logos ilegíveis nos painéis das p.2 e p.3 | Não nomeados | Fora do site | C |
+| 50 | Confirmar a linha do tempo da MPS (2010 a 2019) e o "15+ anos" | Fonte única | Exibido com fonte | B |
+| 51 | Capacidades do Gávea Group (terminais, shorebase etc.): locais, escopo e nome comercial | Só a lista da p.4 | Lista literal | B |
+| 52 | ~~Nomes de clientes no repositório público~~ Resolvido em 09/12: dados só locais (`docs-private/`, `.env.local`) | – | – | – |
+| 53 | Imagens das indústrias são do entardecer; o brief pede fotografia diurna e documental | Coerência com a direção clara | Mantidas com legenda de conceito | B |
+
+## Decisões que só o Tiago, o Leo ou a MPG podem tomar agora (V03)
+1. A direção clara da V03 está aprovada?
+2. Relação MPI × MPS (item 43).
+3. Autorização dos clientes para a seção de cases ir ao ar (item 46).
+4. Gastar créditos nos assets claros da V03 (ver `ASSET_PLAN.md`, grupo V03).

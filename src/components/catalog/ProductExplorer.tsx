@@ -27,6 +27,7 @@ import {
 } from "@/lib/catalog";
 import { COPY } from "@/content/copy";
 import { useApp } from "@/lib/app-state";
+import { Eyebrow } from "@/components/sections/parts";
 import { ProductDetail } from "@/components/catalog/ProductDetail";
 
 type View = "engine" | "family";
@@ -159,10 +160,7 @@ export function ProductExplorer() {
         {/* cabeçalho editorial */}
         <div className="grid gap-8 md:grid-cols-12 md:items-end">
           <div className="md:col-span-7">
-            <p data-reveal className="label flex items-center gap-3 text-[#5b6672]">
-              <span className="inline-block h-px w-10 bg-electric" />
-              {t.ex.label}
-            </p>
+            <Eyebrow n={t.ex.label.split(" · ")[0]}>{t.ex.label.split(" · ")[1]}</Eyebrow>
             <h2 data-reveal id="explorer-title" className="display mt-6 text-[clamp(44px,6.4vw,112px)] text-black">
               {t.ex.title[0]}
               <br />

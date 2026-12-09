@@ -5,15 +5,18 @@ import { DiagnosticsCompare } from "@/components/sections/DiagnosticsCompare";
 import {
   Closing,
   CriticalOperations,
+  EngineeringInAction,
   GlobalCapabilities,
   Industries,
+  IntegratedServices,
   PrecisionInMotion,
   SiteFooter,
-  TechnicalServices,
+  TwoForces,
 } from "@/components/sections/Chapters";
 
-// Landing completa (V01): dez seções na ordem da arquitetura narrativa.
-// Capítulos de história em escuro, ferramentas (03, 06, 09) em claro.
+// V03 · doze capítulos. Escuro só nos momentos de cinema (01, 04, 12);
+// o resto é claro: ice, branco e mineral, com azul como acento funcional.
+// 08 (cases) só aparece na prévia privada (NEXT_PUBLIC_PRIVATE_PREVIEW=1).
 export default function Home() {
   return (
     <main>
@@ -22,7 +25,9 @@ export default function Home() {
       <ProductExplorer />
       <PrecisionInMotion />
       <DiagnosticsCompare />
-      <TechnicalServices />
+      <IntegratedServices />
+      <TwoForces />
+      <EngineeringInAction />
       <GlobalCapabilities />
       <Industries />
       <RfqBuilder />

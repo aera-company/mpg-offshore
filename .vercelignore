@@ -4,3 +4,6 @@
 /content
 /scripts
 /intelligence
+
+# nunca subir variáveis locais (a prévia privada liga os cases)
+.env*

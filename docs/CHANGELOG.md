@@ -309,3 +309,63 @@ Antes das três mudanças o scroll da hero tinha um quadro de 633 ms no desktop 
 - Navegador embutido: as onze seções presentes, 112 linhas no Explorer, nenhuma imagem quebrada, sem erros no console.
 - Medição no ar (4G lento e CPU 4× simulados): LCP 1,59 s, CLS 0,0003, hero a 60 fps.
 - Não verificado no ar: celular real, Safari, troca de idioma e fluxo do RFQ (conferidos só em local).
+
+## 2026-12-09 · V03, Creative evolution & strategic repositioning
+
+Brief V03 do Tiago. Sem gasto de crédito. Sem push e sem deploy.
+
+### Controle de versão
+- Tag `v02` no commit publicado (`83e10c5`), referência antes das mudanças estruturais.
+- Trabalho no branch `v03`, só local.
+
+### P0 · estratégia e fontes
+- Novo `docs/V03_STRATEGY.md`: mapa de entidades (MPG, Gávea Group, MPS, MPI), matriz de atribuição, uso página a página do `Mpg_gavea_.pdf`, política dos cases e ferramentas disponíveis.
+- MPS e MPI tratadas como empresas distintas. Números da MPI em bloco próprio e rotulado.
+- `VALIDATION_PENDING.md` ganhou os itens 43 a 53.
+
+### P1 · design system claro
+- Tokens novos (ice, mineral, mist, graphite, engineering blue). Escuro só em hero, Precision in motion e fechamento.
+- Geist no lugar de Inter; títulos em caixa normal. Condensado em caixa alta só na hero e no fechamento.
+- Botões em caixa normal; header vira barra clara com o logo colorido depois da hero.
+- `DESIGN_SYSTEM.md` com a seção V03 no topo.
+
+### P2 a P6 · seções
+| Seção | O que mudou |
+|---|---|
+| 02 Built for critical operations | Novo posicionamento: "Engineering expertise. Operational strength.", três territórios (peças, engenharia, logística e suporte) |
+| 05 Engine performance | Passou para superfície clara, fotos IMES em placas brancas |
+| 06 Integrated engineering services | Novo showcase em abas: seis pilares, ilustração técnica que se desenha, destaques, escopo técnico completo expansível, "Capability of" (MPS, Gávea ou MPG), CTA que abre a solicitação de serviço já preenchida |
+| 07 Two forces. One operation. | Nova seção: listas da Gávea e da MPS convergindo em linhas para a MPG, animadas no scroll |
+| 08 Engineering in action | Nova seção com base própria (`cases.ts`): 3 destaques + índice + clientes e fabricantes separados. **Só na prévia privada** |
+| 09 Experience & capabilities | Reconstruída no claro: 15+ anos e linha do tempo da MPS, experiência em equipamentos, bloco MPI separado |
+| 10 Industries | Composição editorial alternada, cada mercado ligado aos serviços (abre a aba certa) |
+| 11 Request a solution | Duas jornadas: cotação (lista preservada) e serviço (categoria, ativo, equipamento, necessidade, localização, urgência, contato). JSON removido da interface; revisão em lista legível |
+| 12 Closing | Três CTAs: Explore products, Request a service, Talk to a specialist |
+| Rodapé | Claro, com logo colorido, colunas, aviso e idioma |
+
+Preservados: hero e seu funcionamento, Precision in motion, Product Explorer (catálogo, filtros, busca, detalhe), imagens reais já associadas, lista de consulta, EN/PT, rastreabilidade.
+
+### Arquivos
+- Novos: `src/components/sections/parts.tsx`, `Precision.tsx` (separado de `Chapters.tsx` sem mudar comportamento), `Schematics.tsx`, `src/content/cases.ts`, `.env.local` (fora do Git).
+- Reescritos: `src/content/chapters.ts`, `src/components/sections/Chapters.tsx`, `src/components/catalog/RfqBuilder.tsx`, `src/app/page.tsx`.
+- Alterados: `globals.css`, `layout.tsx`, `CinematicHero.tsx` (só tipografia e header), `DiagnosticsCompare.tsx` (cores), `ProductExplorer.tsx` (rótulo), `.vercelignore` (`.env*`).
+
+### Verificação
+- `tsc` ok; `eslint` sem erros novos (os 2 antigos da base continuam).
+- Build público (`NEXT_PUBLIC_PRIVATE_PREVIEW=0`): passou; nomes de clientes ausentes do HTML e do JavaScript.
+- Medição do build público (Chrome headless, 4G lento e CPU 4×): LCP 1,07 a 1,13 s no desktop e 1,08 s no celular, CLS 0, hero a 60 fps. A primeira rodada a frio deu 2,0 s e um quadro de 350 ms; as seguintes não repetiram.
+- Navegador embutido: 13 âncoras na ordem, desktop 1440×900 e celular 375×812, EN e PT, sem scroll horizontal, sem erros no console. Jornada de serviço aberta já preenchida a partir de um serviço.
+- Não verificado: Safari, aparelhos reais, leitor de tela, cópia para a área de transferência nas duas jornadas, navegação por teclado nas abas além das setas.
+
+### Limites honestos
+- As ilustrações técnicas dos serviços são desenho de linha genérico. Funcionam como placa editorial, mas não substituem fotografia; a de propulsão é a mais simples.
+- As imagens das indústrias continuam escuras (entardecer). O brief pede diurnas: proposta no `ASSET_PLAN.md`, grupo V03.
+- A seção 08 existe só na prévia local. Na produção a página pula do 07 para o 09.
+
+## 2026-12-09 · Publicação da V03
+
+- Ordem do Tiago: atualizar Git e Vercel.
+- Antes do envio, os nomes de clientes saíram de tudo que é versionado: `src/content/cases.ts` agora só tem a estrutura; os dados entram pela variável local `NEXT_PUBLIC_PRIVATE_CASES` (`.env.local`), gerada de `MPG/docs-private/cases.private.json`. Docs reescritos sem nomes; a captura da seção de cases foi para `docs-private/`.
+- O commit local anterior da V03 (que tinha os nomes) foi substituído antes do push. Nada com nomes foi enviado.
+- Conferido: build público sem nenhum nome de cliente no HTML nem no JavaScript; prévia local ainda mostra os cases.
+- Enviado ao `main` de `aera-company/mpg-offshore` com a tag `v02`. A Vercel publica pelo push.

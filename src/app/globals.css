@@ -5,23 +5,30 @@
    Ver docs/DESIGN_SYSTEM.md na raiz do projeto.
    ============================================================ */
 :root {
-  --black: #080c10; /* Industrial Black */
-  --navy: #061324; /* Deep Navy */
-  --marine: #092c56; /* Marine Blue */
-  --electric: #247bc1; /* Electric Blue: acento e CTA */
-  --electric-hi: #4aa3ea; /* traço técnico sobre fundo escuro */
+  /* V03 · light-first. Proporção-alvo: 45% ice, 25% mineral, 20% graphite, 10% blue */
+  --black: #0b131d; /* Deep Graphite: capítulos cinematográficos */
+  --navy: #0e1a28;
+  --marine: #12355f;
+  --electric: #175bc4; /* Engineering Blue: acento funcional */
+  --electric-hi: #5b9bf0; /* azul sobre fundo escuro */
   --titanium: #a4adb7;
-  --ice: #f3f5f7;
+  --ice: #f5f6f7; /* Ice White: base da página */
+  --mineral: #dde1e5; /* Mineral Grey: planos e placas */
+  --mist: #eceef1; /* entre ice e mineral */
+  --ink: #0b131d; /* texto principal no claro */
+  --ink-2: #3b4652; /* texto secundário no claro */
+  --ink-3: #5d6874; /* rótulos no claro */
   --warm: #ff8a3a; /* só como luz nas imagens, nunca em UI */
 
   --background: var(--black);
   --foreground: var(--ice);
-  --muted: #7f8a96;
+  --muted: #8592a0;
   --accent: var(--electric);
-  --accent-soft: rgba(36, 123, 193, 0.16);
-  --line: rgba(243, 245, 247, 0.14);
-  --line-strong: rgba(243, 245, 247, 0.28);
-  --card-bg: rgba(8, 12, 16, 0.55);
+  --accent-soft: rgba(23, 91, 196, 0.12);
+  --line: rgba(245, 246, 247, 0.14);
+  --line-strong: rgba(245, 246, 247, 0.28);
+  --rule: rgba(11, 19, 29, 0.12); /* linhas no claro */
+  --card-bg: rgba(11, 19, 29, 0.55);
   --card-border: rgba(255, 255, 255, 0.08);
   --hud-line: rgba(255, 255, 255, 0.1);
 
@@ -41,6 +48,12 @@
   --color-electric-hi: var(--electric-hi);
   --color-titanium: var(--titanium);
   --color-ice: var(--ice);
+  --color-mineral: var(--mineral);
+  --color-mist: var(--mist);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-rule: var(--rule);
   --color-line: var(--line);
   --font-sans: var(--font-text);
   --font-display: var(--font-display);
@@ -81,7 +94,16 @@ button,
 /* Classes próprias ficam fora de layer e vencem utilitários Tailwind:
    breakpoints (hidden, md:flex) vão sempre num wrapper sem estas classes. */
 /* ---------- tipografia ---------- */
+/* V03: títulos editoriais em Geist, caixa normal, tracking negativo. */
 .display {
+  font-family: var(--font-text), system-ui, sans-serif;
+  font-weight: 500;
+  text-transform: none;
+  line-height: 0.98;
+  letter-spacing: -0.042em;
+}
+/* Condensado em caixa alta: só hero e fechamento (os dois momentos de cinema). */
+.display-x {
   font-family: var(--font-display), "Arial Narrow", sans-serif;
   font-weight: 600;
   text-transform: uppercase;
@@ -101,13 +123,14 @@ button,
 .cta {
   display: inline-flex;
   align-items: center;
-  gap: 14px;
-  height: 52px;
+  gap: 12px;
+  height: 50px;
   padding: 0 22px;
-  font-family: var(--font-mono), ui-monospace, monospace;
-  font-size: 12px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  border-radius: 3px;
+  font-family: var(--font-text), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.005em;
   white-space: nowrap;
   transition:
     background-color 0.25s ease,
@@ -119,8 +142,7 @@ button,
   color: #fff;
 }
 .cta-primary:hover {
-  background: var(--ice);
-  color: var(--black);
+  background: #0f4aa6;
 }
 .cta-ghost {
   border: 1px solid var(--line-strong);
@@ -505,11 +527,11 @@ button,
   width: 100%;
   min-height: 44px;
   padding: 10px 12px;
-  border: 1px solid rgba(8, 12, 16, 0.25);
+  border: 1px solid rgba(11, 19, 29, 0.18);
   background: #fff;
   font-size: 15px;
-  color: var(--black);
-  border-radius: 0;
+  color: var(--ink);
+  border-radius: 3px;
 }
 .field input:focus,
 .field textarea:focus {
@@ -629,16 +651,17 @@ button,
   align-items: center;
   height: 30px;
   padding: 0 12px;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
   font-size: 13px;
-  color: var(--ice);
+  color: var(--ink);
 }
 .dx-row {
   display: grid;
   grid-template-columns: 1fr;
   gap: 6px;
   padding: 16px 0;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--rule);
 }
 @media (min-width: 768px) {
   .dx-row {
@@ -743,6 +766,344 @@ html.reveal-on [data-reveal].is-in {
     bottom: 12px;
     justify-content: space-between;
   }
+}
+
+/* ================================================================
+   V03 · LIGHT-FIRST
+   ================================================================ */
+
+/* header: sobre a hero é transparente; depois vira barra clara com o logo colorido */
+.site-header .logo-on-light {
+  display: none;
+}
+.header-solid {
+  background: rgba(245, 246, 247, 0.94) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--rule);
+}
+.header-solid .logo-on-dark {
+  display: none;
+}
+.header-solid .logo-on-light {
+  display: block;
+}
+.header-solid nav a,
+.header-solid [role="group"] button,
+.header-solid [role="group"] span {
+  color: var(--ink-2);
+}
+.header-solid nav a:hover,
+.header-solid [role="group"] button[aria-pressed="true"] {
+  color: var(--ink);
+}
+.header-solid .cta-ghost {
+  border-color: rgba(11, 19, 29, 0.25);
+  color: var(--ink);
+}
+.header-solid .cta-ghost:hover {
+  background: rgba(11, 19, 29, 0.05);
+}
+
+/* rótulo de capítulo: número em azul, texto em cinza (Aurora) */
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.eyebrow b {
+  font-weight: 500;
+  color: var(--electric);
+}
+
+.lede {
+  font-size: clamp(19px, 1.55vw, 24px);
+  line-height: 1.42;
+  letter-spacing: -0.012em;
+}
+
+/* placa de imagem: fundo mineral, cantos suaves, sem brilho */
+.plate {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--mist);
+}
+.plate img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- 06 · showcase de serviços ---------- */
+.svc-tabs {
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-bottom: 1px solid var(--rule);
+}
+.svc-tabs::-webkit-scrollbar {
+  display: none;
+}
+.svc-tab {
+  position: relative;
+  flex: none;
+  display: grid;
+  gap: 4px;
+  padding: 18px 22px 16px 0;
+  margin-right: 22px;
+  text-align: left;
+  color: var(--ink-3);
+  transition: color 0.25s ease;
+}
+.svc-tab span:first-child {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+}
+.svc-tab span:last-child {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.svc-tab::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 22px;
+  bottom: -1px;
+  height: 2px;
+  background: var(--electric);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.1, 1);
+}
+.svc-tab[aria-selected="true"] {
+  color: var(--ink);
+}
+.svc-tab[aria-selected="true"]::after {
+  transform: scaleX(1);
+}
+.svc-panel {
+  animation: svc-in 0.55s cubic-bezier(0.2, 0.7, 0.1, 1) both;
+}
+@keyframes svc-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.scope summary {
+  cursor: pointer;
+  list-style: none;
+}
+.scope summary::-webkit-details-marker {
+  display: none;
+}
+.scope[open] .scope-sign {
+  transform: rotate(45deg);
+}
+.scope-sign {
+  transition: transform 0.3s ease;
+}
+
+/* desenho técnico: traço que se desenha ao ativar */
+.schematic path,
+.schematic line,
+.schematic circle,
+.schematic rect,
+.schematic ellipse,
+.schematic polyline {
+  vector-effect: non-scaling-stroke;
+}
+.schematic .draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 1.6s cubic-bezier(0.4, 0.1, 0.2, 1) forwards;
+}
+.schematic .draw.d2 {
+  animation-delay: 0.25s;
+}
+.schematic .draw.d3 {
+  animation-delay: 0.5s;
+}
+.schematic .tag {
+  opacity: 0;
+  animation: fade 0.6s ease forwards;
+  animation-delay: 1.1s;
+}
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes fade {
+  to {
+    opacity: 1;
+  }
+}
+
+/* ---------- 07 · joint venture ---------- */
+.jv-lines path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1.4s cubic-bezier(0.4, 0.1, 0.2, 1) var(--d, 0ms);
+}
+html.reveal-on .jv-lines:not(.is-in) path {
+  stroke-dashoffset: 1;
+}
+.jv-lines.is-in path,
+html:not(.reveal-on) .jv-lines path {
+  stroke-dashoffset: 0;
+}
+.jv-node {
+  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.1, 1) 0.9s;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+html.reveal-on .jv-lines:not(.is-in) .jv-node {
+  transform: scale(0.6);
+}
+
+/* ---------- 08 · cases ---------- */
+.case-feature {
+  display: grid;
+  gap: 18px;
+  padding: 28px 0 32px;
+  border-top: 1px solid var(--ink);
+}
+
+/* ---------- 09 · timeline ---------- */
+.tl {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0;
+}
+.tl::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 7px;
+  height: 1px;
+  background: var(--rule);
+}
+.tl li {
+  position: relative;
+  padding-top: 30px;
+  padding-right: 18px;
+}
+.tl li::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--ice);
+  border: 1.5px solid var(--electric);
+}
+@media (max-width: 767px) {
+  .tl {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .tl::before {
+    left: 4px;
+    right: auto;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    height: auto;
+  }
+  .tl li {
+    padding: 0 0 0 28px;
+  }
+  .tl li::before {
+    top: 6px;
+  }
+}
+
+/* ---------- 11 · solicitação ---------- */
+.req-tabs {
+  display: inline-grid;
+  grid-auto-flow: column;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 6px;
+  background: var(--mineral);
+}
+.req-tab {
+  height: 44px;
+  padding: 0 20px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink-2);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.req-tab[aria-selected="true"] {
+  background: #fff;
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(11, 19, 29, 0.08);
+}
+.field select {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid rgba(11, 19, 29, 0.18);
+  border-radius: 3px;
+  background: #fff;
+  font-size: 15px;
+  color: var(--ink);
+}
+.choice {
+  display: inline-flex;
+  align-items: center;
+  height: 42px;
+  padding: 0 16px;
+  border: 1px solid rgba(11, 19, 29, 0.18);
+  border-radius: 3px;
+  font-size: 14px;
+  color: var(--ink-2);
+  background: #fff;
+  cursor: pointer;
+}
+.choice:has(input:checked) {
+  border-color: var(--electric);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--electric);
+}
+.choice input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* rodapé claro */
+.footer-light a {
+  color: var(--ink-2);
+}
+.footer-light a:hover {
+  color: var(--ink);
+}
+
+/* no fundo mineral o cinza de rótulo não passa no AA: sobe para ink-2 */
+.bg-mineral .text-ink-3 {
+  color: var(--ink-2);
 }
 
 /* Fica por último de propósito: o data URL deste bloco faz o processador

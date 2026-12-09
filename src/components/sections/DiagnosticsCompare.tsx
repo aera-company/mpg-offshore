@@ -8,6 +8,7 @@ import { useRef } from "react";
 import { itemById, type Item } from "@/lib/catalog";
 import { COPY } from "@/content/copy";
 import { useApp } from "@/lib/app-state";
+import { Eyebrow } from "@/components/sections/parts";
 
 const PLUS = "imes-epm-xp-plus";
 const VIBRO = "imes-epm-xp-plus-vibro";
@@ -35,22 +36,19 @@ export function DiagnosticsCompare() {
       : addLine({ key: it.id, itemId: it.id, product: it.title!.en, referenceBrand: "IMES", model: it.title!.en.replace("Engine analyser ", "") });
 
   return (
-    <section id="diagnostics" className="bg-black text-ice" aria-labelledby="dx-title">
+    <section id="diagnostics" className="bg-ice text-black" aria-labelledby="dx-title">
       <div className="mx-auto max-w-[1680px] px-[var(--gutter)] py-24 md:py-36">
         <div className="grid gap-8 md:grid-cols-12 md:items-end">
           <div className="md:col-span-7">
-            <p data-reveal className="label flex items-center gap-3 text-titanium">
-              <span className="inline-block h-px w-10 bg-electric" />
-              {t.dx.label}
-            </p>
-            <h2 data-reveal id="dx-title" className="display mt-6 text-[clamp(44px,6.4vw,112px)] text-ice">
+            <Eyebrow n={t.dx.label.split(" · ")[0]}>{t.dx.label.split(" · ")[1]}</Eyebrow>
+            <h2 data-reveal id="dx-title" className="display mt-6 text-[clamp(44px,6.4vw,112px)] text-black">
               {t.dx.title[0]}
               <br />
               {t.dx.title[1]}
               <span className="text-electric">.</span>
             </h2>
           </div>
-          <p className="max-w-[46ch] text-[17px] leading-relaxed text-titanium md:col-span-5">{t.dx.intro}</p>
+          <p className="max-w-[46ch] text-[17px] leading-relaxed text-[#3c4650] md:col-span-5">{t.dx.intro}</p>
         </div>
 
         {/* os dois aparelhos */}
@@ -61,9 +59,9 @@ export function DiagnosticsCompare() {
 
         {/* comparação explícita */}
         <div className="mt-20">
-          <h3 className="label border-b border-line pb-3 text-titanium">{t.dx.compare}</h3>
+          <h3 className="label border-b border-black/12 pb-3 text-[#3c4650]">{t.dx.compare}</h3>
           <div role="table" className="text-[15px]">
-            <div role="row" className="dx-row label text-muted">
+            <div role="row" className="dx-row label text-[#5b6672]">
               <span role="columnheader" />
               <span role="columnheader">EPM-XP plus NG</span>
               <span role="columnheader">EPM-XP plus-vibro NG</span>
@@ -75,9 +73,9 @@ export function DiagnosticsCompare() {
               [t.dx.rows.pn, plus.manufacturerPartNumbers![0].pn, vibro.manufacturerPartNumbers![0].pn],
             ].map(([label, a, b], i) => (
               <div key={label} role="row" className="dx-row">
-                <span role="rowheader" className="text-titanium">{label}</span>
+                <span role="rowheader" className="text-[#3c4650]">{label}</span>
                 <span role="cell" className={i === 3 ? "font-mono text-[13px]" : ""}>{a}</span>
-                <span role="cell" className={i === 3 ? "font-mono text-[13px]" : i === 1 ? "text-electric-hi" : ""}>{b}</span>
+                <span role="cell" className={i === 3 ? "font-mono text-[13px]" : i === 1 ? "text-electric" : ""}>{b}</span>
               </div>
             ))}
           </div>
@@ -85,25 +83,25 @@ export function DiagnosticsCompare() {
 
         {/* dados comuns */}
         <div className="mt-20">
-          <h3 className="label border-b border-line pb-3 text-titanium">{t.dx.common}</h3>
+          <h3 className="label border-b border-black/12 pb-3 text-[#3c4650]">{t.dx.common}</h3>
           <dl className="grid grid-cols-2 gap-x-6 gap-y-10 pt-10 lg:grid-cols-4">
             {featured.map((f) => (
               <div key={f.key}>
-                <dd className="display text-[clamp(56px,7.2vw,128px)] text-ice">
+                <dd className="display text-[clamp(56px,7.2vw,128px)] text-black">
                   {f.big}
-                  <span className="ml-2 text-[0.32em] tracking-normal text-titanium">{f.unit}</span>
+                  <span className="ml-2 text-[0.32em] tracking-normal text-[#3c4650]">{f.unit}</span>
                 </dd>
-                <dt className="mt-3 text-[14px] leading-snug text-titanium">
+                <dt className="mt-3 text-[14px] leading-snug text-[#3c4650]">
                   {f.spec.label[lang]}
-                  <span className="mt-1 block text-[13px] text-muted">{f.spec.value}</span>
+                  <span className="mt-1 block text-[13px] text-[#5b6672]">{f.spec.value}</span>
                 </dt>
               </div>
             ))}
           </dl>
           <dl className="mt-14 grid gap-x-10 md:grid-cols-2">
             {rest.map((s) => (
-              <div key={s.label.en} className="grid grid-cols-[1fr_1fr] gap-6 border-b border-line py-3 text-[15px]">
-                <dt className="text-titanium">{s.label[lang]}</dt>
+              <div key={s.label.en} className="grid grid-cols-[1fr_1fr] gap-6 border-b border-black/12 py-3 text-[15px]">
+                <dt className="text-[#3c4650]">{s.label[lang]}</dt>
                 <dd>{s.value}</dd>
               </div>
             ))}
@@ -124,8 +122,8 @@ export function DiagnosticsCompare() {
             />
           </div>
           <figcaption className="md:col-span-4">
-            <p className="max-w-[40ch] text-[14px] leading-relaxed text-titanium">{t.dx.figure}</p>
-            <p className="mt-4 max-w-[44ch] border-l-2 border-electric pl-3 text-[13px] leading-relaxed text-muted">{t.dx.attribution}</p>
+            <p className="max-w-[40ch] text-[14px] leading-relaxed text-[#3c4650]">{t.dx.figure}</p>
+            <p className="mt-4 max-w-[44ch] border-l-2 border-electric pl-3 text-[13px] leading-relaxed text-[#5b6672]">{t.dx.attribution}</p>
           </figcaption>
         </figure>
       </div>
@@ -158,24 +156,24 @@ function Device({
         {/* foto real da ficha do fabricante, só reenquadrada */}
         <img src={item.image!.src} alt={item.title![lang]} loading="lazy" decoding="async" />
       </div>
-      <p className="label mt-6 text-electric-hi">
+      <p className="label mt-6 text-electric">
         IMES · {item.manufacturerPartNumbers![0].pn}
       </p>
-      <h3 className="display mt-3 text-[clamp(36px,4vw,64px)] text-ice">{name}</h3>
-      <p className="mt-4 max-w-[48ch] text-[16px] leading-relaxed text-titanium">{item.summary![lang]}</p>
+      <h3 className="display mt-3 text-[clamp(36px,4vw,64px)] text-black">{name}</h3>
+      <p className="mt-4 max-w-[48ch] text-[16px] leading-relaxed text-[#3c4650]">{item.summary![lang]}</p>
       <div className="mt-5 flex flex-wrap items-center gap-2">
-        <span className="label mr-1 text-muted">{t.dx.measures}</span>
+        <span className="label mr-1 text-[#5b6672]">{t.dx.measures}</span>
         {measures.map((m) => (
           <span key={m} className="dx-tag">{m}</span>
         ))}
       </div>
-      {extra && <p className="mt-3 text-[13px] text-muted">{extra}</p>}
+      {extra && <p className="mt-3 text-[13px] text-[#5b6672]">{extra}</p>}
       <div className="mt-7 flex flex-wrap items-center gap-4">
-        <button type="button" onClick={onToggle} aria-pressed={inRfq} className={`cta ${inRfq ? "cta-ghost" : "cta-primary"}`}>
+        <button type="button" onClick={onToggle} aria-pressed={inRfq} className={`cta ${inRfq ? "cta-line" : "cta-primary"}`}>
           <span aria-hidden>{inRfq ? "✓" : "+"}</span>
           {inRfq ? t.ex.added : t.ex.add}
         </button>
-        <button ref={btn} type="button" onClick={() => onOpen(item.id, btn.current)} className="label py-3 text-titanium underline underline-offset-4 hover:text-ice">
+        <button ref={btn} type="button" onClick={() => onOpen(item.id, btn.current)} className="label py-3 text-[#3c4650] underline underline-offset-4 hover:text-black">
           {t.ex.details}
         </button>
       </div>

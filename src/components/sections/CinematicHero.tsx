@@ -11,7 +11,7 @@ import type { Lang } from "@/lib/catalog";
 
 const COPY = {
   en: {
-    nav: ["Products", "Services", "About", "Contact"],
+    nav: ["Products", "Services", "Company", "Contact"],
     quote: "Request a quote",
     sub: "Marine engineering. Global expertise.",
     body: "OE spare parts, technical services and engine performance solutions for marine, offshore and power generation.",
@@ -26,7 +26,7 @@ const COPY = {
     parts: { crown: "Piston crown", rings: "Piston rings", pin: "Gudgeon pin", rod: "Connecting rod", shells: "Bearing shells", cap: "Big end cap", bolts: "Critical fasteners" },
   },
   pt: {
-    nav: ["Produtos", "Serviços", "Sobre", "Contato"],
+    nav: ["Produtos", "Serviços", "Empresa", "Contato"],
     quote: "Solicitar cotação",
     sub: "Engenharia naval. Expertise global.",
     body: "Peças OE, serviços técnicos e soluções de desempenho para operações marítimas, offshore e geração de energia.",
@@ -73,7 +73,7 @@ function SceneText({
       style={{ opacity: 0, visibility: "hidden" }}
       className={`absolute left-[var(--gutter)] max-w-[min(86vw,560px)] will-change-transform ${className}`}
     >
-      <h2 className="display text-[clamp(40px,5.6vw,92px)] text-ice">{title}</h2>
+      <h2 className="display-x text-[clamp(40px,5.6vw,92px)] text-ice">{title}</h2>
       <p className="mt-5 max-w-[42ch] text-[15px] leading-relaxed text-titanium md:text-[17px]">{body}</p>
     </div>
   );
@@ -267,12 +267,20 @@ export function CinematicHero() {
             alt="MPG Offshore"
             width={720}
             height={308}
-            className="site-logo"
+            className="site-logo logo-on-dark"
+          />
+          <img
+            src="/assets/brand/mpg-offshore-color.webp"
+            alt=""
+            aria-hidden
+            width={720}
+            height={308}
+            className="site-logo logo-on-light"
           />
         </a>
         <nav className="label hidden items-center gap-6 text-titanium lg:flex xl:gap-9" aria-label="Primary">
           {t.nav.map((n, i) => (
-            <a key={n} href={["#products", "#services", "#about", "#contact"][i]} className="transition-colors hover:text-ice">
+            <a key={n} href={["#products", "#services", "#jv", "#rfq"][i]} className="transition-colors hover:text-ice">
               {n}
             </a>
           ))}
@@ -364,7 +372,7 @@ export function CinematicHero() {
               <span className="inline-block h-px w-10 bg-electric" />
               {t.sub}
             </p>
-            <h1 className="display rise text-[clamp(64px,12.4vw,224px)] text-ice" style={{ animationDelay: "0.2s" }}>
+            <h1 className="display-x rise text-[clamp(64px,12.4vw,224px)] text-ice" style={{ animationDelay: "0.2s" }}>
               Engineered
               <br />
               to perform<span className="text-electric">.</span>
@@ -402,7 +410,7 @@ export function CinematicHero() {
             style={{ opacity: 0, visibility: "hidden" }}
             className="absolute bottom-[112px] left-[var(--gutter)] max-w-[min(86vw,620px)] will-change-transform"
           >
-            <h2 className="display text-[clamp(48px,7.4vw,128px)] text-ice">
+            <h2 className="display-x text-[clamp(48px,7.4vw,128px)] text-ice">
               Engineered
               <br />
               to perform<span className="text-electric">.</span>

@@ -1,4 +1,29 @@
-# MPG Offshore · Design system inicial
+# MPG Offshore · Design system
+
+## V03 · light-first (09/12/2026), substitui a V01 onde houver conflito
+
+| Token | Hex | Uso | Proporção-alvo |
+|---|---|---|---|
+| Ice White `--ice` | #F5F6F7 | Base da página | 45% |
+| Mineral Grey `--mineral` | #DDE1E5 | Planos (joint venture), placas | 25% |
+| Mist `--mist` | #ECEEF1 | Placas de imagem, bloco MPI | |
+| Deep Graphite `--black` / `--ink` | #0B131D | Hero, Precision, fechamento; texto no claro | 20% |
+| Engineering Blue `--electric` | #175BC4 | Botão principal, número do capítulo, linhas da MPS | 10% |
+| Blue on dark `--electric-hi` | #5B9BF0 | Azul sobre grafite | pontual |
+| Ink 2 / Ink 3 | #3B4652 / #5D6874 | Texto secundário e rótulos no claro | |
+
+Tipografia:
+- **Geist** (OFL) para títulos e texto. Títulos (`.display`) em caixa normal, peso 500, entrelinha 0,98, tracking −0,042em. Segunda linha do título em cinza (`text-ink-3`).
+- **Barlow Condensed** em caixa alta (`.display-x`) só na hero e no fechamento.
+- **IBM Plex Mono** só em rótulos de capítulo (`.eyebrow`: número azul + nome) e etiquetas de desenho técnico.
+- Botões em Geist 15px, caixa normal, raio 3px. Principal azul, secundário contornado.
+
+Componentes novos: abas do showcase de serviços (`.svc-tab`), ilustração técnica com traço que se desenha (`.schematic`), mapa de convergência da JV (`.jv-lines`), linha do tempo (`.tl`), alternador de jornada (`.req-tabs`), escolha de urgência (`.choice`), header claro com logo colorido depois da hero (`.header-solid`), rodapé claro.
+
+Contraste (calculado): Ink sobre Ice 17,3:1; Ink 3 sobre Ice 5,3:1; branco sobre Engineering Blue 6,3:1; Engineering Blue sobre branco 6,3:1. Ink 3 sobre Mineral dá 4,3:1, abaixo do AA: no fundo mineral os rótulos usam Ink 2 (7,3:1).
+
+---
+
 
 Fase 02. Proposta, não identidade oficial. Tokens implementados em `new-3d-landbase/src/app/globals.css`.
 
