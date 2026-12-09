@@ -1,25 +1,34 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Barlow_Condensed, Inter, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvider";
+import { AppStateProvider } from "@/lib/app-state";
+import { RevealObserver } from "@/components/providers/RevealObserver";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+// Todas SIL Open Font License (Google Fonts). Ver docs/DESIGN_SYSTEM.md.
+const display = Barlow_Condensed({
+  variable: "--font-display",
   subsets: ["latin"],
+  weight: ["500", "600"],
+});
+const text = Inter({ variable: "--font-text", subsets: ["latin"] });
+const mono = IBM_Plex_Mono({
+  variable: "--font-mono",
+  subsets: ["latin"],
+  weight: ["400", "500"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-// Edite por projeto. Defina metadataBase com o domínio de produção
-// para gerar canonical / Open Graph absolutos.
 export const metadata: Metadata = {
-  title: "Landing Base 3D",
+  title: "MPG Offshore · Engineered to perform",
   description:
-    "Base de landing page com hero de frame-sequence dirigida por scroll.",
-  metadataBase: new URL("http://localhost:3000"),
+    "Concept preview. Marine engineering, global expertise: OE spare parts, technical services and engine performance solutions for marine, offshore and power generation.",
+  metadataBase: new URL("http://localhost:3140"),
+  // Prévia não aprovada: não indexar até a Fase D (aprovação de marca e contatos).
+  robots: { index: false, follow: false },
+  openGraph: {
+    title: "MPG Offshore · Engineered to perform",
+    images: [{ url: "/assets/hero/og-1200x630.jpg", width: 1200, height: 630 }],
+  },
 };
 
 export default function RootLayout({
@@ -27,11 +36,14 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html
-      lang="pt-BR"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang="en"
+      className={`${display.variable} ${text.variable} ${mono.variable} h-full antialiased`}
     >
-      <body className="relative min-h-full bg-background text-foreground grain">
-        <SmoothScrollProvider>{children}</SmoothScrollProvider>
+      <body className="grain relative min-h-full bg-background text-foreground">
+        <SmoothScrollProvider>
+          <AppStateProvider>{children}</AppStateProvider>
+          <RevealObserver />
+        </SmoothScrollProvider>
       </body>
     </html>
   );

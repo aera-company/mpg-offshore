@@ -1,0 +1,4754 @@
+{
+ "schemaVersion": 2,
+ "generatedFrom": "scripts/build-catalog.py",
+ "note": "Editorial catalogue of documented lines and component families. Not stock, SKU, price or verified cross-compatibility.",
+ "families": [
+  {
+   "id": "heads",
+   "label": {
+    "en": "Cylinder heads",
+    "pt": "Cabeçotes"
+   },
+   "order": 0
+  },
+  {
+   "id": "valves",
+   "label": {
+    "en": "Valves & valve train",
+    "pt": "Válvulas e trem de válvulas"
+   },
+   "order": 1
+  },
+  {
+   "id": "pistons",
+   "label": {
+    "en": "Pistons & liners",
+    "pt": "Pistões e camisas"
+   },
+   "order": 2
+  },
+  {
+   "id": "rings",
+   "label": {
+    "en": "Piston rings",
+    "pt": "Anéis de pistão"
+   },
+   "order": 3
+  },
+  {
+   "id": "rods",
+   "label": {
+    "en": "Connecting rods & fasteners",
+    "pt": "Bielas e fixadores"
+   },
+   "order": 4
+  },
+  {
+   "id": "fuel",
+   "label": {
+    "en": "Fuel injection",
+    "pt": "Injeção de combustível"
+   },
+   "order": 5
+  },
+  {
+   "id": "bearings",
+   "label": {
+    "en": "Bearings & bushes",
+    "pt": "Bronzinas, mancais e buchas"
+   },
+   "order": 6
+  },
+  {
+   "id": "pumps",
+   "label": {
+    "en": "Water & oil pumps",
+    "pt": "Bombas de água e óleo"
+   },
+   "order": 7
+  },
+  {
+   "id": "seals",
+   "label": {
+    "en": "Filters & seals",
+    "pt": "Filtros e vedações"
+   },
+   "order": 8
+  },
+  {
+   "id": "turbo",
+   "label": {
+    "en": "Turbocharger components",
+    "pt": "Componentes de turbocompressor"
+   },
+   "order": 9
+  },
+  {
+   "id": "sensors",
+   "label": {
+    "en": "Sensors & instrumentation",
+    "pt": "Sensores e instrumentação"
+   },
+   "order": 10
+  },
+  {
+   "id": "systems",
+   "label": {
+    "en": "Engine systems & ancillaries",
+    "pt": "Sistemas e periféricos do motor"
+   },
+   "order": 11
+  },
+  {
+   "id": "tools",
+   "label": {
+    "en": "Tools",
+    "pt": "Ferramentas"
+   },
+   "order": 12
+  },
+  {
+   "id": "analyzers",
+   "label": {
+    "en": "Engine performance analyzers",
+    "pt": "Analisadores de desempenho"
+   },
+   "order": 13
+  },
+  {
+   "id": "separators",
+   "label": {
+    "en": "Separators",
+    "pt": "Separadoras"
+   },
+   "order": 14
+  }
+ ],
+ "lines": [
+  {
+   "id": "wartsila-w20",
+   "brand": "Wärtsilä",
+   "models": [
+    "W20"
+   ],
+   "kind": "engine-components",
+   "documented": "flyer",
+   "flags": [],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": 3,
+    "date": "2025-07-14"
+   }
+  },
+  {
+   "id": "wartsila-w26",
+   "brand": "Wärtsilä",
+   "models": [
+    "W26"
+   ],
+   "kind": "engine-components",
+   "documented": "flyer",
+   "flags": [
+    "count-omitted"
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": 3,
+    "date": "2025-07-14"
+   }
+  },
+  {
+   "id": "wartsila-w32",
+   "brand": "Wärtsilä",
+   "models": [
+    "W32"
+   ],
+   "kind": "engine-components",
+   "documented": "flyer",
+   "flags": [],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": 3,
+    "date": "2025-07-14"
+   }
+  },
+  {
+   "id": "mak-m25",
+   "brand": "MaK",
+   "models": [
+    "M25"
+   ],
+   "kind": "engine-components",
+   "documented": "flyer",
+   "flags": [],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": 3,
+    "date": "2025-07-14"
+   }
+  },
+  {
+   "id": "mak-m32",
+   "brand": "MaK",
+   "models": [
+    "M32"
+   ],
+   "kind": "engine-components",
+   "documented": "flyer",
+   "flags": [],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": 4,
+    "date": "2025-07-14"
+   }
+  },
+  {
+   "id": "man-23-30",
+   "brand": "MAN",
+   "models": [
+    "23/30",
+    "23/30H"
+   ],
+   "kind": "engine-components",
+   "documented": "flyer",
+   "flags": [],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": 3,
+    "date": "2025-07-14"
+   }
+  },
+  {
+   "id": "man-28-32",
+   "brand": "MAN",
+   "models": [
+    "28/32",
+    "28/32H"
+   ],
+   "kind": "engine-components",
+   "documented": "flyer",
+   "flags": [
+    "count-omitted",
+    "not-in-institutional-table"
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": 3,
+    "date": "2025-07-14"
+   }
+  },
+  {
+   "id": "himsen",
+   "brand": "Hyundai HiMSEN",
+   "models": [
+    "21/32",
+    "25/33"
+   ],
+   "kind": "engine-components",
+   "documented": "flyer",
+   "flags": [],
+   "source": {
+    "file": "HIMSEN - FLYER.pdf",
+    "pages": 3,
+    "date": "2025-07-14"
+   }
+  },
+  {
+   "id": "yanmar",
+   "brand": "Yanmar",
+   "models": [],
+   "kind": "engine-components",
+   "documented": "flyer",
+   "flags": [],
+   "source": {
+    "file": "YANMAR FLYER.pdf",
+    "pages": 2,
+    "date": "2025-07-14"
+   }
+  },
+  {
+   "id": "imes-epm-xp-plus",
+   "brand": "IMES",
+   "models": [
+    "EPM-XP plus NG"
+   ],
+   "kind": "diagnostics",
+   "documented": "manufacturer-data-sheet",
+   "flags": [],
+   "source": {
+    "file": "EPM-XP PLUS NG.pdf",
+    "pages": 2,
+    "date": "2023-06"
+   }
+  },
+  {
+   "id": "imes-epm-xp-plus-vibro",
+   "brand": "IMES",
+   "models": [
+    "EPM-XP plus-vibro NG"
+   ],
+   "kind": "diagnostics",
+   "documented": "manufacturer-data-sheet",
+   "flags": [],
+   "source": {
+    "file": "EPM XP - PLUS VIBRO NG.pdf",
+    "pages": 2,
+    "date": "2023-06"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "wartsila-w20-heads",
+   "lineId": "wartsila-w20",
+   "familyId": "heads",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder heads",
+      "pt": "Cabeçotes"
+     },
+     "qualifier": {
+      "en": "Bare & complete (Certified)",
+      "pt": "Nu e completo (Certified)"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w20-valves",
+   "lineId": "wartsila-w20",
+   "familyId": "valves",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder head components: valves, seats, guides and rotators",
+      "pt": "Componentes de cabeçote: válvulas, sedes, guias e rotadores"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Indicator cock",
+      "pt": "Válvula indicadora"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Safety valve",
+      "pt": "Válvula de segurança"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Air starting valves",
+      "pt": "Válvulas de ar de partida"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Springs",
+      "pt": "Molas"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Rocker arms & yokes",
+      "pt": "Balancins e pontes"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Valve train components: lifters, roller, bushes",
+      "pt": "Componentes do trem de válvulas: tuchos, roletes, buchas"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     1,
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w20-pistons",
+   "lineId": "wartsila-w20",
+   "familyId": "pistons",
+   "components": [
+    {
+     "name": {
+      "en": "Piston complete",
+      "pt": "Pistão completo"
+     },
+     "qualifier": {
+      "en": "EIAPP compliant",
+      "pt": "EIAPP compliant"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Liner",
+      "pt": "Camisa"
+     },
+     "qualifier": {
+      "en": "EIAPP compliant",
+      "pt": "EIAPP compliant"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w20-rings",
+   "lineId": "wartsila-w20",
+   "familyId": "rings",
+   "components": [
+    {
+     "name": {
+      "en": "Piston rings",
+      "pt": "Anéis de pistão"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Anti-polishing rings",
+      "pt": "Anéis antipolimento"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w20-rods",
+   "lineId": "wartsila-w20",
+   "familyId": "rods",
+   "components": [
+    {
+     "name": {
+      "en": "Connecting rod",
+      "pt": "Biela"
+     },
+     "qualifier": {
+      "en": "Certified",
+      "pt": "Certified"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Critical fasteners",
+      "pt": "Fixadores críticos"
+     },
+     "qualifier": {
+      "en": "Certified",
+      "pt": "Certified"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     1,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w20-fuel",
+   "lineId": "wartsila-w20",
+   "familyId": "fuel",
+   "components": [
+    {
+     "name": {
+      "en": "Fuel injection equipment",
+      "pt": "Equipamento de injeção de combustível"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "High pressure pipes",
+      "pt": "Tubos de alta pressão"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     1,
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w20-bearings",
+   "lineId": "wartsila-w20",
+   "familyId": "bearings",
+   "components": [
+    {
+     "name": {
+      "en": "Bearings (main & C/R)",
+      "pt": "Bronzinas (mancal e biela)"
+     },
+     "qualifier": {
+      "en": "Standard & undersize (in stock)",
+      "pt": "Standard e sob medida (in stock, conforme flyer)"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Bushes: GP & camshaft",
+      "pt": "Buchas: pino do pistão e comando"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w20-pumps",
+   "lineId": "wartsila-w20",
+   "familyId": "pumps",
+   "components": [
+    {
+     "name": {
+      "en": "Water pump",
+      "pt": "Bomba de água"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Pre-lube oil pump",
+      "pt": "Bomba de pré-lubrificação"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Lube oil pump",
+      "pt": "Bomba de óleo lubrificante"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w20-seals",
+   "lineId": "wartsila-w20",
+   "familyId": "seals",
+   "components": [
+    {
+     "name": {
+      "en": "Centrifugal filters",
+      "pt": "Filtros centrífugos"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Filters",
+      "pt": "Filtros"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Gaskets & sealing sets",
+      "pt": "Juntas e jogos de vedação"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w20-turbo",
+   "lineId": "wartsila-w20",
+   "familyId": "turbo",
+   "components": [
+    {
+     "name": {
+      "en": "Turbocharger spares",
+      "pt": "Peças de turbocompressor"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w20-sensors",
+   "lineId": "wartsila-w20",
+   "familyId": "sensors",
+   "components": [
+    {
+     "name": {
+      "en": "Speed sensors: engine & turbocharger",
+      "pt": "Sensores de rotação: motor e turbocompressor"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Pressure transmitters",
+      "pt": "Transmissores de pressão"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Temperature sensors",
+      "pt": "Sensores de temperatura"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w20-systems",
+   "lineId": "wartsila-w20",
+   "familyId": "systems",
+   "components": [
+    {
+     "name": {
+      "en": "Air coolers",
+      "pt": "Resfriadores de ar"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Multiduct",
+      "pt": "Multiduto"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Regulating linkages",
+      "pt": "Articulações de regulagem"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Water jacket",
+      "pt": "Camisa d'água"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Camshafts",
+      "pt": "Eixos de comando"
+     },
+     "qualifier": {
+      "en": "Crude, heavy oil & diesel oil",
+      "pt": "Óleo cru, óleo pesado e diesel"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Thermostatic elements",
+      "pt": "Elementos termostáticos"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Gear rim",
+      "pt": "Coroa dentada"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Starting air motor",
+      "pt": "Motor de partida a ar"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Coupling & vibration damper",
+      "pt": "Acoplamento e amortecedor de vibração"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Exhaust bellows",
+      "pt": "Foles de escape"
+     },
+     "qualifier": {
+      "en": "Inconel sleeve",
+      "pt": "Luva de Inconel"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     1,
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w20-tools",
+   "lineId": "wartsila-w20",
+   "familyId": "tools",
+   "components": [
+    {
+     "name": {
+      "en": "Tools",
+      "pt": "Ferramentas"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Engine performance analyzers",
+      "pt": "Analisadores de desempenho do motor"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W20 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-heads",
+   "lineId": "wartsila-w26",
+   "familyId": "heads",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder heads",
+      "pt": "Cabeçotes"
+     },
+     "qualifier": {
+      "en": "Bare & complete (Certified)",
+      "pt": "Nu e completo (Certified)"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-valves",
+   "lineId": "wartsila-w26",
+   "familyId": "valves",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder head components: valves, seats, guides and rotators",
+      "pt": "Componentes de cabeçote: válvulas, sedes, guias e rotadores"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Yoke: inlet and exhaust",
+      "pt": "Ponte: admissão e escape"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Rocker arms",
+      "pt": "Balancins"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Indicator cock",
+      "pt": "Válvula indicadora"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Safety valve",
+      "pt": "Válvula de segurança"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Valve tappet assembly: roller, tappet pin, bronze bush, etc.",
+      "pt": "Conjunto de tucho de válvula: rolete, pino, bucha de bronze etc."
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     1,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-pistons",
+   "lineId": "wartsila-w26",
+   "familyId": "pistons",
+   "components": [
+    {
+     "name": {
+      "en": "Piston",
+      "pt": "Pistão"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Gudgeon pin & GP bush",
+      "pt": "Pino do pistão e bucha do pino"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Liner & APR",
+      "pt": "Camisa e anel antipolimento"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     1,
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-rings",
+   "lineId": "wartsila-w26",
+   "familyId": "rings",
+   "components": [
+    {
+     "name": {
+      "en": "Piston rings",
+      "pt": "Anéis de pistão"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-rods",
+   "lineId": "wartsila-w26",
+   "familyId": "rods",
+   "components": [
+    {
+     "name": {
+      "en": "Connecting rod",
+      "pt": "Biela"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Critical fasteners",
+      "pt": "Fixadores críticos"
+     },
+     "qualifier": {
+      "en": "Certified",
+      "pt": "Certified"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     1,
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-fuel",
+   "lineId": "wartsila-w26",
+   "familyId": "fuel",
+   "components": [
+    {
+     "name": {
+      "en": "Fuel injection pump",
+      "pt": "Bomba injetora"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "High pr. fuel injection pipe",
+      "pt": "Tubo de injeção de alta pressão"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Fuel injection valve spares: spring guide, push rod, etc.",
+      "pt": "Peças de válvula injetora: guia de mola, haste etc."
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "High pressure pipes",
+      "pt": "Tubos de alta pressão"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-bearings",
+   "lineId": "wartsila-w26",
+   "familyId": "bearings",
+   "components": [
+    {
+     "name": {
+      "en": "Bearings (main & C/R)",
+      "pt": "Bronzinas (mancal e biela)"
+     },
+     "qualifier": {
+      "en": "Standard & undersize (in stock)",
+      "pt": "Standard e sob medida (in stock, conforme flyer)"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Bushes: camshaft, GP, etc",
+      "pt": "Buchas: comando, pino do pistão etc."
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-pumps",
+   "lineId": "wartsila-w26",
+   "familyId": "pumps",
+   "components": [
+    {
+     "name": {
+      "en": "Water pump",
+      "pt": "Bomba de água"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Lube oil pump and parts",
+      "pt": "Bomba de óleo lubrificante e peças"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-seals",
+   "lineId": "wartsila-w26",
+   "familyId": "seals",
+   "components": [
+    {
+     "name": {
+      "en": "Centrifugal filters",
+      "pt": "Filtros centrífugos"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-turbo",
+   "lineId": "wartsila-w26",
+   "familyId": "turbo",
+   "components": [
+    {
+     "name": {
+      "en": "Turbocharger spares",
+      "pt": "Peças de turbocompressor"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Turbocharger overhaul kits",
+      "pt": "Kits de revisão de turbocompressor"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-sensors",
+   "lineId": "wartsila-w26",
+   "familyId": "sensors",
+   "components": [
+    {
+     "name": {
+      "en": "Speed sensors: engine & turbocharger",
+      "pt": "Sensores de rotação: motor e turbocompressor"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Pressure switches",
+      "pt": "Pressostatos"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-systems",
+   "lineId": "wartsila-w26",
+   "familyId": "systems",
+   "components": [
+    {
+     "name": {
+      "en": "Starting air motor",
+      "pt": "Motor de partida a ar"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Thermostatic element",
+      "pt": "Elemento termostático"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Coupling & vibration damper",
+      "pt": "Acoplamento e amortecedor de vibração"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Steel and flexible bellows",
+      "pt": "Foles de aço e flexíveis"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w26-tools",
+   "lineId": "wartsila-w26",
+   "familyId": "tools",
+   "components": [
+    {
+     "name": {
+      "en": "Tools",
+      "pt": "Ferramentas"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Engine performance analyzers",
+      "pt": "Analisadores de desempenho do motor"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "W26 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-heads",
+   "lineId": "wartsila-w32",
+   "familyId": "heads",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder heads",
+      "pt": "Cabeçotes"
+     },
+     "qualifier": {
+      "en": "Bare & complete (Certified)",
+      "pt": "Nu e completo (Certified)"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-valves",
+   "lineId": "wartsila-w32",
+   "familyId": "valves",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder head components: valves, seats, guides and rotators",
+      "pt": "Componentes de cabeçote: válvulas, sedes, guias e rotadores"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Indicator cock",
+      "pt": "Válvula indicadora"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Safety valve",
+      "pt": "Válvula de segurança"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Air starting valves",
+      "pt": "Válvulas de ar de partida"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Springs",
+      "pt": "Molas"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Rocker arms & yokes",
+      "pt": "Balancins e pontes"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Valve train components: lifters, roller, bushes",
+      "pt": "Componentes do trem de válvulas: tuchos, roletes, buchas"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     1,
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-pistons",
+   "lineId": "wartsila-w32",
+   "familyId": "pistons",
+   "components": [
+    {
+     "name": {
+      "en": "Piston complete",
+      "pt": "Pistão completo"
+     },
+     "qualifier": {
+      "en": "EIAPP compliant",
+      "pt": "EIAPP compliant"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Liner",
+      "pt": "Camisa"
+     },
+     "qualifier": {
+      "en": "EIAPP compliant",
+      "pt": "EIAPP compliant"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-rings",
+   "lineId": "wartsila-w32",
+   "familyId": "rings",
+   "components": [
+    {
+     "name": {
+      "en": "Piston rings",
+      "pt": "Anéis de pistão"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Anti-polishing rings",
+      "pt": "Anéis antipolimento"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-rods",
+   "lineId": "wartsila-w32",
+   "familyId": "rods",
+   "components": [
+    {
+     "name": {
+      "en": "Connecting rod",
+      "pt": "Biela"
+     },
+     "qualifier": {
+      "en": "Certified",
+      "pt": "Certified"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Critical fasteners",
+      "pt": "Fixadores críticos"
+     },
+     "qualifier": {
+      "en": "Certified",
+      "pt": "Certified"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     1,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-fuel",
+   "lineId": "wartsila-w32",
+   "familyId": "fuel",
+   "components": [
+    {
+     "name": {
+      "en": "Fuel injection equipment",
+      "pt": "Equipamento de injeção de combustível"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-bearings",
+   "lineId": "wartsila-w32",
+   "familyId": "bearings",
+   "components": [
+    {
+     "name": {
+      "en": "Bearings (main & C/R)",
+      "pt": "Bronzinas (mancal e biela)"
+     },
+     "qualifier": {
+      "en": "Standard & undersize (in stock)",
+      "pt": "Standard e sob medida (in stock, conforme flyer)"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Bushes: GP & camshaft",
+      "pt": "Buchas: pino do pistão e comando"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-pumps",
+   "lineId": "wartsila-w32",
+   "familyId": "pumps",
+   "components": [
+    {
+     "name": {
+      "en": "Water pump",
+      "pt": "Bomba de água"
+     },
+     "qualifier": {
+      "en": "Iron & Kolmek",
+      "pt": "Iron & Kolmek"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Pre-lube oil pump",
+      "pt": "Bomba de pré-lubrificação"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Lube oil pump",
+      "pt": "Bomba de óleo lubrificante"
+     },
+     "qualifier": {
+      "en": "Vee: gear/screw type. L: gear",
+      "pt": "Em V: engrenagem/fuso. Em linha: engrenagem"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-seals",
+   "lineId": "wartsila-w32",
+   "familyId": "seals",
+   "components": [
+    {
+     "name": {
+      "en": "Centrifugal filters",
+      "pt": "Filtros centrífugos"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Filters",
+      "pt": "Filtros"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Gaskets & sealing sets",
+      "pt": "Juntas e jogos de vedação"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-turbo",
+   "lineId": "wartsila-w32",
+   "familyId": "turbo",
+   "components": [
+    {
+     "name": {
+      "en": "Turbocharger spares",
+      "pt": "Peças de turbocompressor"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Waste gate system",
+      "pt": "Sistema de waste gate"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-sensors",
+   "lineId": "wartsila-w32",
+   "familyId": "sensors",
+   "components": [
+    {
+     "name": {
+      "en": "Speed sensors: engine & turbocharger",
+      "pt": "Sensores de rotação: motor e turbocompressor"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Pressure transmitters",
+      "pt": "Transmissores de pressão"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Temperature sensors",
+      "pt": "Sensores de temperatura"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Solenoid valves: start & stop",
+      "pt": "Válvulas solenoides: partida e parada"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Oil mist detectors",
+      "pt": "Detectores de névoa de óleo"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-systems",
+   "lineId": "wartsila-w32",
+   "familyId": "systems",
+   "components": [
+    {
+     "name": {
+      "en": "Air coolers",
+      "pt": "Resfriadores de ar"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Multiduct",
+      "pt": "Multiduto"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Regulating linkages",
+      "pt": "Articulações de regulagem"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Water jacket",
+      "pt": "Camisa d'água"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Camshafts",
+      "pt": "Eixos de comando"
+     },
+     "qualifier": {
+      "en": "Crude, heavy oil & diesel oil",
+      "pt": "Óleo cru, óleo pesado e diesel"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Thermostatic elements",
+      "pt": "Elementos termostáticos"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Coupling & vibration damper",
+      "pt": "Acoplamento e amortecedor de vibração"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Exhaust bellows",
+      "pt": "Foles de escape"
+     },
+     "qualifier": {
+      "en": "Inconel sleeve",
+      "pt": "Luva de Inconel"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     1,
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "wartsila-w32-tools",
+   "lineId": "wartsila-w32",
+   "familyId": "tools",
+   "components": [
+    {
+     "name": {
+      "en": "Tools",
+      "pt": "Ferramentas"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Engine performance analyzers",
+      "pt": "Analisadores de desempenho do motor"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "W32 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m25-heads",
+   "lineId": "mak-m25",
+   "familyId": "heads",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder heads",
+      "pt": "Cabeçotes"
+     },
+     "qualifier": {
+      "en": "Bare & complete (Certified)",
+      "pt": "Nu e completo (Certified)"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level",
+   "image": {
+    "src": "/assets/products/mak-m25-heads.webp",
+    "sourceImage": "mak-m25/p01-xref35.jpeg",
+    "origin": "source-pdf"
+   }
+  },
+  {
+   "id": "mak-m25-valves",
+   "lineId": "mak-m25",
+   "familyId": "valves",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder head components: valves, seats, guides and rotators",
+      "pt": "Componentes de cabeçote: válvulas, sedes, guias e rotadores"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Indicator valve",
+      "pt": "Válvula indicadora"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Springs",
+      "pt": "Molas"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Safety valves",
+      "pt": "Válvulas de segurança"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Valve train components",
+      "pt": "Componentes do trem de válvulas"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m25-pistons",
+   "lineId": "mak-m25",
+   "familyId": "pistons",
+   "components": [
+    {
+     "name": {
+      "en": "Piston complete",
+      "pt": "Pistão completo"
+     },
+     "qualifier": {
+      "en": "With certification",
+      "pt": "Com certificação"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Piston pin",
+      "pt": "Pino do pistão"
+     },
+     "qualifier": {
+      "en": "US tested",
+      "pt": "US tested"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Liner",
+      "pt": "Camisa"
+     },
+     "qualifier": {
+      "en": "With certification",
+      "pt": "Com certificação"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m25-rings",
+   "lineId": "mak-m25",
+   "familyId": "rings",
+   "components": [
+    {
+     "name": {
+      "en": "Piston rings",
+      "pt": "Anéis de pistão"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Anti-polishing rings",
+      "pt": "Anéis antipolimento"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m25-rods",
+   "lineId": "mak-m25",
+   "familyId": "rods",
+   "components": [
+    {
+     "name": {
+      "en": "Connecting rod",
+      "pt": "Biela"
+     },
+     "qualifier": {
+      "en": "With BV certification",
+      "pt": "Com certificação BV"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m25-fuel",
+   "lineId": "mak-m25",
+   "familyId": "fuel",
+   "components": [
+    {
+     "name": {
+      "en": "Fuel injection pumps / elements",
+      "pt": "Bombas injetoras / elementos"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Fuel injectors and nozzles",
+      "pt": "Injetores e bicos"
+     },
+     "qualifier": {
+      "en": "All internals also available",
+      "pt": "Todos os internos também disponíveis"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Fuel feed pump",
+      "pt": "Bomba de alimentação de combustível"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     1,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m25-bearings",
+   "lineId": "mak-m25",
+   "familyId": "bearings",
+   "components": [
+    {
+     "name": {
+      "en": "Bearings & bushes (main, conrod, thrust washer)",
+      "pt": "Bronzinas e buchas (mancal, biela, arruela de encosto)"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m25-pumps",
+   "lineId": "mak-m25",
+   "familyId": "pumps",
+   "components": [
+    {
+     "name": {
+      "en": "LO pumps",
+      "pt": "Bombas de óleo lubrificante"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Water pumps",
+      "pt": "Bombas de água"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m25-seals",
+   "lineId": "mak-m25",
+   "familyId": "seals",
+   "components": [
+    {
+     "name": {
+      "en": "Centrifugal filter",
+      "pt": "Filtro centrífugo"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Sealing sets",
+      "pt": "Jogos de vedação"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Gasket set",
+      "pt": "Jogo de juntas"
+     },
+     "qualifier": {
+      "en": "Air, water, lube oil systems",
+      "pt": "Sistemas de ar, água e óleo lubrificante"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Filter candles, pipe unions and fittings",
+      "pt": "Velas de filtro, uniões e conexões de tubo"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     1,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m25-turbo",
+   "lineId": "mak-m25",
+   "familyId": "turbo",
+   "components": [
+    {
+     "name": {
+      "en": "Turbochargers",
+      "pt": "Turbocompressores"
+     },
+     "qualifier": {
+      "en": "All internals available",
+      "pt": "Todos os internos disponíveis"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m25-sensors",
+   "lineId": "mak-m25",
+   "familyId": "sensors",
+   "components": [
+    {
+     "name": {
+      "en": "Oil mist detector",
+      "pt": "Detector de névoa de óleo"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Temperature & speed sensors",
+      "pt": "Sensores de temperatura e rotação"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Pressure transmitters, switches and gauges",
+      "pt": "Transmissores de pressão, pressostatos e manômetros"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m25-systems",
+   "lineId": "mak-m25",
+   "familyId": "systems",
+   "components": [
+    {
+     "name": {
+      "en": "Bellows",
+      "pt": "Foles"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Vibration dampers",
+      "pt": "Amortecedores de vibração"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Camshaft / crankshaft",
+      "pt": "Eixo de comando / virabrequim"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m25-tools",
+   "lineId": "mak-m25",
+   "familyId": "tools",
+   "components": [
+    {
+     "name": {
+      "en": "Special tools",
+      "pt": "Ferramentas especiais"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Engine performance analyser",
+      "pt": "Analisador de desempenho do motor"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MaK - M25 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m32-heads",
+   "lineId": "mak-m32",
+   "familyId": "heads",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder heads",
+      "pt": "Cabeçotes"
+     },
+     "qualifier": {
+      "en": "Bare & complete (Certified)",
+      "pt": "Nu e completo (Certified)"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level",
+   "image": {
+    "src": "/assets/products/mak-m32-heads.webp",
+    "sourceImage": "mak-m32/p01-xref71.jpeg",
+    "origin": "source-pdf"
+   }
+  },
+  {
+   "id": "mak-m32-valves",
+   "lineId": "mak-m32",
+   "familyId": "valves",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder head components: valves, seats, guides and rotators",
+      "pt": "Componentes de cabeçote: válvulas, sedes, guias e rotadores"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Indicator cocks",
+      "pt": "Válvulas indicadoras"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Springs",
+      "pt": "Molas"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Safety valves",
+      "pt": "Válvulas de segurança"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Starting air valve",
+      "pt": "Válvula de ar de partida"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Valve train: rollers, pins, bushes",
+      "pt": "Trem de válvulas: roletes, pinos, buchas"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     1,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m32-pistons",
+   "lineId": "mak-m32",
+   "familyId": "pistons",
+   "components": [
+    {
+     "name": {
+      "en": "Piston complete",
+      "pt": "Pistão completo"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Piston pin",
+      "pt": "Pino do pistão"
+     },
+     "qualifier": {
+      "en": "US tested",
+      "pt": "US tested"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Liner",
+      "pt": "Camisa"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m32-rings",
+   "lineId": "mak-m32",
+   "familyId": "rings",
+   "components": [
+    {
+     "name": {
+      "en": "Piston rings",
+      "pt": "Anéis de pistão"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Anti-polishing rings",
+      "pt": "Anéis antipolimento"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m32-rods",
+   "lineId": "mak-m32",
+   "familyId": "rods",
+   "components": [
+    {
+     "name": {
+      "en": "Critical fasteners",
+      "pt": "Fixadores críticos"
+     },
+     "qualifier": {
+      "en": "Class certified",
+      "pt": "Class certified"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m32-fuel",
+   "lineId": "mak-m32",
+   "familyId": "fuel",
+   "components": [
+    {
+     "name": {
+      "en": "Fuel injection pump",
+      "pt": "Bomba injetora"
+     },
+     "qualifier": {
+      "en": "All internals also available",
+      "pt": "Todos os internos também disponíveis"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Fuel injector",
+      "pt": "Injetor"
+     },
+     "qualifier": {
+      "en": "All internals also available",
+      "pt": "Todos os internos também disponíveis"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Pump element",
+      "pt": "Elemento de bomba"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Nozzles",
+      "pt": "Bicos"
+     },
+     "qualifier": {
+      "en": "Cooled and uncooled",
+      "pt": "Refrigerados e não refrigerados"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "High pressure pipe",
+      "pt": "Tubo de alta pressão"
+     },
+     "qualifier": {
+      "en": "2500 bar tested",
+      "pt": "Testado a 2500 bar"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Fuel pump train: rollers, pins, bushes",
+      "pt": "Acionamento da bomba de combustível: roletes, pinos, buchas"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Flexible hoses / fuel transfer pipes",
+      "pt": "Mangueiras flexíveis / tubos de transferência de combustível"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Fuel feed pump",
+      "pt": "Bomba de alimentação de combustível"
+     },
+     "page": 4
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     1,
+     3,
+     4
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m32-bearings",
+   "lineId": "mak-m32",
+   "familyId": "bearings",
+   "components": [
+    {
+     "name": {
+      "en": "Bearings (main, conrod, thrust washer)",
+      "pt": "Bronzinas (mancal, biela, arruela de encosto)"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Bushes (GP, camshaft etc)",
+      "pt": "Buchas (pino do pistão, comando etc.)"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m32-pumps",
+   "lineId": "mak-m32",
+   "familyId": "pumps",
+   "components": [
+    {
+     "name": {
+      "en": "LO pumps",
+      "pt": "Bombas de óleo lubrificante"
+     },
+     "page": 4
+    },
+    {
+     "name": {
+      "en": "Water pumps",
+      "pt": "Bombas de água"
+     },
+     "page": 4
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     4
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m32-seals",
+   "lineId": "mak-m32",
+   "familyId": "seals",
+   "components": [
+    {
+     "name": {
+      "en": "Sealing sets",
+      "pt": "Jogos de vedação"
+     },
+     "page": 4
+    },
+    {
+     "name": {
+      "en": "Gasket set",
+      "pt": "Jogo de juntas"
+     },
+     "qualifier": {
+      "en": "Air, water, lube oil systems",
+      "pt": "Sistemas de ar, água e óleo lubrificante"
+     },
+     "page": 4
+    },
+    {
+     "name": {
+      "en": "Filter candles, pipe unions and fittings",
+      "pt": "Velas de filtro, uniões e conexões de tubo"
+     },
+     "page": 4
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     4
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m32-turbo",
+   "lineId": "mak-m32",
+   "familyId": "turbo",
+   "components": [
+    {
+     "name": {
+      "en": "Turbochargers",
+      "pt": "Turbocompressores"
+     },
+     "qualifier": {
+      "en": "All internals available",
+      "pt": "Todos os internos disponíveis"
+     },
+     "page": 4
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     4
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m32-sensors",
+   "lineId": "mak-m32",
+   "familyId": "sensors",
+   "components": [
+    {
+     "name": {
+      "en": "Oil mist detector",
+      "pt": "Detector de névoa de óleo"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Temperature & speed sensors",
+      "pt": "Sensores de temperatura e rotação"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Pressure transmitters, switches and gauges",
+      "pt": "Transmissores de pressão, pressostatos e manômetros"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m32-systems",
+   "lineId": "mak-m32",
+   "familyId": "systems",
+   "components": [
+    {
+     "name": {
+      "en": "Control linkages",
+      "pt": "Articulações de controle"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Rubber bellows",
+      "pt": "Foles de borracha"
+     },
+     "qualifier": {
+      "en": "EPDM / NBR",
+      "pt": "EPDM / NBR"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Bellows",
+      "pt": "Foles"
+     },
+     "qualifier": {
+      "en": "Inconel sleeve",
+      "pt": "Luva de Inconel"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Thermostatic elements",
+      "pt": "Elementos termostáticos"
+     },
+     "qualifier": {
+      "en": "LO, HT/LT water",
+      "pt": "Óleo lubrificante, água HT/LT"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Vibration dampers",
+      "pt": "Amortecedores de vibração"
+     },
+     "page": 4
+    },
+    {
+     "name": {
+      "en": "Camshaft / crankshaft",
+      "pt": "Eixo de comando / virabrequim"
+     },
+     "page": 4
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     3,
+     4
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "mak-m32-tools",
+   "lineId": "mak-m32",
+   "familyId": "tools",
+   "components": [
+    {
+     "name": {
+      "en": "Special tools",
+      "pt": "Ferramentas especiais"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Engine performance analyser",
+      "pt": "Analisador de desempenho do motor"
+     },
+     "page": 4
+    }
+   ],
+   "source": {
+    "file": "MaK - M32 FLYER.pdf",
+    "pages": [
+     3,
+     4
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-23-30-heads",
+   "lineId": "man-23-30",
+   "familyId": "heads",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder heads",
+      "pt": "Cabeçotes"
+     },
+     "qualifier": {
+      "en": "Bare & complete (Certified)",
+      "pt": "Nu e completo (Certified)"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-23-30-valves",
+   "lineId": "man-23-30",
+   "familyId": "valves",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder head components: valves, seats, guides and rotators",
+      "pt": "Componentes de cabeçote: válvulas, sedes, guias e rotadores"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Indicator valve",
+      "pt": "Válvula indicadora"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Safety valves",
+      "pt": "Válvulas de segurança"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Valve train components",
+      "pt": "Componentes do trem de válvulas"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-23-30-pistons",
+   "lineId": "man-23-30",
+   "familyId": "pistons",
+   "components": [
+    {
+     "name": {
+      "en": "Piston complete",
+      "pt": "Pistão completo"
+     },
+     "qualifier": {
+      "en": "With certification",
+      "pt": "Com certificação"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Piston pin",
+      "pt": "Pino do pistão"
+     },
+     "qualifier": {
+      "en": "US tested",
+      "pt": "US tested"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Liner",
+      "pt": "Camisa"
+     },
+     "qualifier": {
+      "en": "With certification",
+      "pt": "Com certificação"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-23-30-rings",
+   "lineId": "man-23-30",
+   "familyId": "rings",
+   "components": [
+    {
+     "name": {
+      "en": "Piston rings",
+      "pt": "Anéis de pistão"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Anti-polishing rings",
+      "pt": "Anéis antipolimento"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-23-30-rods",
+   "lineId": "man-23-30",
+   "familyId": "rods",
+   "components": [
+    {
+     "name": {
+      "en": "Connecting rod",
+      "pt": "Biela"
+     },
+     "qualifier": {
+      "en": "With BV certification",
+      "pt": "Com certificação BV"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Critical fasteners",
+      "pt": "Fixadores críticos"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     1,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level",
+   "image": {
+    "src": "/assets/products/man-23-30-rods.webp",
+    "sourceImage": "man-23-30/p01-xref44.jpeg",
+    "origin": "source-pdf"
+   }
+  },
+  {
+   "id": "man-23-30-fuel",
+   "lineId": "man-23-30",
+   "familyId": "fuel",
+   "components": [
+    {
+     "name": {
+      "en": "Fuel injection pumps / elements",
+      "pt": "Bombas injetoras / elementos"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Fuel injectors and nozzles",
+      "pt": "Injetores e bicos"
+     },
+     "qualifier": {
+      "en": "All internals also available",
+      "pt": "Todos os internos também disponíveis"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "High pressure pipe",
+      "pt": "Tubo de alta pressão"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-23-30-bearings",
+   "lineId": "man-23-30",
+   "familyId": "bearings",
+   "components": [
+    {
+     "name": {
+      "en": "Bearings & bushes (main, conrod, thrust washer)",
+      "pt": "Bronzinas e buchas (mancal, biela, arruela de encosto)"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-23-30-pumps",
+   "lineId": "man-23-30",
+   "familyId": "pumps",
+   "components": [
+    {
+     "name": {
+      "en": "LO pumps",
+      "pt": "Bombas de óleo lubrificante"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Water pumps",
+      "pt": "Bombas de água"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-23-30-seals",
+   "lineId": "man-23-30",
+   "familyId": "seals",
+   "components": [
+    {
+     "name": {
+      "en": "Sealing sets",
+      "pt": "Jogos de vedação"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Gasket set",
+      "pt": "Jogo de juntas"
+     },
+     "qualifier": {
+      "en": "Air, water, lube oil systems",
+      "pt": "Sistemas de ar, água e óleo lubrificante"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Filter candles, pipe unions and fittings",
+      "pt": "Velas de filtro, uniões e conexões de tubo"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-23-30-turbo",
+   "lineId": "man-23-30",
+   "familyId": "turbo",
+   "components": [
+    {
+     "name": {
+      "en": "Turbochargers",
+      "pt": "Turbocompressores"
+     },
+     "qualifier": {
+      "en": "All internals available",
+      "pt": "Todos os internos disponíveis"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-23-30-sensors",
+   "lineId": "man-23-30",
+   "familyId": "sensors",
+   "components": [
+    {
+     "name": {
+      "en": "Oil mist detector",
+      "pt": "Detector de névoa de óleo"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Temperature & speed sensors",
+      "pt": "Sensores de temperatura e rotação"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Pressure transmitters, switches and gauges",
+      "pt": "Transmissores de pressão, pressostatos e manômetros"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-23-30-systems",
+   "lineId": "man-23-30",
+   "familyId": "systems",
+   "components": [
+    {
+     "name": {
+      "en": "Bellows",
+      "pt": "Foles"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Starting air motor",
+      "pt": "Motor de partida a ar"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Vibration dampers",
+      "pt": "Amortecedores de vibração"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Camshaft / crankshaft",
+      "pt": "Eixo de comando / virabrequim"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-23-30-tools",
+   "lineId": "man-23-30",
+   "familyId": "tools",
+   "components": [
+    {
+     "name": {
+      "en": "Engine performance analyser",
+      "pt": "Analisador de desempenho do motor"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 23-30 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-28-32-heads",
+   "lineId": "man-28-32",
+   "familyId": "heads",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder heads",
+      "pt": "Cabeçotes"
+     },
+     "qualifier": {
+      "en": "Bare & complete (Certified)",
+      "pt": "Nu e completo (Certified)"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-28-32-valves",
+   "lineId": "man-28-32",
+   "familyId": "valves",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder head components: valves, seats, guides and rotators",
+      "pt": "Componentes de cabeçote: válvulas, sedes, guias e rotadores"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Indicator valve",
+      "pt": "Válvula indicadora"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Safety valves",
+      "pt": "Válvulas de segurança"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Valve train components",
+      "pt": "Componentes do trem de válvulas"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Tappet & rollers",
+      "pt": "Tuchos e roletes"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     1,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-28-32-pistons",
+   "lineId": "man-28-32",
+   "familyId": "pistons",
+   "components": [
+    {
+     "name": {
+      "en": "Piston complete",
+      "pt": "Pistão completo"
+     },
+     "qualifier": {
+      "en": "With certification",
+      "pt": "Com certificação"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Piston pin",
+      "pt": "Pino do pistão"
+     },
+     "qualifier": {
+      "en": "US tested",
+      "pt": "US tested"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Liner",
+      "pt": "Camisa"
+     },
+     "qualifier": {
+      "en": "With certification",
+      "pt": "Com certificação"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-28-32-rings",
+   "lineId": "man-28-32",
+   "familyId": "rings",
+   "components": [
+    {
+     "name": {
+      "en": "Piston rings",
+      "pt": "Anéis de pistão"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Anti-polishing rings",
+      "pt": "Anéis antipolimento"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-28-32-rods",
+   "lineId": "man-28-32",
+   "familyId": "rods",
+   "components": [
+    {
+     "name": {
+      "en": "Connecting rod",
+      "pt": "Biela"
+     },
+     "qualifier": {
+      "en": "With BV certification",
+      "pt": "Com certificação BV"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Critical fasteners",
+      "pt": "Fixadores críticos"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     1,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level",
+   "image": {
+    "src": "/assets/products/man-28-32-rods.webp",
+    "sourceImage": "man-28-32/p01-xref37.jpeg",
+    "origin": "source-pdf"
+   }
+  },
+  {
+   "id": "man-28-32-fuel",
+   "lineId": "man-28-32",
+   "familyId": "fuel",
+   "components": [
+    {
+     "name": {
+      "en": "Fuel injection pumps / elements",
+      "pt": "Bombas injetoras / elementos"
+     },
+     "qualifier": {
+      "en": "Elements with WC/C coating",
+      "pt": "Elementos com revestimento WC/C"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Fuel injectors and nozzles",
+      "pt": "Injetores e bicos"
+     },
+     "qualifier": {
+      "en": "All internals also available",
+      "pt": "Todos os internos também disponíveis"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "High pressure pipe",
+      "pt": "Tubo de alta pressão"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-28-32-bearings",
+   "lineId": "man-28-32",
+   "familyId": "bearings",
+   "components": [
+    {
+     "name": {
+      "en": "Bearings & bushes (main, conrod, thrust washer)",
+      "pt": "Bronzinas e buchas (mancal, biela, arruela de encosto)"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-28-32-pumps",
+   "lineId": "man-28-32",
+   "familyId": "pumps",
+   "components": [
+    {
+     "name": {
+      "en": "LO pumps",
+      "pt": "Bombas de óleo lubrificante"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-28-32-seals",
+   "lineId": "man-28-32",
+   "familyId": "seals",
+   "components": [
+    {
+     "name": {
+      "en": "Sealing sets",
+      "pt": "Jogos de vedação"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Gasket set",
+      "pt": "Jogo de juntas"
+     },
+     "qualifier": {
+      "en": "Air, water, lube oil systems",
+      "pt": "Sistemas de ar, água e óleo lubrificante"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Filter candles, pipe unions and fittings",
+      "pt": "Velas de filtro, uniões e conexões de tubo"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-28-32-turbo",
+   "lineId": "man-28-32",
+   "familyId": "turbo",
+   "components": [
+    {
+     "name": {
+      "en": "Turbochargers",
+      "pt": "Turbocompressores"
+     },
+     "qualifier": {
+      "en": "All internals available",
+      "pt": "Todos os internos disponíveis"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-28-32-sensors",
+   "lineId": "man-28-32",
+   "familyId": "sensors",
+   "components": [
+    {
+     "name": {
+      "en": "Oil mist detector",
+      "pt": "Detector de névoa de óleo"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Temperature & speed sensors",
+      "pt": "Sensores de temperatura e rotação"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Pressure transmitters, switches and gauges",
+      "pt": "Transmissores de pressão, pressostatos e manômetros"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-28-32-systems",
+   "lineId": "man-28-32",
+   "familyId": "systems",
+   "components": [
+    {
+     "name": {
+      "en": "Steel & flexible bellows",
+      "pt": "Foles de aço e flexíveis"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Starting air motor",
+      "pt": "Motor de partida a ar"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Vibration dampers",
+      "pt": "Amortecedores de vibração"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Camshaft / crankshaft",
+      "pt": "Eixo de comando / virabrequim"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "man-28-32-tools",
+   "lineId": "man-28-32",
+   "familyId": "tools",
+   "components": [
+    {
+     "name": {
+      "en": "Engine performance analyser",
+      "pt": "Analisador de desempenho do motor"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "MAN 28-32 FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "himsen-heads",
+   "lineId": "himsen",
+   "familyId": "heads",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder heads",
+      "pt": "Cabeçotes"
+     },
+     "qualifier": {
+      "en": "Bare & complete (Certified)",
+      "pt": "Nu e completo (Certified)"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "HIMSEN - FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level",
+   "image": {
+    "src": "/assets/products/himsen-heads.webp",
+    "sourceImage": "himsen/p01-xref47.jpeg",
+    "origin": "source-pdf"
+   }
+  },
+  {
+   "id": "himsen-valves",
+   "lineId": "himsen",
+   "familyId": "valves",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder head components: valves, seats, guides and rotators",
+      "pt": "Componentes de cabeçote: válvulas, sedes, guias e rotadores"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Rocker arms, brackets, indicator and safety valves",
+      "pt": "Balancins, suportes, válvulas indicadoras e de segurança"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "HIMSEN - FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "himsen-pistons",
+   "lineId": "himsen",
+   "familyId": "pistons",
+   "components": [
+    {
+     "name": {
+      "en": "Piston",
+      "pt": "Pistão"
+     },
+     "qualifier": {
+      "en": "EIAPP compliant",
+      "pt": "EIAPP compliant"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Gudgeon pin",
+      "pt": "Pino do pistão"
+     },
+     "qualifier": {
+      "en": "US tested",
+      "pt": "US tested"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Cylinder liners",
+      "pt": "Camisas de cilindro"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "HIMSEN - FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level",
+   "image": {
+    "src": "/assets/products/himsen-pistons.webp",
+    "sourceImage": "himsen/p01-xref20.jpeg",
+    "origin": "source-pdf"
+   }
+  },
+  {
+   "id": "himsen-rings",
+   "lineId": "himsen",
+   "familyId": "rings",
+   "components": [
+    {
+     "name": {
+      "en": "Piston rings",
+      "pt": "Anéis de pistão"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Anti-polishing rings",
+      "pt": "Anéis antipolimento"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "HIMSEN - FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "himsen-rods",
+   "lineId": "himsen",
+   "familyId": "rods",
+   "components": [
+    {
+     "name": {
+      "en": "Critical fasteners: for pistons, con-rods, etc",
+      "pt": "Fixadores críticos: para pistões, bielas etc."
+     },
+     "qualifier": {
+      "en": "Certified",
+      "pt": "Certified"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "HIMSEN - FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "himsen-fuel",
+   "lineId": "himsen",
+   "familyId": "fuel",
+   "components": [
+    {
+     "name": {
+      "en": "Fuel injection pumps",
+      "pt": "Bombas injetoras"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Fuel injection valve spares: spring guide, push rod, etc.",
+      "pt": "Peças de válvula injetora: guia de mola, haste etc."
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "High pressure pipes & connection pieces",
+      "pt": "Tubos de alta pressão e peças de conexão"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Fuel tappet assembly: roller, tappet pin etc.",
+      "pt": "Conjunto de tucho de combustível: rolete, pino etc."
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "HIMSEN - FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "himsen-bearings",
+   "lineId": "himsen",
+   "familyId": "bearings",
+   "components": [
+    {
+     "name": {
+      "en": "Bearings (main, C/R, thrust)",
+      "pt": "Bronzinas (mancal, biela, encosto)"
+     },
+     "qualifier": {
+      "en": "Undersizes available ex-stock",
+      "pt": "Sob medidas disponíveis ex-stock (conforme flyer)"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Bushes: camshaft, GP, etc",
+      "pt": "Buchas: comando, pino do pistão etc."
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "HIMSEN - FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "himsen-seals",
+   "lineId": "himsen",
+   "familyId": "seals",
+   "components": [
+    {
+     "name": {
+      "en": "Centrifugal filter",
+      "pt": "Filtro centrífugo"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Filters",
+      "pt": "Filtros"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Gaskets & sealing sets",
+      "pt": "Juntas e jogos de vedação"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "HIMSEN - FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "himsen-sensors",
+   "lineId": "himsen",
+   "familyId": "sensors",
+   "components": [
+    {
+     "name": {
+      "en": "Pressure & temperature indicators / sensors / transmitters / gauges",
+      "pt": "Indicadores, sensores, transmissores e manômetros de pressão e temperatura"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "HIMSEN - FLYER.pdf",
+    "pages": [
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "himsen-systems",
+   "lineId": "himsen",
+   "familyId": "systems",
+   "components": [
+    {
+     "name": {
+      "en": "Camshaft unit for cylinder section",
+      "pt": "Unidade de comando por seção de cilindro"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Rubber bellows",
+      "pt": "Foles de borracha"
+     },
+     "qualifier": {
+      "en": "EPDM: water. NBR: oil",
+      "pt": "EPDM: água. NBR: óleo"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Air starting motor",
+      "pt": "Motor de partida a ar"
+     },
+     "qualifier": {
+      "en": "Complete and repair kits",
+      "pt": "Completo e kits de reparo"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Thermostatic elements",
+      "pt": "Elementos termostáticos"
+     },
+     "page": 3
+    },
+    {
+     "name": {
+      "en": "Pressure reducing units",
+      "pt": "Unidades redutoras de pressão"
+     },
+     "page": 3
+    }
+   ],
+   "source": {
+    "file": "HIMSEN - FLYER.pdf",
+    "pages": [
+     2,
+     3
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level",
+   "image": {
+    "src": "/assets/products/himsen-systems.webp",
+    "sourceImage": "himsen/p02-xref80.jpeg",
+    "origin": "source-pdf"
+   }
+  },
+  {
+   "id": "yanmar-heads",
+   "lineId": "yanmar",
+   "familyId": "heads",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder heads",
+      "pt": "Cabeçotes"
+     },
+     "qualifier": {
+      "en": "Bare & complete (Certified)",
+      "pt": "Nu e completo (Certified)"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "YANMAR FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "yanmar-valves",
+   "lineId": "yanmar",
+   "familyId": "valves",
+   "components": [
+    {
+     "name": {
+      "en": "Cylinder head components: valves, seats, guides and rotators",
+      "pt": "Componentes de cabeçote: válvulas, sedes, guias e rotadores"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Rocker arms, brackets, indicator and safety valves",
+      "pt": "Balancins, suportes, válvulas indicadoras e de segurança"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "YANMAR FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "yanmar-pistons",
+   "lineId": "yanmar",
+   "familyId": "pistons",
+   "components": [
+    {
+     "name": {
+      "en": "Piston",
+      "pt": "Pistão"
+     },
+     "qualifier": {
+      "en": "EIAPP compliant",
+      "pt": "EIAPP compliant"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Gudgeon pin",
+      "pt": "Pino do pistão"
+     },
+     "qualifier": {
+      "en": "US tested",
+      "pt": "US tested"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Cylinder liners",
+      "pt": "Camisas de cilindro"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "YANMAR FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "yanmar-rings",
+   "lineId": "yanmar",
+   "familyId": "rings",
+   "components": [
+    {
+     "name": {
+      "en": "Piston rings",
+      "pt": "Anéis de pistão"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Anti-polishing rings",
+      "pt": "Anéis antipolimento"
+     },
+     "page": 1
+    }
+   ],
+   "source": {
+    "file": "YANMAR FLYER.pdf",
+    "pages": [
+     1
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "yanmar-fuel",
+   "lineId": "yanmar",
+   "familyId": "fuel",
+   "components": [
+    {
+     "name": {
+      "en": "Fuel injection equipment",
+      "pt": "Equipamento de injeção de combustível"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "YANMAR FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "yanmar-bearings",
+   "lineId": "yanmar",
+   "familyId": "bearings",
+   "components": [
+    {
+     "name": {
+      "en": "Bearings, thrust washers",
+      "pt": "Bronzinas, arruelas de encosto"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "YANMAR FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "yanmar-pumps",
+   "lineId": "yanmar",
+   "familyId": "pumps",
+   "components": [
+    {
+     "name": {
+      "en": "Lube oil & cooling water pump",
+      "pt": "Bomba de óleo lubrificante e de água de arrefecimento"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "YANMAR FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "yanmar-seals",
+   "lineId": "yanmar",
+   "familyId": "seals",
+   "components": [
+    {
+     "name": {
+      "en": "Centrifugal filters",
+      "pt": "Filtros centrífugos"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Filters & strainers",
+      "pt": "Filtros e ralos"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Gasket and sealing sets",
+      "pt": "Juntas e jogos de vedação"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "YANMAR FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "yanmar-systems",
+   "lineId": "yanmar",
+   "familyId": "systems",
+   "components": [
+    {
+     "name": {
+      "en": "Air starting motor",
+      "pt": "Motor de partida a ar"
+     },
+     "qualifier": {
+      "en": "Complete and repair kits",
+      "pt": "Completo e kits de reparo"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Shafts & gears",
+      "pt": "Eixos e engrenagens"
+     },
+     "page": 2
+    },
+    {
+     "name": {
+      "en": "Compensators / bellows",
+      "pt": "Compensadores / foles"
+     },
+     "page": 2
+    }
+   ],
+   "source": {
+    "file": "YANMAR FLYER.pdf",
+    "pages": [
+     2
+    ],
+    "date": "2025-07-14"
+   },
+   "status": "family-level"
+  },
+  {
+   "id": "imes-epm-xp-plus",
+   "lineId": "imes-epm-xp-plus",
+   "familyId": "analyzers",
+   "title": {
+    "en": "Engine analyser EPM-XP plus NG",
+    "pt": "Analisador de motor EPM-XP plus NG"
+   },
+   "summary": {
+    "en": "Combustion pressure measurement on 2 and 4-stroke diesel engines.",
+    "pt": "Medição de pressão de combustão em motores diesel 2 e 4 tempos."
+   },
+   "components": [
+    {
+     "name": {
+      "en": "Advanced algorithm for TDC correction",
+      "pt": "Algoritmo avançado de correção de PMS (TDC)"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "IPOWER, IMEP and Pcomp calculation",
+      "pt": "Cálculo de IPOWER, IMEP e Pcomp"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Determination of ignition start",
+      "pt": "Determinação do início de ignição"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "HTT-06 cylinder pressure sensor",
+      "pt": "Sensor de pressão de cilindro HTT-06"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Advanced trending functions",
+      "pt": "Funções avançadas de tendência"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "One visualisation software for all device types",
+      "pt": "Um software de visualização para todos os aparelhos"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Automatic data transfer to IPE software",
+      "pt": "Transferência automática de dados para o software IPE"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Option: firmware upgrade to EPM-XP plus-vibro incl. vibroacoustic sensor",
+      "pt": "Opção: upgrade de firmware para EPM-XP plus-vibro com sensor vibroacústico"
+     },
+     "page": 1
+    }
+   ],
+   "specs": [
+    {
+     "label": {
+      "en": "Measuring range",
+      "pt": "Faixa de medição"
+     },
+     "value": "0 to 300 bar"
+    },
+    {
+     "label": {
+      "en": "Accuracy (incl. HTT sensor)",
+      "pt": "Exatidão (com sensor HTT)"
+     },
+     "value": "±0.5% full scale (static)"
+    },
+    {
+     "label": {
+      "en": "Sampling resolution",
+      "pt": "Resolução de amostragem"
+     },
+     "value": "0.1 °CA"
+    },
+    {
+     "label": {
+      "en": "Max. temperature at measuring cell",
+      "pt": "Temperatura máx. na célula"
+     },
+     "value": "300 °C (1 minute at 350 °C)"
+    },
+    {
+     "label": {
+      "en": "Storing capacity",
+      "pt": "Armazenamento"
+     },
+     "value": "5 engines, 20 measurements each"
+    },
+    {
+     "label": {
+      "en": "Online measurement",
+      "pt": "Medição online"
+     },
+     "value": "USB / Ethernet cable"
+    },
+    {
+     "label": {
+      "en": "Interface",
+      "pt": "Interface"
+     },
+     "value": "USB 2.0"
+    },
+    {
+     "label": {
+      "en": "Battery",
+      "pt": "Bateria"
+     },
+     "value": "4 × NiMH AAA 930 mAh, more than 20 hours"
+    },
+    {
+     "label": {
+      "en": "Weight incl. sensor and adaptor",
+      "pt": "Peso com sensor e adaptador"
+     },
+     "value": "1100 g"
+    },
+    {
+     "label": {
+      "en": "Dimension incl. protection cover",
+      "pt": "Dimensões com capa"
+     },
+     "value": "210 × 100 × 80 mm"
+    },
+    {
+     "label": {
+      "en": "2-stroke engines",
+      "pt": "Motores 2 tempos"
+     },
+     "value": "40 to 950 RPM"
+    },
+    {
+     "label": {
+      "en": "4-stroke engines",
+      "pt": "Motores 4 tempos"
+     },
+     "value": "200 to 1800 RPM"
+    }
+   ],
+   "manufacturerPartNumbers": [
+    {
+     "pn": "IW-1711",
+     "label": {
+      "en": "EPM-XP plus incl. instrument case",
+      "pt": "EPM-XP plus com maleta"
+     }
+    },
+    {
+     "pn": "IW-1713",
+     "label": {
+      "en": "Option: firmware upgrade to plus-vibro incl. vibroacoustic sensor",
+      "pt": "Opção: upgrade de firmware para plus-vibro com sensor vibroacústico"
+     }
+    },
+    {
+     "pn": "IW-8050",
+     "label": {
+      "en": "Option: IMES Performance Evaluation software (IPE)",
+      "pt": "Opção: software IMES Performance Evaluation (IPE)"
+     }
+    },
+    {
+     "pn": "IW-1574",
+     "label": {
+      "en": "Option: pressure pump coupling for Thompson adaptor",
+      "pt": "Opção: acoplamento de bomba de pressão para adaptador Thompson"
+     }
+    },
+    {
+     "pn": "IW-1571",
+     "label": {
+      "en": "Option: thread cleaner for Thompson thread",
+      "pt": "Opção: limpador de rosca Thompson"
+     }
+    }
+   ],
+   "manufacturer": "IMES GmbH",
+   "image": {
+    "src": "/assets/products/imes-epm-xp-plus.webp",
+    "sourceImage": "imes-epm-xp-plus/p01-xref791.jpeg",
+    "origin": "source-pdf"
+   },
+   "source": {
+    "file": "EPM-XP PLUS NG.pdf",
+    "pages": [
+     1,
+     2
+    ],
+    "date": "2023-06"
+   },
+   "status": "verify-current-version"
+  },
+  {
+   "id": "imes-epm-xp-plus-vibro",
+   "lineId": "imes-epm-xp-plus-vibro",
+   "familyId": "analyzers",
+   "title": {
+    "en": "Engine analyser EPM-XP plus-vibro NG",
+    "pt": "Analisador de motor EPM-XP plus-vibro NG"
+   },
+   "summary": {
+    "en": "Combustion pressure and vibro-acoustic measurement on 2 and 4-stroke diesel engines.",
+    "pt": "Medição de pressão de combustão e vibroacústica em motores diesel 2 e 4 tempos."
+   },
+   "components": [
+    {
+     "name": {
+      "en": "Advanced algorithm for TDC correction",
+      "pt": "Algoritmo avançado de correção de PMS (TDC)"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "IPOWER, IMEP and Pcomp calculation",
+      "pt": "Cálculo de IPOWER, IMEP e Pcomp"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Determination of ignition start",
+      "pt": "Determinação do início de ignição"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "HTT-06 cylinder pressure sensor",
+      "pt": "Sensor de pressão de cilindro HTT-06"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Vibro-acoustic monitoring",
+      "pt": "Monitoramento vibroacústico"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Advanced trending functions",
+      "pt": "Funções avançadas de tendência"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "One visualisation software for all device types",
+      "pt": "Um software de visualização para todos os aparelhos"
+     },
+     "page": 1
+    },
+    {
+     "name": {
+      "en": "Automatic data transfer to IPE software",
+      "pt": "Transferência automática de dados para o software IPE"
+     },
+     "page": 1
+    }
+   ],
+   "specs": [
+    {
+     "label": {
+      "en": "Measuring range",
+      "pt": "Faixa de medição"
+     },
+     "value": "0 to 300 bar"
+    },
+    {
+     "label": {
+      "en": "Accuracy (incl. HTT sensor)",
+      "pt": "Exatidão (com sensor HTT)"
+     },
+     "value": "±0.5% full scale (static)"
+    },
+    {
+     "label": {
+      "en": "Sampling resolution",
+      "pt": "Resolução de amostragem"
+     },
+     "value": "0.1 °CA"
+    },
+    {
+     "label": {
+      "en": "Max. temperature at measuring cell",
+      "pt": "Temperatura máx. na célula"
+     },
+     "value": "300 °C (1 minute at 350 °C)"
+    },
+    {
+     "label": {
+      "en": "Storing capacity",
+      "pt": "Armazenamento"
+     },
+     "value": "5 engines, 20 measurements each"
+    },
+    {
+     "label": {
+      "en": "Online measurement",
+      "pt": "Medição online"
+     },
+     "value": "USB / Ethernet cable"
+    },
+    {
+     "label": {
+      "en": "Interface",
+      "pt": "Interface"
+     },
+     "value": "USB 2.0"
+    },
+    {
+     "label": {
+      "en": "Battery",
+      "pt": "Bateria"
+     },
+     "value": "4 × NiMH AAA 930 mAh, more than 20 hours"
+    },
+    {
+     "label": {
+      "en": "Weight incl. sensor and adaptor",
+      "pt": "Peso com sensor e adaptador"
+     },
+     "value": "1100 g"
+    },
+    {
+     "label": {
+      "en": "Dimension incl. protection cover",
+      "pt": "Dimensões com capa"
+     },
+     "value": "210 × 100 × 80 mm"
+    },
+    {
+     "label": {
+      "en": "2-stroke engines",
+      "pt": "Motores 2 tempos"
+     },
+     "value": "40 to 950 RPM"
+    },
+    {
+     "label": {
+      "en": "4-stroke engines",
+      "pt": "Motores 4 tempos"
+     },
+     "value": "200 to 1800 RPM"
+    }
+   ],
+   "manufacturerPartNumbers": [
+    {
+     "pn": "IW-1716",
+     "label": {
+      "en": "EPM-XP plus-vibro incl. instrument case",
+      "pt": "EPM-XP plus-vibro com maleta"
+     }
+    },
+    {
+     "pn": "IW-8050",
+     "label": {
+      "en": "Option: IMES Performance Evaluation software (IPE)",
+      "pt": "Opção: software IMES Performance Evaluation (IPE)"
+     }
+    },
+    {
+     "pn": "IW-1574",
+     "label": {
+      "en": "Option: pressure pump coupling for Thompson adaptor",
+      "pt": "Opção: acoplamento de bomba de pressão para adaptador Thompson"
+     }
+    },
+    {
+     "pn": "IW-1571",
+     "label": {
+      "en": "Option: thread cleaner for Thompson thread",
+      "pt": "Opção: limpador de rosca Thompson"
+     }
+    }
+   ],
+   "manufacturer": "IMES GmbH",
+   "image": {
+    "src": "/assets/products/imes-epm-xp-plus-vibro.webp",
+    "sourceImage": "imes-epm-xp-plus-vibro/p01-xref800.jpeg",
+    "origin": "source-pdf"
+   },
+   "source": {
+    "file": "EPM XP - PLUS VIBRO NG.pdf",
+    "pages": [
+     1,
+     2
+    ],
+    "date": "2023-06"
+   },
+   "status": "verify-current-version"
+  }
+ ],
+ "scopeOnly": {
+  "source": {
+   "file": "MPI INTRODUCTION.pdf",
+   "pages": [
+    2
+   ],
+   "date": "2025-10-25"
+  },
+  "engines": [
+   {
+    "brand": "Wärtsilä",
+    "models": [
+     "VASA 32/LN/DF/V34SG",
+     "W32E"
+    ]
+   },
+   {
+    "brand": "MAN",
+    "models": [
+     "16/24",
+     "21/31",
+     "27/38"
+    ]
+   },
+   {
+    "brand": "MaK",
+    "models": [
+     "M20"
+    ]
+   },
+   {
+    "brand": "Bergen",
+    "models": [
+     "K series",
+     "C series",
+     "B series"
+    ]
+   },
+   {
+    "brand": "Caterpillar",
+    "models": []
+   },
+   {
+    "brand": "Cummins",
+    "models": []
+   }
+  ],
+  "turbochargers": [
+   "ABB",
+   "KBB",
+   "MAN"
+  ],
+  "separators": [
+   "Alfa Laval",
+   "Mitsubishi",
+   "GEA Westfalia"
+  ]
+ }
+}
