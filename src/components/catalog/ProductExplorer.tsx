@@ -384,6 +384,35 @@ const X = {
   },
 };
 
+/** Imagem de referência publicada pelo próprio fabricante (crédito no selo). */
+const EQUIP: Record<string, { src: string; credit: string; model: string }> = {
+  "Wärtsilä": { src: "/assets/equipment/wartsila.webp", credit: "wartsila.com", model: "Wärtsilä 20" },
+  MAN: { src: "/assets/equipment/man.webp", credit: "everllence.com", model: "MAN L23/30H Mk3" },
+  MaK: { src: "/assets/equipment/mak.webp", credit: "cat.com", model: "MaK M 32 E" },
+  "Hyundai HiMSEN": { src: "/assets/equipment/himsen.webp", credit: "hyundai-engine.com", model: "HiMSEN H21/32" },
+  IMES: { src: "/assets/equipment/imes.webp", credit: "imes.de", model: "EPM Next Generation" },
+  "fam:turbo": { src: "/assets/equipment/turbo.webp", credit: "everllence.com", model: "TCA turbocharger" },
+};
+const EQ_NOTE = {
+  en: (m: string) => `Reference image published by the manufacturer (${m}). Shown for identification only.`,
+  pt: (m: string) => `Imagem de referência publicada pelo fabricante (${m}). Apenas para identificação.`,
+};
+
+function EquipFigure({ k }: { k: string }) {
+  const { lang } = useApp();
+  const eq = EQUIP[k];
+  if (!eq) return null;
+  return (
+    <figure>
+      <div className="equip-plate">
+        <img src={eq.src} alt={eq.model} loading="lazy" decoding="async" />
+        <span className="photo-tag">{eq.credit}</span>
+      </div>
+      <figcaption className="mt-2 text-[12px] text-ink-3">{EQ_NOTE[lang](eq.model)}</figcaption>
+    </figure>
+  );
+}
+
 function Gallery({ list, fallback }: { list: Item[]; fallback: React.ReactNode }) {
   const { lang } = useApp();
   const shots = list.filter((i) => i.image).slice(0, 3);
@@ -472,7 +501,18 @@ function BrandContext({
         )}
       </div>
       <div className="min-w-0 lg:col-span-7">
-        <Gallery list={its} fallback={<span className="ctx-word">{models.join(" · ") || brand}</span>} />
+        {EQUIP[brand] ? (
+          <>
+            <EquipFigure k={brand} />
+            {its.some((i) => i.image) && (
+              <div className="mt-6">
+                <Gallery list={its} fallback={null} />
+              </div>
+            )}
+          </>
+        ) : (
+          <Gallery list={its} fallback={<span className="ctx-word">{models.join(" · ") || brand}</span>} />
+        )}
       </div>
     </div>
   );
@@ -526,7 +566,18 @@ function FamilyContext({
         )}
       </div>
       <div className="min-w-0 lg:col-span-7">
-        <Gallery list={its} fallback={<FamilyGlyph id={id} large />} />
+        {EQUIP[`fam:${id}`] ? (
+          <>
+            <EquipFigure k={`fam:${id}`} />
+            {its.some((i) => i.image) && (
+              <div className="mt-6">
+                <Gallery list={its} fallback={null} />
+              </div>
+            )}
+          </>
+        ) : (
+          <Gallery list={its} fallback={<FamilyGlyph id={id} large />} />
+        )}
       </div>
     </div>
   );

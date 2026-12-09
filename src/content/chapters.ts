@@ -45,7 +45,8 @@ const en = {
     highlightsLabel: "Highlights",
     providerLabel: "Capability of",
     cta: "Request this service",
-    figureNote: "Technical illustration. Photography of the service to be supplied.",
+    figureNote: "Illustrative image, AI-generated. Not a record of an MPG operation.",
+    figureTag: "Illustrative",
     source: "Source: MPG Offshore · Gávea presentation, p.4 to p.9. Commercial scope of each service is confirmed in your request.",
     items: [
       {
@@ -355,7 +356,8 @@ const pt: typeof en = {
     highlightsLabel: "Destaques",
     providerLabel: "Capacidade da",
     cta: "Solicitar este serviço",
-    figureNote: "Ilustração técnica. Fotografia do serviço a ser fornecida.",
+    figureNote: "Imagem ilustrativa, gerada por IA. Não é registro de operação da MPG.",
+    figureTag: "Ilustrativa",
     source: "Fonte: apresentação MPG Offshore · Gávea, p.4 a p.9. O escopo comercial de cada serviço é confirmado na sua solicitação.",
     items: [
       {

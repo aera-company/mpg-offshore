@@ -385,3 +385,11 @@ Preservados: hero e seu funcionamento, Precision in motion, Product Explorer (ca
 - Decisão do Tiago: fabricantes e clientes também no site publicado.
 - Novos logos enviados por ele: OSM Thome, Linhares Geração, Ventura Offshore, Transpetro, Oceânica, Eneva e Ulstein (só margem branca recortada).
 - Nova flag `NEXT_PUBLIC_SHOW_REFERENCES`; aviso de prévia privada só aparece com `NEXT_PUBLIC_PRIVATE_PREVIEW=1`.
+
+## 2026-12-09 · V04.1 Imagens
+
+- Serviços: foto grande por pilar (cena gerada, rotulada) com o desenho técnico se montando num cartão sobre a foto; texto e escopo abaixo.
+- Two forces: par de fotos Gávea × MPS antes da convergência.
+- /products: imagem de referência do fabricante no painel (Wärtsilä, MAN, MaK, HiMSEN, IMES) e do turbo na família de turbocompressores, com crédito no selo.
+- Logo da AXIA Energia no lugar de Eletronorte.
+- Detalhes e termos em `IMAGE_SOURCES.md`.

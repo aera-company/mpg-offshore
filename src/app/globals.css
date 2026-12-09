@@ -1398,6 +1398,84 @@ html.reveal-on .jv-lines:not(.is-in) .jv-node {
   color: var(--electric-hi);
 }
 
+/* ================================================================
+   V04.1 · imagens grandes nos serviços, JV e fabricantes
+   ================================================================ */
+.svc-photo {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: var(--black);
+}
+@media (min-width: 768px) {
+  .svc-photo {
+    aspect-ratio: 21 / 9;
+  }
+}
+.svc-photo img {
+  animation: svc-zoom 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes svc-zoom {
+  from {
+    transform: scale(1.04);
+    opacity: 0.4;
+  }
+}
+/* o desenho técnico se monta num cartão claro sobre a foto */
+.svc-inset {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  display: none;
+  width: min(27%, 320px);
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 4px;
+  background: rgba(245, 246, 247, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 12px 40px rgba(11, 19, 29, 0.25);
+}
+@media (min-width: 768px) {
+  .svc-inset {
+    display: block;
+  }
+}
+.photo-tag {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(11, 19, 29, 0.62);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  font-size: 12px;
+  color: #fff;
+}
+.photo-tag-top {
+  top: 14px;
+  bottom: auto;
+}
+
+/* painel do fabricante: imagem de referência do próprio fabricante */
+.equip-plate {
+  position: relative;
+  display: grid;
+  aspect-ratio: 16 / 10;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #fff;
+}
+.equip-plate img {
+  max-width: 88%;
+  max-height: 84%;
+  object-fit: contain;
+}
+.equip-plate .photo-tag {
+  background: rgba(11, 19, 29, 0.55);
+}
+
 /* Fica por último de propósito: o data URL deste bloco faz o processador
    de CSS descartar qualquer regra escrita depois dele. */
 /* grão de filme sutil */

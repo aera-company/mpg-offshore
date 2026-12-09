@@ -21,6 +21,24 @@ function Arrow() {
   );
 }
 
+/** Cena editorial gerada (rotulada como ilustrativa onde aparece). */
+function Scene({ name, alt, priority = false, className = "" }: { name: string; alt: string; priority?: boolean; className?: string }) {
+  return (
+    <picture>
+      <source type="image/avif" srcSet={`/assets/scenes/${name}-900.avif 900w, /assets/scenes/${name}-1800.avif 1800w`} sizes="(min-width: 1024px) 90vw, 100vw" />
+      <img
+        src={`/assets/scenes/${name}-900.webp`}
+        srcSet={`/assets/scenes/${name}-900.webp 900w, /assets/scenes/${name}-1800.webp 1800w`}
+        sizes="(min-width: 1024px) 90vw, 100vw"
+        alt={alt}
+        loading={priority ? "eager" : "lazy"}
+        decoding="async"
+        className={`absolute inset-0 h-full w-full object-cover ${className}`}
+      />
+    </picture>
+  );
+}
+
 function SourceNote({ children, dark = false }: { children: React.ReactNode; dark?: boolean }) {
   return <p className={`mt-10 text-[12px] leading-relaxed ${dark ? "text-muted" : "text-ink-3"}`}>{children}</p>;
 }
@@ -84,57 +102,65 @@ export function IntegratedServices() {
           ))}
         </div>
 
-        <div key={item.id} id="svc-panel" role="tabpanel" aria-labelledby={`svc-tab-${item.id}`} className="svc-panel mt-10 grid gap-10 lg:grid-cols-12">
-          <figure className="lg:col-span-7">
-            <div className="plate aspect-[4/3] bg-mist">
-              <ServiceSchematic id={item.id} lang={lang} />
+        <div key={item.id} id="svc-panel" role="tabpanel" aria-labelledby={`svc-tab-${item.id}`} className="svc-panel mt-8">
+          {/* foto grande da cena + o desenho técnico se montando por cima */}
+          <figure>
+            <div className="plate svc-photo">
+              <Scene name={item.id} alt="" priority={false} />
+              <span className="photo-tag">{t.figureTag}</span>
+              <div className="svc-inset" aria-hidden>
+                <ServiceSchematic id={item.id} lang={lang} />
+              </div>
             </div>
             <figcaption className="mt-3 text-[12px] text-ink-3">{t.figureNote}</figcaption>
           </figure>
 
-          <div className="flex flex-col lg:col-span-5">
-            <p className="text-[13px] text-ink-3">
-              {t.providerLabel} <span className="font-medium text-ink">{item.provider}</span>
-            </p>
-            <h3 className="display mt-4 text-[clamp(32px,3.2vw,54px)] text-ink">{item.title}</h3>
-            <p className="mt-5 max-w-[46ch] text-[17px] leading-relaxed text-ink-2">{item.body}</p>
+          <div className="mt-10 grid gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-5">
+              <p className="text-[13px] text-ink-3">
+                {t.providerLabel} <span className="font-medium text-ink">{item.provider}</span>
+              </p>
+              <h3 className="display mt-4 text-[clamp(32px,3.2vw,54px)] text-ink">{item.title}</h3>
+              <p className="mt-5 max-w-[46ch] text-[17px] leading-relaxed text-ink-2">{item.body}</p>
+              <div className="mt-8 flex flex-wrap items-center gap-5">
+                <button type="button" onClick={() => requestService(item.id)} className="cta cta-primary">
+                  {t.cta}
+                  <span className="arrow" aria-hidden>
+                    →
+                  </span>
+                </button>
+                <span className="text-[12px] text-ink-3">Gávea · {item.page}</span>
+              </div>
+            </div>
 
-            <p className="eyebrow mt-9 text-ink-3">{t.highlightsLabel}</p>
-            <ul className="mt-3 border-t border-rule">
-              {item.highlights.map((h) => (
-                <li key={h} className="flex items-baseline gap-3 border-b border-rule py-3.5 text-[15px] text-ink">
-                  <span aria-hidden className="h-[6px] w-[6px] shrink-0 translate-y-[-2px] rounded-full bg-electric" />
-                  {h}
-                </li>
-              ))}
-            </ul>
-
-            <details className="scope mt-6 border-b border-rule pb-1">
-              <summary className="flex items-center justify-between py-3 text-[15px] font-medium text-ink">
-                <span>
-                  {t.scopeLabel} <span className="text-ink-3">({item.scope.length})</span>
-                </span>
-                <span aria-hidden className="scope-sign ml-auto text-[22px] font-light leading-none text-electric">
-                  +
-                </span>
-              </summary>
-              <ul className="grid gap-x-6 pb-4 pt-1 sm:grid-cols-2">
-                {item.scope.map((s) => (
-                  <li key={s} className="py-1.5 text-[14px] leading-snug text-ink-2">
-                    {s}
+            <div className="lg:col-span-6 lg:col-start-7">
+              <p className="eyebrow text-ink-3">{t.highlightsLabel}</p>
+              <ul className="mt-3 border-t border-rule">
+                {item.highlights.map((h) => (
+                  <li key={h} className="flex items-baseline gap-3 border-b border-rule py-3.5 text-[15px] text-ink">
+                    <span aria-hidden className="h-[6px] w-[6px] shrink-0 translate-y-[-2px] rounded-full bg-electric" />
+                    {h}
                   </li>
                 ))}
               </ul>
-            </details>
 
-            <div className="mt-9 flex flex-wrap items-center gap-5">
-              <button type="button" onClick={() => requestService(item.id)} className="cta cta-primary">
-                {t.cta}
-                <span className="arrow" aria-hidden>
-                  →
-                </span>
-              </button>
-              <span className="text-[12px] text-ink-3">Gávea · {item.page}</span>
+              <details className="scope mt-6 border-b border-rule pb-1">
+                <summary className="flex items-center justify-between py-3 text-[15px] font-medium text-ink">
+                  <span>
+                    {t.scopeLabel} <span className="text-ink-3">({item.scope.length})</span>
+                  </span>
+                  <span aria-hidden className="scope-sign ml-auto text-[22px] font-light leading-none text-electric">
+                    +
+                  </span>
+                </summary>
+                <ul className="grid gap-x-6 pb-4 pt-1 sm:grid-cols-2">
+                  {item.scope.map((x) => (
+                    <li key={x} className="py-1.5 text-[14px] leading-snug text-ink-2">
+                      {x}
+                    </li>
+                  ))}
+                </ul>
+              </details>
             </div>
           </div>
         </div>
@@ -165,6 +191,27 @@ export function TwoForces() {
           <p data-reveal style={rd(2)} className="lede text-ink-2 md:col-span-5">
             {t.lede}
           </p>
+        </div>
+
+        {/* as duas forças em imagem: infraestrutura (Gávea) e engenharia (MPS) */}
+        <div className="mt-14 grid gap-4 md:mt-20 md:grid-cols-2">
+          {(
+            [
+              ["jv-gavea", t.gavea.role],
+              ["jv-mps", t.mps.role],
+            ] as const
+          ).map(([img, role], i) => (
+            <figure key={img} data-reveal style={rd(i, 120)}>
+              <div className="plate relative aspect-[4/3] bg-black md:aspect-[16/11]">
+                <Scene name={img} alt="" />
+                <span className="photo-tag">{CHAPTERS[lang].services.figureTag}</span>
+              </div>
+              <figcaption className="mt-4 flex items-baseline justify-between gap-4">
+                <span className="text-[19px] font-medium tracking-[-0.01em] text-ink">{i === 0 ? t.gavea.name : t.mps.name}</span>
+                <span className="text-[14px] text-ink-3">{role}</span>
+              </figcaption>
+            </figure>
+          ))}
         </div>
 
         {/* grade 3×2: cabeçalhos em cima, listas e linhas embaixo; no celular vira coluna única */}
