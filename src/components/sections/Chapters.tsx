@@ -5,7 +5,7 @@
 // 05 Product portfolio & contact · rodapé. Catálogo, RFQ de peças e IMES vivem em /products.
 import { useEffect, useRef, useState } from "react";
 import { CHAPTERS, type ServiceId } from "@/content/chapters";
-import { CASES, CLIENTS_NAMED, SHOW_CASES } from "@/content/cases";
+import { CASES, CLIENTS_NAMED, REFERENCES_ON, SHOW_CASES } from "@/content/cases";
 import { useApp } from "@/lib/app-state";
 import { Detail, Eyebrow, Title, rd, requestService } from "@/components/sections/parts";
 import { families, slug } from "@/lib/catalog";
@@ -229,6 +229,7 @@ export function TwoForces() {
 export type LocalLogos = { clients: Record<string, string>; manufacturers: Record<string, string> };
 
 const PRIVATE = process.env.NEXT_PUBLIC_PRIVATE_PREVIEW === "1";
+const LOGOS_ON = REFERENCES_ON;
 const key = (s: string) => slug(s).replace(/-/g, "");
 function findLogo(map: Record<string, string>, name: string) {
   const k = key(name);
@@ -239,7 +240,7 @@ function findLogo(map: Record<string, string>, name: string) {
 function LogoCell({ name, src }: { name: string; src?: string }) {
   return (
     <li className="logo-cell">
-      {PRIVATE && src ? (
+      {LOGOS_ON && src ? (
         // logo oficial, só redimensionado; caixa fixa equilibra largos e altos
         <img src={src} alt={name} loading="lazy" decoding="async" />
       ) : (
@@ -260,7 +261,7 @@ export function ProvenExperience({ logos }: { logos: LocalLogos }) {
   return (
     <section id="experience" className="bg-ice text-ink" aria-labelledby="experience-title">
       <div className="mx-auto max-w-[1680px] px-[var(--gutter)] py-24 md:py-36">
-        {SHOW_CASES && (
+        {PRIVATE && SHOW_CASES && (
           <p className="mb-10 inline-flex items-center gap-3 rounded-[3px] border border-electric/40 bg-white px-4 py-2 text-[13px] text-ink">
             <span className="h-2 w-2 rounded-full bg-electric" aria-hidden />
             {c.preview}

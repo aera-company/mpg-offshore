@@ -1352,6 +1352,8 @@ html.reveal-on .jv-lines:not(.is-in) .jv-node {
   object-fit: contain;
   filter: grayscale(1);
   opacity: 0.78;
+  /* logos em JPG/PNG com fundo branco: o branco some sobre o ice */
+  mix-blend-mode: multiply;
   transition: filter 0.3s ease, opacity 0.3s ease;
 }
 .logo-cell:hover img {

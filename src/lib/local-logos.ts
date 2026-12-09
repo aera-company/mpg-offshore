@@ -1,13 +1,13 @@
-// Só no servidor: lista os logos de terceiros que existem no disco.
-// As pastas clients/ e manufacturers/ ficam fora do Git (ver .gitignore),
-// então na produção a lista vem vazia e a página usa os nomes em texto.
+// Só no servidor: lista os logos de terceiros que existem no disco
+// (public/assets/brand/clients e manufacturers). Sem as referências ligadas,
+// a lista vem vazia e a página usa os nomes em texto.
 import fs from "node:fs";
 import path from "node:path";
 import type { LocalLogos } from "@/components/sections/Chapters";
 
 function read(dir: string) {
   const out: Record<string, string> = {};
-  if (process.env.NEXT_PUBLIC_PRIVATE_PREVIEW !== "1") return out;
+  if (process.env.NEXT_PUBLIC_PRIVATE_PREVIEW !== "1" && process.env.NEXT_PUBLIC_SHOW_REFERENCES !== "1") return out;
   const abs = path.join(process.cwd(), "public/assets/brand", dir);
   try {
     for (const f of fs.readdirSync(abs)) {

@@ -379,3 +379,9 @@ Preservados: hero e seu funcionamento, Precision in motion, Product Explorer (ca
 - Idioma lembrado entre rotas (sessionStorage).
 - Logo oficial da Gávea Group na hero, na JV, na experiência e no rodapé.
 - Logos de terceiros só locais e só na prévia privada. Detalhes em `V04_ARCHITECTURE.md`.
+
+## 2026-12-09 · Referências no site publicado
+
+- Decisão do Tiago: fabricantes e clientes também no site publicado.
+- Novos logos enviados por ele: OSM Thome, Linhares Geração, Ventura Offshore, Transpetro, Oceânica, Eneva e Ulstein (só margem branca recortada).
+- Nova flag `NEXT_PUBLIC_SHOW_REFERENCES`; aviso de prévia privada só aparece com `NEXT_PUBLIC_PRIVATE_PREVIEW=1`.

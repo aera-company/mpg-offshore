@@ -44,3 +44,13 @@ Saíram da home: Product Explorer, Precision in motion, IMES, Critical operation
 - YUMA: não existe no disco.
 - Magnific: disponível; nenhuma operação paga feita. Higgsfield: sem saldo útil. MAGI-2: indisponível.
 - Fotografias reais de serviços, JV e fabricantes: não há material verificado. Proposta de geração ilustrativa segue em `ASSET_PLAN.md` (Grupo V03), pendente de aprovação.
+
+## Decisão de 09/12/2026: referências publicadas
+
+Por decisão do Tiago, a produção passou a mostrar os cases, a parede de clientes e os logos de fabricantes e clientes.
+
+- Logos em `public/assets/brand/clients/` e `manufacturers/`, agora versionados.
+- Textos dos cases: variável `NEXT_PUBLIC_PRIVATE_CASES` na Vercel (produção) e no `.env.local`; fora do código versionado.
+- Liga com `NEXT_PUBLIC_SHOW_REFERENCES=1` (Vercel). `NEXT_PUBLIC_PRIVATE_PREVIEW=1` continua sendo a prévia local, com o aviso.
+- Para tirar do ar: remover `NEXT_PUBLIC_SHOW_REFERENCES` na Vercel e fazer novo deploy.
+- Autorização dos clientes e dos fabricantes continua pendente (itens 46, 55 e 56).
