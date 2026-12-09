@@ -1,3 +1,25 @@
+# MPG Offshore · Engineered to perform
+
+Experiência comercial da MPG Offshore (JV Gávea | Marine Power), criada pela AERA sobre a `landing-base-3d`.
+**Prévia de conceito, não aprovada para divulgação.** O site sai com `robots: noindex`.
+
+- Hero cinematográfica (foto-chave + conjunto 3D no scroll), Product Explorer com catálogo rastreável aos flyers, comparação dos analisadores IMES, serviços, capacidades, indústrias e RFQ builder em modo demo.
+- EN e PT-BR. Nada é enviado pelo formulário.
+- Números institucionais são da Marine Power International, datados e atribuídos. Fabricantes de motores são citados apenas como referência.
+- Imagens da hero, dos detalhes e das indústrias são conceituais (geradas). Fotos de produto vêm dos documentos de origem.
+
+```bash
+npm install
+npm run dev -- -p 3140
+```
+
+Documentação do projeto em [`docs/`](docs/): comece por `CHANGELOG.md`, `CREATIVE_DIRECTION.md` e `VALIDATION_PENDING.md`.
+Catálogo: `python3 scripts/build-catalog.py`. Medição: `node scripts/measure.mjs http://localhost:3141/ 1440 900 desktop`.
+
+---
+
+O restante deste arquivo é a documentação original da base.
+
 # landing-base-3d
 
 Base para landing pages com **hero de frame-sequence dirigida por scroll** — uma

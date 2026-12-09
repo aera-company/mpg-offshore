@@ -1,0 +1,1683 @@
+{
+  "schemaVersion": 1,
+  "scope": "Initial editorial category-level seed, not stock, SKU or verified cross-compatibility; all associations require review against page and exact product. Null image means not yet assigned.",
+  "categories": [
+    {
+      "id": "heads",
+      "label": {
+        "en": "Cylinder heads & valve train",
+        "pt-BR": "Cabeçotes e trem de válvulas"
+      }
+    },
+    {
+      "id": "pistons",
+      "label": {
+        "en": "Pistons, liners & rings",
+        "pt-BR": "Pistões, camisas e anéis"
+      }
+    },
+    {
+      "id": "fuel",
+      "label": {
+        "en": "Fuel injection",
+        "pt-BR": "Injeção de combustível"
+      }
+    },
+    {
+      "id": "bearings",
+      "label": {
+        "en": "Bearings & bushes",
+        "pt-BR": "Bronzinas, mancais e buchas"
+      }
+    },
+    {
+      "id": "pumps",
+      "label": {
+        "en": "Pumps & cooling",
+        "pt-BR": "Bombas e arrefecimento"
+      }
+    },
+    {
+      "id": "seals",
+      "label": {
+        "en": "Gaskets, seals & bellows",
+        "pt-BR": "Juntas, vedações e foles"
+      }
+    },
+    {
+      "id": "turbo",
+      "label": {
+        "en": "Turbocharger components",
+        "pt-BR": "Componentes de turbocompressores"
+      }
+    },
+    {
+      "id": "sensors",
+      "label": {
+        "en": "Sensors & monitoring",
+        "pt-BR": "Sensores e monitoramento"
+      }
+    },
+    {
+      "id": "tools",
+      "label": {
+        "en": "Tools & diagnostics",
+        "pt-BR": "Ferramentas e diagnóstico"
+      }
+    },
+    {
+      "id": "filters",
+      "label": {
+        "en": "Filtration",
+        "pt-BR": "Filtragem"
+      }
+    },
+    {
+      "id": "rods",
+      "label": {
+        "en": "Connecting rods & fasteners",
+        "pt-BR": "Bielas e fixadores"
+      }
+    }
+  ],
+  "lines": [
+    {
+      "id": "wartsila-w20",
+      "referenceBrand": "Wärtsilä",
+      "models": [
+        "W20"
+      ],
+      "kind": "engine-components",
+      "source": "W20 FLYER.pdf",
+      "modelScopeNote": "Reference only; verify applicability and availability by RFQ",
+      "image": null
+    },
+    {
+      "id": "wartsila-w26",
+      "referenceBrand": "Wärtsilä",
+      "models": [
+        "W26"
+      ],
+      "kind": "engine-components",
+      "source": "W26 FLYER.pdf",
+      "modelScopeNote": "Reference only; verify applicability and availability by RFQ",
+      "image": null
+    },
+    {
+      "id": "wartsila-w32",
+      "referenceBrand": "Wärtsilä",
+      "models": [
+        "W32"
+      ],
+      "kind": "engine-components",
+      "source": "W32 FLYER.pdf",
+      "modelScopeNote": "Reference only; verify applicability and availability by RFQ",
+      "image": null
+    },
+    {
+      "id": "mak-m25",
+      "referenceBrand": "MaK",
+      "models": [
+        "M25"
+      ],
+      "kind": "engine-components",
+      "source": "MaK - M25 FLYER.pdf",
+      "modelScopeNote": "Reference only; verify applicability and availability by RFQ",
+      "image": null
+    },
+    {
+      "id": "mak-m32",
+      "referenceBrand": "MaK",
+      "models": [
+        "M32"
+      ],
+      "kind": "engine-components",
+      "source": "MaK - M32 FLYER.pdf",
+      "modelScopeNote": "Reference only; verify applicability and availability by RFQ",
+      "image": null
+    },
+    {
+      "id": "man-23-30",
+      "referenceBrand": "MAN",
+      "models": [
+        "23/30",
+        "23/30H"
+      ],
+      "kind": "engine-components",
+      "source": "MAN 23-30 FLYER.pdf",
+      "modelScopeNote": "Reference only; verify applicability and availability by RFQ",
+      "image": null
+    },
+    {
+      "id": "man-28-32",
+      "referenceBrand": "MAN",
+      "models": [
+        "28/32",
+        "28/32H"
+      ],
+      "kind": "engine-components",
+      "source": "MAN 28-32 FLYER.pdf",
+      "modelScopeNote": "Reference only; verify applicability and availability by RFQ",
+      "image": null
+    },
+    {
+      "id": "himsen",
+      "referenceBrand": "Hyundai HiMSEN",
+      "models": [
+        "21/32",
+        "25/33"
+      ],
+      "kind": "engine-components",
+      "source": "HIMSEN - FLYER.pdf",
+      "modelScopeNote": "Reference only; verify applicability and availability by RFQ",
+      "image": null
+    },
+    {
+      "id": "yanmar",
+      "referenceBrand": "Yanmar",
+      "models": [],
+      "kind": "engine-components",
+      "source": "YANMAR FLYER.pdf",
+      "modelScopeNote": "Specific models and part numbers to confirm",
+      "image": null
+    },
+    {
+      "id": "imes-epm-xp-plus",
+      "referenceBrand": "IMES",
+      "models": [
+        "EPM-XP plus NG"
+      ],
+      "kind": "diagnostic-instrument",
+      "source": "EPM-XP PLUS NG.pdf",
+      "modelScopeNote": "Reference only; verify applicability and availability by RFQ",
+      "image": null
+    },
+    {
+      "id": "imes-epm-xp-plus-vibro",
+      "referenceBrand": "IMES",
+      "models": [
+        "EPM-XP plus-vibro NG"
+      ],
+      "kind": "diagnostic-instrument",
+      "source": "EPM XP - PLUS VIBRO NG.pdf",
+      "modelScopeNote": "Reference only; verify applicability and availability by RFQ",
+      "image": null
+    }
+  ],
+  "items": [
+    {
+      "id": "wartsila-w20-heads",
+      "lineId": "wartsila-w20",
+      "categoryId": "heads",
+      "name": {
+        "en": "Cylinder heads & valve train",
+        "pt-BR": "Cabeçotes e trem de válvulas"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W20 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w20-pistons",
+      "lineId": "wartsila-w20",
+      "categoryId": "pistons",
+      "name": {
+        "en": "Pistons, liners & rings",
+        "pt-BR": "Pistões, camisas e anéis"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W20 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w20-fuel",
+      "lineId": "wartsila-w20",
+      "categoryId": "fuel",
+      "name": {
+        "en": "Fuel injection",
+        "pt-BR": "Injeção de combustível"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W20 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w20-rods",
+      "lineId": "wartsila-w20",
+      "categoryId": "rods",
+      "name": {
+        "en": "Connecting rods & fasteners",
+        "pt-BR": "Bielas e fixadores"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W20 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w20-bearings",
+      "lineId": "wartsila-w20",
+      "categoryId": "bearings",
+      "name": {
+        "en": "Bearings & bushes",
+        "pt-BR": "Bronzinas, mancais e buchas"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W20 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w20-pumps",
+      "lineId": "wartsila-w20",
+      "categoryId": "pumps",
+      "name": {
+        "en": "Pumps & cooling",
+        "pt-BR": "Bombas e arrefecimento"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W20 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w20-filters",
+      "lineId": "wartsila-w20",
+      "categoryId": "filters",
+      "name": {
+        "en": "Filtration",
+        "pt-BR": "Filtragem"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W20 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w26-heads",
+      "lineId": "wartsila-w26",
+      "categoryId": "heads",
+      "name": {
+        "en": "Cylinder heads & valve train",
+        "pt-BR": "Cabeçotes e trem de válvulas"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W26 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w26-pistons",
+      "lineId": "wartsila-w26",
+      "categoryId": "pistons",
+      "name": {
+        "en": "Pistons, liners & rings",
+        "pt-BR": "Pistões, camisas e anéis"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W26 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w26-bearings",
+      "lineId": "wartsila-w26",
+      "categoryId": "bearings",
+      "name": {
+        "en": "Bearings & bushes",
+        "pt-BR": "Bronzinas, mancais e buchas"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W26 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w26-rods",
+      "lineId": "wartsila-w26",
+      "categoryId": "rods",
+      "name": {
+        "en": "Connecting rods & fasteners",
+        "pt-BR": "Bielas e fixadores"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W26 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w26-pumps",
+      "lineId": "wartsila-w26",
+      "categoryId": "pumps",
+      "name": {
+        "en": "Pumps & cooling",
+        "pt-BR": "Bombas e arrefecimento"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W26 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w26-fuel",
+      "lineId": "wartsila-w26",
+      "categoryId": "fuel",
+      "name": {
+        "en": "Fuel injection",
+        "pt-BR": "Injeção de combustível"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W26 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w26-tools",
+      "lineId": "wartsila-w26",
+      "categoryId": "tools",
+      "name": {
+        "en": "Tools & diagnostics",
+        "pt-BR": "Ferramentas e diagnóstico"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W26 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w26-filters",
+      "lineId": "wartsila-w26",
+      "categoryId": "filters",
+      "name": {
+        "en": "Filtration",
+        "pt-BR": "Filtragem"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W26 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w32-heads",
+      "lineId": "wartsila-w32",
+      "categoryId": "heads",
+      "name": {
+        "en": "Cylinder heads & valve train",
+        "pt-BR": "Cabeçotes e trem de válvulas"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W32 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w32-pistons",
+      "lineId": "wartsila-w32",
+      "categoryId": "pistons",
+      "name": {
+        "en": "Pistons, liners & rings",
+        "pt-BR": "Pistões, camisas e anéis"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W32 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w32-fuel",
+      "lineId": "wartsila-w32",
+      "categoryId": "fuel",
+      "name": {
+        "en": "Fuel injection",
+        "pt-BR": "Injeção de combustível"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W32 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w32-rods",
+      "lineId": "wartsila-w32",
+      "categoryId": "rods",
+      "name": {
+        "en": "Connecting rods & fasteners",
+        "pt-BR": "Bielas e fixadores"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W32 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w32-bearings",
+      "lineId": "wartsila-w32",
+      "categoryId": "bearings",
+      "name": {
+        "en": "Bearings & bushes",
+        "pt-BR": "Bronzinas, mancais e buchas"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W32 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w32-pumps",
+      "lineId": "wartsila-w32",
+      "categoryId": "pumps",
+      "name": {
+        "en": "Pumps & cooling",
+        "pt-BR": "Bombas e arrefecimento"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W32 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w32-filters",
+      "lineId": "wartsila-w32",
+      "categoryId": "filters",
+      "name": {
+        "en": "Filtration",
+        "pt-BR": "Filtragem"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W32 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w32-turbo",
+      "lineId": "wartsila-w32",
+      "categoryId": "turbo",
+      "name": {
+        "en": "Turbocharger components",
+        "pt-BR": "Componentes de turbocompressores"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W32 FLYER.pdf",
+        "page": 3
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w32-sensors",
+      "lineId": "wartsila-w32",
+      "categoryId": "sensors",
+      "name": {
+        "en": "Sensors & monitoring",
+        "pt-BR": "Sensores e monitoramento"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W32 FLYER.pdf",
+        "page": 3
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w32-seals",
+      "lineId": "wartsila-w32",
+      "categoryId": "seals",
+      "name": {
+        "en": "Gaskets, seals & bellows",
+        "pt-BR": "Juntas, vedações e foles"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W32 FLYER.pdf",
+        "page": 3
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "wartsila-w32-tools",
+      "lineId": "wartsila-w32",
+      "categoryId": "tools",
+      "name": {
+        "en": "Tools & diagnostics",
+        "pt-BR": "Ferramentas e diagnóstico"
+      },
+      "description": {
+        "en": "Component family documented in the Wärtsilä reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Wärtsilä. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "W32 FLYER.pdf",
+        "page": 3
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m25-heads",
+      "lineId": "mak-m25",
+      "categoryId": "heads",
+      "name": {
+        "en": "Cylinder heads & valve train",
+        "pt-BR": "Cabeçotes e trem de válvulas"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M25 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m25-fuel",
+      "lineId": "mak-m25",
+      "categoryId": "fuel",
+      "name": {
+        "en": "Fuel injection",
+        "pt-BR": "Injeção de combustível"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M25 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m25-rods",
+      "lineId": "mak-m25",
+      "categoryId": "rods",
+      "name": {
+        "en": "Connecting rods & fasteners",
+        "pt-BR": "Bielas e fixadores"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M25 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m25-filters",
+      "lineId": "mak-m25",
+      "categoryId": "filters",
+      "name": {
+        "en": "Filtration",
+        "pt-BR": "Filtragem"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M25 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m25-pistons",
+      "lineId": "mak-m25",
+      "categoryId": "pistons",
+      "name": {
+        "en": "Pistons, liners & rings",
+        "pt-BR": "Pistões, camisas e anéis"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M25 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m25-bearings",
+      "lineId": "mak-m25",
+      "categoryId": "bearings",
+      "name": {
+        "en": "Bearings & bushes",
+        "pt-BR": "Bronzinas, mancais e buchas"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M25 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m25-sensors",
+      "lineId": "mak-m25",
+      "categoryId": "sensors",
+      "name": {
+        "en": "Sensors & monitoring",
+        "pt-BR": "Sensores e monitoramento"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M25 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m25-seals",
+      "lineId": "mak-m25",
+      "categoryId": "seals",
+      "name": {
+        "en": "Gaskets, seals & bellows",
+        "pt-BR": "Juntas, vedações e foles"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M25 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m25-turbo",
+      "lineId": "mak-m25",
+      "categoryId": "turbo",
+      "name": {
+        "en": "Turbocharger components",
+        "pt-BR": "Componentes de turbocompressores"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M25 FLYER.pdf",
+        "page": 3
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m25-pumps",
+      "lineId": "mak-m25",
+      "categoryId": "pumps",
+      "name": {
+        "en": "Pumps & cooling",
+        "pt-BR": "Bombas e arrefecimento"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M25 FLYER.pdf",
+        "page": 3
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m25-tools",
+      "lineId": "mak-m25",
+      "categoryId": "tools",
+      "name": {
+        "en": "Tools & diagnostics",
+        "pt-BR": "Ferramentas e diagnóstico"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M25 FLYER.pdf",
+        "page": 3
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m32-heads",
+      "lineId": "mak-m32",
+      "categoryId": "heads",
+      "name": {
+        "en": "Cylinder heads & valve train",
+        "pt-BR": "Cabeçotes e trem de válvulas"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M32 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m32-fuel",
+      "lineId": "mak-m32",
+      "categoryId": "fuel",
+      "name": {
+        "en": "Fuel injection",
+        "pt-BR": "Injeção de combustível"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M32 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m32-pistons",
+      "lineId": "mak-m32",
+      "categoryId": "pistons",
+      "name": {
+        "en": "Pistons, liners & rings",
+        "pt-BR": "Pistões, camisas e anéis"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M32 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m32-bearings",
+      "lineId": "mak-m32",
+      "categoryId": "bearings",
+      "name": {
+        "en": "Bearings & bushes",
+        "pt-BR": "Bronzinas, mancais e buchas"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M32 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m32-sensors",
+      "lineId": "mak-m32",
+      "categoryId": "sensors",
+      "name": {
+        "en": "Sensors & monitoring",
+        "pt-BR": "Sensores e monitoramento"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M32 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m32-rods",
+      "lineId": "mak-m32",
+      "categoryId": "rods",
+      "name": {
+        "en": "Connecting rods & fasteners",
+        "pt-BR": "Bielas e fixadores"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M32 FLYER.pdf",
+        "page": 3
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m32-seals",
+      "lineId": "mak-m32",
+      "categoryId": "seals",
+      "name": {
+        "en": "Gaskets, seals & bellows",
+        "pt-BR": "Juntas, vedações e foles"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M32 FLYER.pdf",
+        "page": 3
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m32-tools",
+      "lineId": "mak-m32",
+      "categoryId": "tools",
+      "name": {
+        "en": "Tools & diagnostics",
+        "pt-BR": "Ferramentas e diagnóstico"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M32 FLYER.pdf",
+        "page": 3
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m32-turbo",
+      "lineId": "mak-m32",
+      "categoryId": "turbo",
+      "name": {
+        "en": "Turbocharger components",
+        "pt-BR": "Componentes de turbocompressores"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M32 FLYER.pdf",
+        "page": 4
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m32-pumps",
+      "lineId": "mak-m32",
+      "categoryId": "pumps",
+      "name": {
+        "en": "Pumps & cooling",
+        "pt-BR": "Bombas e arrefecimento"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M32 FLYER.pdf",
+        "page": 4
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "mak-m32-filters",
+      "lineId": "mak-m32",
+      "categoryId": "filters",
+      "name": {
+        "en": "Filtration",
+        "pt-BR": "Filtragem"
+      },
+      "description": {
+        "en": "Component family documented in the MaK reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MaK. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MaK - M32 FLYER.pdf",
+        "page": 4
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-23-30-heads",
+      "lineId": "man-23-30",
+      "categoryId": "heads",
+      "name": {
+        "en": "Cylinder heads & valve train",
+        "pt-BR": "Cabeçotes e trem de válvulas"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 23-30 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-23-30-fuel",
+      "lineId": "man-23-30",
+      "categoryId": "fuel",
+      "name": {
+        "en": "Fuel injection",
+        "pt-BR": "Injeção de combustível"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 23-30 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-23-30-rods",
+      "lineId": "man-23-30",
+      "categoryId": "rods",
+      "name": {
+        "en": "Connecting rods & fasteners",
+        "pt-BR": "Bielas e fixadores"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 23-30 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-23-30-pistons",
+      "lineId": "man-23-30",
+      "categoryId": "pistons",
+      "name": {
+        "en": "Pistons, liners & rings",
+        "pt-BR": "Pistões, camisas e anéis"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 23-30 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-23-30-bearings",
+      "lineId": "man-23-30",
+      "categoryId": "bearings",
+      "name": {
+        "en": "Bearings & bushes",
+        "pt-BR": "Bronzinas, mancais e buchas"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 23-30 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-23-30-sensors",
+      "lineId": "man-23-30",
+      "categoryId": "sensors",
+      "name": {
+        "en": "Sensors & monitoring",
+        "pt-BR": "Sensores e monitoramento"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 23-30 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-23-30-seals",
+      "lineId": "man-23-30",
+      "categoryId": "seals",
+      "name": {
+        "en": "Gaskets, seals & bellows",
+        "pt-BR": "Juntas, vedações e foles"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 23-30 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-28-32-heads",
+      "lineId": "man-28-32",
+      "categoryId": "heads",
+      "name": {
+        "en": "Cylinder heads & valve train",
+        "pt-BR": "Cabeçotes e trem de válvulas"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 28-32 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-28-32-fuel",
+      "lineId": "man-28-32",
+      "categoryId": "fuel",
+      "name": {
+        "en": "Fuel injection",
+        "pt-BR": "Injeção de combustível"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 28-32 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-28-32-rods",
+      "lineId": "man-28-32",
+      "categoryId": "rods",
+      "name": {
+        "en": "Connecting rods & fasteners",
+        "pt-BR": "Bielas e fixadores"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 28-32 FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-28-32-pistons",
+      "lineId": "man-28-32",
+      "categoryId": "pistons",
+      "name": {
+        "en": "Pistons, liners & rings",
+        "pt-BR": "Pistões, camisas e anéis"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 28-32 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-28-32-bearings",
+      "lineId": "man-28-32",
+      "categoryId": "bearings",
+      "name": {
+        "en": "Bearings & bushes",
+        "pt-BR": "Bronzinas, mancais e buchas"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 28-32 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-28-32-sensors",
+      "lineId": "man-28-32",
+      "categoryId": "sensors",
+      "name": {
+        "en": "Sensors & monitoring",
+        "pt-BR": "Sensores e monitoramento"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 28-32 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "man-28-32-seals",
+      "lineId": "man-28-32",
+      "categoryId": "seals",
+      "name": {
+        "en": "Gaskets, seals & bellows",
+        "pt-BR": "Juntas, vedações e foles"
+      },
+      "description": {
+        "en": "Component family documented in the MAN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência MAN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "MAN 28-32 FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "himsen-heads",
+      "lineId": "himsen",
+      "categoryId": "heads",
+      "name": {
+        "en": "Cylinder heads & valve train",
+        "pt-BR": "Cabeçotes e trem de válvulas"
+      },
+      "description": {
+        "en": "Component family documented in the Hyundai HiMSEN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Hyundai HiMSEN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "HIMSEN - FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "himsen-pistons",
+      "lineId": "himsen",
+      "categoryId": "pistons",
+      "name": {
+        "en": "Pistons, liners & rings",
+        "pt-BR": "Pistões, camisas e anéis"
+      },
+      "description": {
+        "en": "Component family documented in the Hyundai HiMSEN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Hyundai HiMSEN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "HIMSEN - FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "himsen-fuel",
+      "lineId": "himsen",
+      "categoryId": "fuel",
+      "name": {
+        "en": "Fuel injection",
+        "pt-BR": "Injeção de combustível"
+      },
+      "description": {
+        "en": "Component family documented in the Hyundai HiMSEN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Hyundai HiMSEN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "HIMSEN - FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "himsen-bearings",
+      "lineId": "himsen",
+      "categoryId": "bearings",
+      "name": {
+        "en": "Bearings & bushes",
+        "pt-BR": "Bronzinas, mancais e buchas"
+      },
+      "description": {
+        "en": "Component family documented in the Hyundai HiMSEN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Hyundai HiMSEN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "HIMSEN - FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "himsen-rods",
+      "lineId": "himsen",
+      "categoryId": "rods",
+      "name": {
+        "en": "Connecting rods & fasteners",
+        "pt-BR": "Bielas e fixadores"
+      },
+      "description": {
+        "en": "Component family documented in the Hyundai HiMSEN reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Hyundai HiMSEN. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "HIMSEN - FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "yanmar-heads",
+      "lineId": "yanmar",
+      "categoryId": "heads",
+      "name": {
+        "en": "Cylinder heads & valve train",
+        "pt-BR": "Cabeçotes e trem de válvulas"
+      },
+      "description": {
+        "en": "Component family documented in the Yanmar reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Yanmar. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "YANMAR FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "yanmar-pistons",
+      "lineId": "yanmar",
+      "categoryId": "pistons",
+      "name": {
+        "en": "Pistons, liners & rings",
+        "pt-BR": "Pistões, camisas e anéis"
+      },
+      "description": {
+        "en": "Component family documented in the Yanmar reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Yanmar. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "YANMAR FLYER.pdf",
+        "page": 1
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "yanmar-fuel",
+      "lineId": "yanmar",
+      "categoryId": "fuel",
+      "name": {
+        "en": "Fuel injection",
+        "pt-BR": "Injeção de combustível"
+      },
+      "description": {
+        "en": "Component family documented in the Yanmar reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Yanmar. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "YANMAR FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "yanmar-bearings",
+      "lineId": "yanmar",
+      "categoryId": "bearings",
+      "name": {
+        "en": "Bearings & bushes",
+        "pt-BR": "Bronzinas, mancais e buchas"
+      },
+      "description": {
+        "en": "Component family documented in the Yanmar reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Yanmar. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "YANMAR FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "yanmar-pumps",
+      "lineId": "yanmar",
+      "categoryId": "pumps",
+      "name": {
+        "en": "Pumps & cooling",
+        "pt-BR": "Bombas e arrefecimento"
+      },
+      "description": {
+        "en": "Component family documented in the Yanmar reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Yanmar. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "YANMAR FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "yanmar-filters",
+      "lineId": "yanmar",
+      "categoryId": "filters",
+      "name": {
+        "en": "Filtration",
+        "pt-BR": "Filtragem"
+      },
+      "description": {
+        "en": "Component family documented in the Yanmar reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Yanmar. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "YANMAR FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "yanmar-seals",
+      "lineId": "yanmar",
+      "categoryId": "seals",
+      "name": {
+        "en": "Gaskets, seals & bellows",
+        "pt-BR": "Juntas, vedações e foles"
+      },
+      "description": {
+        "en": "Component family documented in the Yanmar reference flyer. Confirm exact part and application when requesting a quote.",
+        "pt-BR": "Família de componentes documentada no flyer de referência Yanmar. Confirme a peça exata e a aplicação na cotação."
+      },
+      "source": {
+        "file": "YANMAR FLYER.pdf",
+        "page": 2
+      },
+      "image": null,
+      "status": "category-level; technical review required"
+    },
+    {
+      "id": "imes-epm-xp-plus-instrument",
+      "lineId": "imes-epm-xp-plus",
+      "categoryId": "tools",
+      "name": {
+        "en": "EPM-XP plus NG",
+        "pt-BR": "EPM-XP plus NG"
+      },
+      "description": {
+        "en": "Combustion pressure analysis; optional vibro upgrade per flyer.",
+        "pt-BR": "Análise de pressão de combustão; upgrade vibro opcional conforme ficha."
+      },
+      "source": {
+        "file": "EPM-XP PLUS NG.pdf",
+        "page": 1
+      },
+      "image": null,
+      "specs": {
+        "2-stroke RPM": "40–950",
+        "4-stroke RPM": "200–1800",
+        "battery": "more than 20 hours (manufacturer flyer)"
+      },
+      "status": "verify current specifications"
+    },
+    {
+      "id": "imes-epm-xp-plus-vibro-instrument",
+      "lineId": "imes-epm-xp-plus-vibro",
+      "categoryId": "tools",
+      "name": {
+        "en": "EPM-XP plus-vibro NG",
+        "pt-BR": "EPM-XP plus-vibro NG"
+      },
+      "description": {
+        "en": "Combustion pressure analysis and vibro-acoustic monitoring.",
+        "pt-BR": "Análise de pressão de combustão e monitoramento vibroacústico."
+      },
+      "source": {
+        "file": "EPM XP - PLUS VIBRO NG.pdf",
+        "page": 1
+      },
+      "image": null,
+      "specs": {
+        "2-stroke RPM": "40–950",
+        "4-stroke RPM": "200–1800",
+        "battery": "more than 20 hours (manufacturer flyer)"
+      },
+      "status": "verify current specifications"
+    }
+  ],
+  "additionalScope": {
+    "source": "MPI INTRODUCTION.pdf p.2",
+    "status": "overview only; no detailed flyer provided",
+    "turbochargers": [
+      "ABB",
+      "KBB",
+      "MAN"
+    ],
+    "separators": [
+      "Alfa Laval",
+      "Mitsubishi",
+      "GEA Westfalia"
+    ],
+    "engines": [
+      "Bergen",
+      "Caterpillar",
+      "Cummins",
+      "additional Wärtsilä, MAN, MaK models listed in institutional table"
+    ]
+  }
+}

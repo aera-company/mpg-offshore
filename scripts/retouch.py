@@ -11,7 +11,9 @@ Rodar: python3 scripts/retouch.py
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-DOCS = "/Users/tiagolima/Desktop/MPG/docs/"
+import os, tempfile
+
+DOCS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs") + "/"
 
 def smear(img, box, angle, length=70, feather=10):
     """Borra ao longo da direção `angle` (graus, sentido horário na tela) dentro de `box`."""
@@ -66,8 +68,8 @@ for b in [(1958, 632, 1998, 652), (1803, 292, 1854, 308), (2146, 280, 2210, 294)
     soften(im, b)
 im.save(DOCS + "industry-candidates/c01-marine-2-retouched.png")
 
-S = "/private/tmp/claude-501/s/770938365558/scratchpad/"
+S = tempfile.mkdtemp(prefix="mpg-retouch-") + "/"  # recortes de conferência
 Image.open(DOCS + "hero-v01/h03-final/h03-a-4k-retouched.jpg").crop((4250, 650, 5350, 1350)).save(S + "skirt-after.jpg", quality=90)
 Image.open(DOCS + "hero-v01/h03-final/h07-9x16-1-retouched.png").crop((620, 250, 1150, 620)).resize((1060, 740)).save(S + "skirt-m-after.jpg", quality=90)
 Image.open(DOCS + "industry-candidates/c01-marine-2-retouched.png").crop((1650, 200, 2400, 720)).resize((1125, 780)).save(S + "ship-after.jpg", quality=90)
-print("ok")
+print("ok, conferência em", S)
