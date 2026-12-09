@@ -11,11 +11,14 @@ import type { Lang } from "@/lib/catalog";
 
 const COPY = {
   en: {
-    nav: ["Products", "Services", "Company", "Contact"],
+    nav: ["Solutions", "Products", "Company", "Contact"],
     quote: "Request a quote",
     sub: "Marine engineering. Global expertise.",
-    body: "OE spare parts, technical services and engine performance solutions for marine, offshore and power generation.",
+    body: "Integrated engineering & operational solutions for marine, offshore and energy industries.",
     explore: "Explore products",
+    solutions: "Explore solutions",
+    jv: "A joint venture of",
+    and: "and",
     scroll: "Scroll",
     concept: "Concept visual. Not a specific part.",
     scenes: ["The surface", "The reveal", "The engineering", "The precision", "The application", "The power"],
@@ -26,11 +29,14 @@ const COPY = {
     parts: { crown: "Piston crown", rings: "Piston rings", pin: "Gudgeon pin", rod: "Connecting rod", shells: "Bearing shells", cap: "Big end cap", bolts: "Critical fasteners" },
   },
   pt: {
-    nav: ["Produtos", "Serviços", "Empresa", "Contato"],
+    nav: ["Soluções", "Produtos", "Empresa", "Contato"],
     quote: "Solicitar cotação",
     sub: "Engenharia naval. Expertise global.",
-    body: "Peças OE, serviços técnicos e soluções de desempenho para operações marítimas, offshore e geração de energia.",
+    body: "Soluções integradas de engenharia e operação para os setores marítimo, offshore e de energia.",
     explore: "Explorar produtos",
+    solutions: "Explorar soluções",
+    jv: "Uma joint venture de",
+    and: "e",
     scroll: "Role",
     concept: "Visual conceitual. Não representa uma peça específica.",
     scenes: ["A superfície", "A revelação", "A engenharia", "A precisão", "A aplicação", "A potência"],
@@ -280,7 +286,7 @@ export function CinematicHero() {
         </a>
         <nav className="label hidden items-center gap-6 text-titanium lg:flex xl:gap-9" aria-label="Primary">
           {t.nav.map((n, i) => (
-            <a key={n} href={["#products", "#services", "#jv", "#rfq"][i]} className="transition-colors hover:text-ice">
+            <a key={n} href={["#services", "/products", "#jv", "#contact"][i]} className="transition-colors hover:text-ice">
               {n}
             </a>
           ))}
@@ -302,7 +308,7 @@ export function CinematicHero() {
             ))}
           </div>
           <span className="hidden sm:block">
-            <a href="#rfq" className="cta cta-ghost cta-sm">
+            <a href="/products#rfq" className="cta cta-ghost cta-sm">
               {t.quote}
             </a>
           </span>
@@ -368,9 +374,14 @@ export function CinematicHero() {
             }}
             className="absolute inset-x-[var(--gutter)] bottom-[96px] will-change-transform md:bottom-[112px]"
           >
-            <p className="label rise mb-5 flex items-center gap-3 text-titanium" style={{ animationDelay: "0.1s" }}>
-              <span className="inline-block h-px w-10 bg-electric" />
-              {t.sub}
+            {/* as duas marcas da JV com peso equilibrado: logo oficial da Gávea Group
+                e o nome da Marine Power Services (sem logo aprovado ainda) */}
+            <p className="rise mb-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-[13px] text-titanium" style={{ animationDelay: "0.1s" }}>
+              <span className="inline-block h-px w-10 bg-electric max-md:hidden" aria-hidden />
+              <span>{t.jv}</span>
+              <img src="/assets/brand/partners/gavea-group-white.webp" alt="Gávea Group" width={1600} height={312} className="h-[15px] w-auto md:h-[18px]" />
+              <span>{t.and}</span>
+              <span className="font-medium tracking-[0.02em] text-ice">Marine Power Services</span>
             </p>
             <h1 className="display-x rise text-[clamp(64px,12.4vw,224px)] text-ice" style={{ animationDelay: "0.2s" }}>
               Engineered
@@ -380,12 +391,12 @@ export function CinematicHero() {
             <div className="rise mt-7 flex flex-col gap-7 md:mt-9 md:flex-row md:items-end md:gap-14" style={{ animationDelay: "0.45s" }}>
               <p className="max-w-[40ch] text-[15px] leading-relaxed text-titanium md:text-[17px]">{t.body}</p>
               <div className="flex flex-wrap gap-3">
-                <a href="#products" className="cta cta-primary">
-                  {t.explore}
+                <a href="#services" className="cta cta-primary">
+                  {t.solutions}
                   <span className="arrow" aria-hidden>→</span>
                 </a>
-                <a href="#rfq" className="cta cta-ghost">
-                  {t.quote}
+                <a href="/products" className="cta cta-ghost">
+                  {t.explore}
                 </a>
               </div>
             </div>
@@ -416,7 +427,7 @@ export function CinematicHero() {
               to perform<span className="text-electric">.</span>
             </h2>
             <p className="mt-5 max-w-[44ch] text-[15px] leading-relaxed text-titanium md:text-[17px]">{t.pow.b}</p>
-            <a href="#products" className="cta cta-primary mt-7">
+            <a href="/products" className="cta cta-primary mt-7">
               {t.explore}
               <span className="arrow" aria-hidden>→</span>
             </a>

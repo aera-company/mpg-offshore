@@ -369,3 +369,13 @@ Preservados: hero e seu funcionamento, Precision in motion, Product Explorer (ca
 - O commit local anterior da V03 (que tinha os nomes) foi substituído antes do push. Nada com nomes foi enviado.
 - Conferido: build público sem nenhum nome de cliente no HTML nem no JavaScript; prévia local ainda mostra os cases.
 - Enviado ao `main` de `aera-company/mpg-offshore` com a tag `v02`. A Vercel publica pelo push.
+
+## 2026-12-09 · V04 Strategic simplification & dual experience
+
+- Checkpoint: tag `v03` enviada ao GitHub antes da reestruturação.
+- Home reduzida a cinco capítulos; catálogo, filtros, detalhe, IMES e RFQ de peças migrados para `/products`.
+- `/products`: modos por fabricante e por componente com painel de contexto, divulgação progressiva, URLs diretas.
+- Novos componentes: `ProductsHeader`, `ProvenExperience`, `PortfolioContact`; `RfqBuilder` aceita `only` e `embedded`; `InquiryChip` aceita `href`.
+- Idioma lembrado entre rotas (sessionStorage).
+- Logo oficial da Gávea Group na hero, na JV, na experiência e no rodapé.
+- Logos de terceiros só locais e só na prévia privada. Detalhes em `V04_ARCHITECTURE.md`.

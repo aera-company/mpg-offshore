@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# logos de terceiros: só locais (prévia privada) até autorização
+/public/assets/brand/clients/
+/public/assets/brand/manufacturers/

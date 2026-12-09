@@ -11,6 +11,8 @@ import {
   families,
   familyById,
   filterItems,
+  formatDate,
+  items,
   filtersToQuery,
   hasFilters,
   itemById,
@@ -29,6 +31,7 @@ import { COPY } from "@/content/copy";
 import { useApp } from "@/lib/app-state";
 import { Eyebrow } from "@/components/sections/parts";
 import { ProductDetail } from "@/components/catalog/ProductDetail";
+import { DiagnosticsCompare } from "@/components/sections/DiagnosticsCompare";
 
 type View = "engine" | "family";
 
@@ -154,113 +157,123 @@ export function ProductExplorer() {
     document.getElementById("rfq")?.scrollIntoView({ behavior: "smooth" });
   };
 
+  // contexto ativo: um fabricante (modo A) ou uma família (modo B)
+  const ctxBrand = view === "engine" && filters.brands.length === 1 ? brands.find((b) => slug(b) === filters.brands[0]) : undefined;
+  const ctxFamily = view === "family" && filters.families.length === 1 ? familyById.get(filters.families[0]) : undefined;
+  const showDx = filters.brands.includes("imes") || filters.families.includes("analyzers");
+  const x = X[lang];
+
+  const pickBrand = (b: string) => setFilters((f) => ({ ...f, brands: f.brands.length === 1 && f.brands[0] === b ? [] : [b], models: [] }));
+  const pickFamily = (id: string) => setFilters((f) => ({ ...f, families: f.families.length === 1 && f.families[0] === id ? [] : [id] }));
+
   return (
     <section id="products" className="bg-ice text-black" aria-labelledby="explorer-title">
-      <div className="mx-auto max-w-[1680px] px-[var(--gutter)] pb-24 pt-24 md:pb-36 md:pt-36">
-        {/* cabeçalho editorial */}
-        <div className="grid gap-8 md:grid-cols-12 md:items-end">
-          <div className="md:col-span-7">
+      <div className="mx-auto max-w-[1680px] px-[var(--gutter)] pb-24 pt-[120px] md:pb-32 md:pt-[148px]">
+        {/* abertura compacta: título, busca e modo */}
+        <div className="grid gap-6 md:grid-cols-12 md:items-end">
+          <div className="md:col-span-6">
             <Eyebrow n={t.ex.label.split(" · ")[0]}>{t.ex.label.split(" · ")[1]}</Eyebrow>
-            <h2 data-reveal id="explorer-title" className="display mt-6 text-[clamp(44px,6.4vw,112px)] text-black">
+            <h1 id="explorer-title" className="display mt-5 text-[clamp(40px,4.8vw,84px)] text-ink">
               {t.ex.title[0]}
               <br />
-              {t.ex.title[1]}
-              <span className="text-electric">.</span>
-            </h2>
+              <span className="text-ink-3">{t.ex.title[1]}</span>
+            </h1>
           </div>
-          <div className="md:col-span-5">
-            <p className="max-w-[46ch] text-[17px] leading-relaxed text-[#3c4650]">{t.ex.intro}</p>
-            <p className="mt-4 max-w-[52ch] text-[13px] leading-relaxed text-[#5b6672]">{t.ex.notStock}</p>
+          <div className="md:col-span-6">
+            <p className="max-w-[54ch] text-[15px] leading-relaxed text-ink-2">{x.origin}</p>
+            <p className="mt-2 max-w-[60ch] text-[13px] leading-relaxed text-ink-3">{t.ex.notStock}</p>
           </div>
         </div>
 
-        {/* controles */}
-        <div className="mt-14 border-t border-black/15 pt-6">
-          <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-            <div className="seg" role="group" aria-label="View">
-              {(["engine", "family"] as const).map((v) => (
-                <button key={v} type="button" aria-pressed={view === v} onClick={() => setView(v)} className="seg-btn">
-                  {v === "engine" ? t.ex.byEngine : t.ex.byFamily}
-                </button>
-              ))}
-            </div>
-            <label className="search">
-              <span className="sr-only">{t.ex.search}</span>
-              <svg aria-hidden width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <circle cx="7" cy="7" r="5" stroke="currentColor" strokeWidth="1.3" />
-                <path d="M11 11l4 4" stroke="currentColor" strokeWidth="1.3" />
-              </svg>
-              <input
-                type="search"
-                value={filters.q}
-                onChange={(e) => setFilters((f) => ({ ...f, q: e.target.value }))}
-                placeholder={t.ex.search}
-                autoComplete="off"
-              />
-            </label>
-          </div>
-
-          <div className="mt-6 grid gap-5">
-            <FilterRow label={t.ex.brand}>
-              {brands.map((b) => (
-                <Chip key={b} on={filters.brands.includes(slug(b))} onClick={() => setBrand(slug(b))}>
-                  {b}
-                </Chip>
-              ))}
-            </FilterRow>
-            {models.length > 0 && (
-              <FilterRow label={t.ex.model}>
-                {models.map(({ brand, model }) => (
-                  <Chip key={brand + model} on={filters.models.includes(slug(model))} onClick={() => setModel(slug(model))}>
-                    {filters.brands.length === 1 ? model : `${brand} ${model}`}
-                  </Chip>
-                ))}
-              </FilterRow>
-            )}
-            <FilterRow label={t.ex.family}>
-              {families
-                .filter((f) => f.id !== "separators")
-                .map((f) => {
-                  const n = familyCounts.get(f.id) ?? 0;
-                  const on = filters.families.includes(f.id);
-                  return (
-                    <Chip
-                      key={f.id}
-                      on={on}
-                      disabled={n === 0 && !on}
-                      onClick={() => setFilters((cur) => ({ ...cur, families: toggle(cur.families, f.id) }))}
-                    >
-                      {f.label[lang]}
-                      <span className="chip-n">{n}</span>
-                    </Chip>
-                  );
-                })}
-            </FilterRow>
-          </div>
-
-          <div className="mt-6 flex min-h-[40px] flex-wrap items-center gap-2 border-t border-black/15 pt-5">
-            <p className="label mr-3 text-black" aria-live="polite">
-              {t.ex.results(results.length)}
-            </p>
-            {chips.map((c) => (
-              <button key={c.label} type="button" onClick={c.onRemove} className="chip chip-active" aria-label={`${t.ex.remove}: ${c.label}`}>
-                {c.label}
-                <span aria-hidden className="ml-1">×</span>
+        <div className="mt-10 flex flex-col gap-4 lg:flex-row lg:items-center">
+          <label className="search search-lg flex-1">
+            <span className="sr-only">{t.ex.search}</span>
+            <svg aria-hidden width="18" height="18" viewBox="0 0 16 16" fill="none">
+              <circle cx="7" cy="7" r="5" stroke="currentColor" strokeWidth="1.3" />
+              <path d="M11 11l4 4" stroke="currentColor" strokeWidth="1.3" />
+            </svg>
+            <input type="search" value={filters.q} onChange={(e) => setFilters((f) => ({ ...f, q: e.target.value }))} placeholder={t.ex.search} autoComplete="off" />
+          </label>
+          <div className="seg" role="group" aria-label="View">
+            {(["engine", "family"] as const).map((v) => (
+              <button key={v} type="button" aria-pressed={view === v} onClick={() => setView(v)} className="seg-btn">
+                {v === "engine" ? t.ex.byEngine : t.ex.byFamily}
               </button>
             ))}
-            {hasFilters(filters) && (
-              <button type="button" onClick={() => setFilters(emptyFilters)} className="label ml-1 py-2 text-[#5b6672] underline underline-offset-4 hover:text-black">
-                {t.ex.clear}
-              </button>
-            )}
           </div>
         </div>
 
-        {/* resultados */}
-        {results.length === 0 ? (
-          <div className="mt-12 border border-dashed border-black/25 p-10 md:p-16">
-            <h3 className="display text-[clamp(30px,3.4vw,56px)] text-black">{t.ex.emptyTitle}</h3>
-            <p className="mt-4 max-w-[52ch] text-[16px] leading-relaxed text-[#3c4650]">{t.ex.emptyBody}</p>
+        {/* acesso rápido: fabricantes (A) ou famílias (B) */}
+        {view === "engine" ? (
+          <ul className="pick-grid pick-brands mt-8" aria-label={x.chooseBrand}>
+            {brands.map((b) => {
+              const s = slug(b);
+              const ls = lines.filter((l) => l.brand === b);
+              const n = items.filter((i) => ls.some((l) => l.id === i.lineId)).length;
+              const on = filters.brands.includes(s);
+              return (
+                <li key={b}>
+                  <button type="button" aria-pressed={on} onClick={() => pickBrand(s)} className="pick">
+                    <span className="pick-name">{b}</span>
+                    <span className="pick-meta">
+                      {ls.flatMap((l) => l.models).join(" · ") || x.allModels}
+                    </span>
+                    <span className="pick-n">{n}</span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        ) : (
+          <ul className="pick-grid pick-families mt-8" aria-label={x.chooseFamily}>
+            {families
+              .filter((f) => f.id !== "separators")
+              .map((f) => {
+                const n = familyCounts.get(f.id) ?? 0;
+                const on = filters.families.includes(f.id);
+                const img = items.find((i) => i.familyId === f.id && i.image)?.image?.src;
+                return (
+                  <li key={f.id}>
+                    <button type="button" aria-pressed={on} disabled={n === 0 && !on} onClick={() => pickFamily(f.id)} className="pick pick-fam">
+                      <span className="pick-thumb" aria-hidden>
+                        {img ? <img src={img} alt="" loading="lazy" decoding="async" /> : <FamilyGlyph id={f.id} />}
+                      </span>
+                      <span className="pick-name">{f.label[lang]}</span>
+                      <span className="pick-n">{n}</span>
+                    </button>
+                  </li>
+                );
+              })}
+          </ul>
+        )}
+
+        {/* contexto do fabricante ou da família escolhida */}
+        {ctxBrand && <BrandContext brand={ctxBrand} filters={filters} onModel={setModel} onFamily={(id) => setFilters((c) => ({ ...c, families: toggle(c.families, id) }))} />}
+        {ctxFamily && <FamilyContext id={ctxFamily.id} filters={filters} onBrand={setBrand} onModel={setModel} />}
+
+        {/* filtros ativos, contagem, limpar */}
+        <div className="mt-10 flex min-h-[40px] flex-wrap items-center gap-2 border-t border-ink/15 pt-5">
+          <p className="label mr-3 text-ink" aria-live="polite">
+            {hasFilters(filters) ? t.ex.results(results.length) : x.prompt}
+          </p>
+          {chips.map((c) => (
+            <button key={c.label} type="button" onClick={c.onRemove} className="chip chip-active" aria-label={`${t.ex.remove}: ${c.label}`}>
+              {c.label}
+              <span aria-hidden className="ml-1">×</span>
+            </button>
+          ))}
+          {hasFilters(filters) && (
+            <button type="button" onClick={() => setFilters(emptyFilters)} className="label ml-1 py-2 text-ink-3 underline underline-offset-4 hover:text-ink">
+              {t.ex.clear}
+            </button>
+          )}
+        </div>
+
+        {/* resultados: só o que é relevante para a seleção (divulgação progressiva) */}
+        {!hasFilters(filters) ? null : results.length === 0 ? (
+          <div className="mt-12 border border-dashed border-ink/25 p-10 md:p-16">
+            <h3 className="display text-[clamp(30px,3.4vw,56px)] text-ink">{t.ex.emptyTitle}</h3>
+            <p className="mt-4 max-w-[52ch] text-[16px] leading-relaxed text-ink-2">{t.ex.emptyBody}</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <button type="button" onClick={askAnyway} className="cta cta-primary">
                 {t.ex.emptyAsk}
@@ -272,31 +285,19 @@ export function ProductExplorer() {
             </div>
           </div>
         ) : (
-          <div className="mt-12 grid gap-16">
+          <div className="mt-10 grid gap-14">
             {groups.map((g) => {
               const line = view === "engine" ? lineById.get(g.key)! : null;
               const fam = view === "family" ? familyById.get(g.key)! : null;
               return (
                 <div key={g.key}>
-                  <div className="flex items-baseline justify-between gap-6 border-b border-black pb-3">
-                    <h3 className="display text-[clamp(30px,3.2vw,52px)] text-black" style={{ lineHeight: 0.95 }}>
-                      {line ? lineLabel(line) : fam!.label[lang]}
-                    </h3>
-                    <span className="label shrink-0 text-[#5b6672]">
-                      {line ? `${line.source.file.replace(".pdf", "")}` : ""} {String(g.items.length).padStart(2, "0")}
-                    </span>
+                  <div className="flex items-baseline justify-between gap-6 border-b border-ink pb-3">
+                    <h2 className="display text-[clamp(26px,2.6vw,42px)] text-ink">{line ? lineLabel(line) : fam!.label[lang]}</h2>
+                    <span className="label shrink-0 text-ink-3">{String(g.items.length).padStart(2, "0")}</span>
                   </div>
                   <ul>
                     {g.items.map((it, n) => (
-                      <Card
-                        key={it.id}
-                        index={n + 1}
-                        item={it}
-                        primary={view === "engine" ? "family" : "line"}
-                        inRfq={has(it.id)}
-                        onOpen={open}
-                        onToggle={() => toggleRfq(it)}
-                      />
+                      <Card key={it.id} index={n + 1} item={it} primary={view === "engine" ? "family" : "line"} inRfq={has(it.id)} onOpen={open} onToggle={() => toggleRfq(it)} />
                     ))}
                   </ul>
                 </div>
@@ -304,80 +305,237 @@ export function ProductExplorer() {
             })}
           </div>
         )}
+      </div>
 
+      {/* IMES: comparação dos analisadores quando o contexto pede */}
+      {showDx && <DiagnosticsCompare />}
+
+      <div className="mx-auto max-w-[1680px] px-[var(--gutter)] pb-24">
         {/* escopo institucional sem ficha */}
-        <div className="mt-24 grid gap-8 border-t border-black/15 pt-8 md:grid-cols-12">
+        <div className="grid gap-8 border-t border-ink/15 pt-8 md:grid-cols-12">
           <div className="md:col-span-4">
-            <h3 className="display text-[clamp(26px,2.4vw,38px)] text-black" style={{ lineHeight: 0.95 }}>
-              {t.ex.scopeTitle}
-            </h3>
-            <p className="mt-3 max-w-[40ch] text-[14px] leading-relaxed text-[#5b6672]">{t.ex.scopeBody}</p>
+            <h3 className="display text-[clamp(24px,2.2vw,34px)] text-ink">{t.ex.scopeTitle}</h3>
+            <p className="mt-3 max-w-[40ch] text-[14px] leading-relaxed text-ink-3">{t.ex.scopeBody}</p>
           </div>
           <dl className="grid gap-6 text-[14px] md:col-span-8 md:grid-cols-3">
             <div>
-              <dt className="label text-[#5b6672]">{t.ex.scopeEngines}</dt>
-              <dd className="mt-3 grid gap-1.5 text-[#1b2229]">
+              <dt className="label text-ink-3">{t.ex.scopeEngines}</dt>
+              <dd className="mt-3 grid gap-1.5 text-ink">
                 {scopeOnly.engines.map((e) => (
                   <span key={e.brand}>
-                    <strong className="font-medium">{e.brand}</strong>{" "}
-                    <span className="text-[#5b6672]">{e.models.length ? e.models.join(", ") : t.ex.scopeAll}</span>
+                    <strong className="font-medium">{e.brand}</strong> <span className="text-ink-3">{e.models.length ? e.models.join(", ") : t.ex.scopeAll}</span>
                   </span>
                 ))}
               </dd>
             </div>
             <div>
-              <dt className="label text-[#5b6672]">{t.ex.scopeTurbo}</dt>
-              <dd className="mt-3 text-[#1b2229]">{scopeOnly.turbochargers.join(" · ")}</dd>
+              <dt className="label text-ink-3">{t.ex.scopeTurbo}</dt>
+              <dd className="mt-3 text-ink">{scopeOnly.turbochargers.join(" · ")}</dd>
             </div>
             <div>
-              <dt className="label text-[#5b6672]">{t.ex.scopeSep}</dt>
-              <dd className="mt-3 text-[#1b2229]">{scopeOnly.separators.join(" · ")}</dd>
+              <dt className="label text-ink-3">{t.ex.scopeSep}</dt>
+              <dd className="mt-3 text-ink">{scopeOnly.separators.join(" · ")}</dd>
             </div>
           </dl>
         </div>
-
-        <p className="mt-12 max-w-[90ch] border-l-2 border-electric pl-4 text-[13px] leading-relaxed text-[#3c4650]">
-          {t.ex.disclaimer}
-        </p>
+        <p className="mt-12 max-w-[90ch] border-l-2 border-electric pl-4 text-[13px] leading-relaxed text-ink-2">{t.ex.disclaimer}</p>
       </div>
 
       {openId && itemById.has(openId) && (
-        <ProductDetail
-          item={itemById.get(openId)!}
-          inRfq={has(openId)}
-          onToggle={() => toggleRfq(itemById.get(openId)!)}
-          onClose={close}
-        />
+        <ProductDetail item={itemById.get(openId)!} inRfq={has(openId)} onToggle={() => toggleRfq(itemById.get(openId)!)} onClose={close} />
       )}
     </section>
   );
 }
 
-function FilterRow({ label, children }: { label: string; children: React.ReactNode }) {
+/* ---------------------------------------------------------------- contexto */
+const X = {
+  en: {
+    origin: "Engine lines and component families documented by Marine Power International (MPI), the catalogue source. Choose a manufacturer or a component family, or search.",
+    chooseBrand: "Choose a manufacturer",
+    chooseFamily: "Choose a component family",
+    prompt: "Choose a manufacturer or a component family, or search",
+    allModels: "Engine components",
+    lines: "Documented lines",
+    families: "Component families",
+    models: "Engine models",
+    refineBrand: "Refine by manufacturer",
+    source: "Source",
+    items: (n: number) => `${n} documented ${n === 1 ? "item" : "items"}`,
+    photo: "Photo from the source document",
+    noPhoto: "No verified photo for this selection yet. Images are added only from source documents.",
+    all: "All",
+  },
+  pt: {
+    origin: "Linhas de motor e famílias de componentes documentadas pela Marine Power International (MPI), fonte do catálogo. Escolha um fabricante ou uma família de componentes, ou pesquise.",
+    chooseBrand: "Escolha um fabricante",
+    chooseFamily: "Escolha uma família de componentes",
+    prompt: "Escolha um fabricante ou uma família de componentes, ou pesquise",
+    allModels: "Componentes de motor",
+    lines: "Linhas documentadas",
+    families: "Famílias de componentes",
+    models: "Modelos de motor",
+    refineBrand: "Refinar por fabricante",
+    source: "Fonte",
+    items: (n: number) => `${n} ${n === 1 ? "item documentado" : "itens documentados"}`,
+    photo: "Foto do documento de origem",
+    noPhoto: "Ainda sem foto verificada para esta seleção. Imagens entram só a partir dos documentos de origem.",
+    all: "Todos",
+  },
+};
+
+function Gallery({ list, fallback }: { list: Item[]; fallback: React.ReactNode }) {
+  const { lang } = useApp();
+  const shots = list.filter((i) => i.image).slice(0, 3);
+  if (!shots.length)
+    return (
+      <div className="ctx-plate ctx-empty">
+        {fallback}
+        <p className="absolute bottom-4 left-4 right-4 text-[12px] leading-snug text-ink-3">{X[lang].noPhoto}</p>
+      </div>
+    );
   return (
-    <div className="grid gap-2 md:grid-cols-[200px_1fr] md:items-start">
-      <p className="label pt-2 text-[#5b6672]">{label}</p>
-      <div className="chip-row">{children}</div>
+    <figure>
+      <div className={`ctx-gallery ctx-n${shots.length}`}>
+        {shots.map((i) => (
+          <div key={i.id} className={`ctx-plate ${i.familyId === "analyzers" ? "bg-white" : "bg-black"}`}>
+            <img src={i.image!.src} alt={`${itemTitle(i, lang)}, ${lineLabel(lineById.get(i.lineId)!)}`} loading="lazy" decoding="async" />
+          </div>
+        ))}
+      </div>
+      <figcaption className="mt-2 text-[12px] text-ink-3">{X[lang].photo}</figcaption>
+    </figure>
+  );
+}
+
+function BrandContext({
+  brand,
+  filters,
+  onModel,
+  onFamily,
+}: {
+  brand: string;
+  filters: Filters;
+  onModel: (m: string) => void;
+  onFamily: (id: string) => void;
+}) {
+  const { lang } = useApp();
+  const x = X[lang];
+  const ls = lines.filter((l) => l.brand === brand);
+  const its = items.filter((i) => ls.some((l) => l.id === i.lineId));
+  const famIds = families.filter((f) => its.some((i) => i.familyId === f.id));
+  const models = ls.flatMap((l) => l.models);
+  return (
+    <div className="ctx mt-10 grid gap-10 lg:grid-cols-12" key={brand}>
+      <div className="min-w-0 lg:col-span-5">
+        <p className="text-[13px] text-ink-3">{x.items(its.length)}</p>
+        <h2 className="display mt-2 text-[clamp(44px,5vw,88px)] text-ink">{brand}</h2>
+        <p className="mt-6 text-[13px] text-ink-3">{x.lines}</p>
+        <ul className="mt-2 border-t border-rule">
+          {ls.map((l) => (
+            <li key={l.id} className="flex flex-col gap-1 border-b border-rule py-3 text-[15px] text-ink sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
+              <span className="font-medium">{lineLabel(l)}</span>
+              <span className="text-[12px] text-ink-3">
+                {x.source}: {l.source.file.replace(".pdf", "")} · {formatDate(l.source.date, lang)}
+              </span>
+            </li>
+          ))}
+        </ul>
+        {models.length > 1 && (
+          <>
+            <p className="mt-6 text-[13px] text-ink-3">{x.models}</p>
+            <div className="chip-row mt-2">
+              {models.map((m) => (
+                <button key={m} type="button" aria-pressed={filters.models.includes(slug(m))} onClick={() => onModel(slug(m))} className={`chip ${filters.models.includes(slug(m)) ? "chip-on" : ""}`}>
+                  {m}
+                </button>
+              ))}
+            </div>
+          </>
+        )}
+        {famIds.length > 1 && (
+          <>
+            <p className="mt-6 text-[13px] text-ink-3">{x.families}</p>
+            <div className="chip-row mt-2">
+              {famIds.map((f) => {
+                const n = filterItems({ ...filters, families: [] }).filter((i) => i.familyId === f.id).length;
+                const on = filters.families.includes(f.id);
+                return (
+                  <button key={f.id} type="button" aria-pressed={on} disabled={!n && !on} onClick={() => onFamily(f.id)} className={`chip ${on ? "chip-on" : ""}`}>
+                    {f.label[lang]}
+                    <span className="chip-n">{n}</span>
+                  </button>
+                );
+              })}
+            </div>
+          </>
+        )}
+      </div>
+      <div className="min-w-0 lg:col-span-7">
+        <Gallery list={its} fallback={<span className="ctx-word">{models.join(" · ") || brand}</span>} />
+      </div>
     </div>
   );
 }
 
-function Chip({
-  on,
-  disabled,
-  onClick,
-  children,
+function FamilyContext({
+  id,
+  filters,
+  onBrand,
+  onModel,
 }: {
-  on: boolean;
-  disabled?: boolean;
-  onClick: () => void;
-  children: React.ReactNode;
+  id: string;
+  filters: Filters;
+  onBrand: (b: string) => void;
+  onModel: (m: string) => void;
 }) {
+  const { lang } = useApp();
+  const x = X[lang];
+  const fam = familyById.get(id)!;
+  const its = items.filter((i) => i.familyId === id);
+  const bs = brands.filter((b) => its.some((i) => lineById.get(i.lineId)!.brand === b));
+  const ms = modelsFor(filters.brands).filter(({ model }) => its.some((i) => lineById.get(i.lineId)!.models.includes(model)));
   return (
-    <button type="button" aria-pressed={on} disabled={disabled} onClick={onClick} className={`chip ${on ? "chip-on" : ""}`}>
-      {children}
-    </button>
+    <div className="ctx mt-10 grid gap-10 lg:grid-cols-12" key={id}>
+      <div className="min-w-0 lg:col-span-5">
+        <p className="text-[13px] text-ink-3">{x.items(its.length)}</p>
+        <h2 className="display mt-2 text-[clamp(40px,4.4vw,76px)] text-ink">{fam.label[lang]}</h2>
+        {bs.length > 1 && (
+          <>
+            <p className="mt-6 text-[13px] text-ink-3">{x.refineBrand}</p>
+            <div className="chip-row mt-2">
+              {bs.map((b) => (
+                <button key={b} type="button" aria-pressed={filters.brands.includes(slug(b))} onClick={() => onBrand(slug(b))} className={`chip ${filters.brands.includes(slug(b)) ? "chip-on" : ""}`}>
+                  {b}
+                </button>
+              ))}
+            </div>
+          </>
+        )}
+        {ms.length > 1 && (
+          <>
+            <p className="mt-6 text-[13px] text-ink-3">{x.models}</p>
+            <div className="chip-row mt-2">
+              {ms.map(({ brand, model }) => (
+                <button key={brand + model} type="button" aria-pressed={filters.models.includes(slug(model))} onClick={() => onModel(slug(model))} className={`chip ${filters.models.includes(slug(model)) ? "chip-on" : ""}`}>
+                  {filters.brands.length === 1 ? model : `${brand} ${model}`}
+                </button>
+              ))}
+            </div>
+          </>
+        )}
+      </div>
+      <div className="min-w-0 lg:col-span-7">
+        <Gallery list={its} fallback={<FamilyGlyph id={id} large />} />
+      </div>
+    </div>
   );
+}
+
+/** Marca gráfica neutra por família quando não há foto: número e nome, sem desenhar peça. */
+function FamilyGlyph({ id, large = false }: { id: string; large?: boolean }) {
+  const f = familyById.get(id)!;
+  return <span className={`fam-glyph ${large ? "fam-glyph-lg" : ""}`}>{String(f.order).padStart(2, "0")}</span>;
 }
 
 function Card({

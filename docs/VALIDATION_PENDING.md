@@ -95,3 +95,13 @@ Regra até resolver: os números aparecem sempre como "MPI institutional figures
 2. Relação MPI × MPS (item 43).
 3. Autorização dos clientes para a seção de cases ir ao ar (item 46).
 4. Gastar créditos nos assets claros da V03 (ver `ASSET_PLAN.md`, grupo V03).
+
+## V04 (09/12)
+
+| # | Item | Situação |
+|---|---|---|
+| 54 | Logo oficial da Marine Power Services | Não fornecido; o nome aparece em texto ao lado do logo da Gávea |
+| 55 | Uso público de logos de fabricantes (catálogo e parede de referências) | Sem autorização; produção usa nomes em texto |
+| 56 | Logos de clientes | Só prévia privada; lista de encontrados e faltantes em `docs-private/LOGO_SOURCES.md` |
+| 57 | MAN Energy Solutions × Everllence (rebranding 2025) | Confirmar marca de referência |
+| 58 | Fotografia real para serviços, JV e fabricantes | Nenhuma verificada; ilustrações técnicas e renders rotulados no lugar |

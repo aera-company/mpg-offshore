@@ -53,7 +53,13 @@ export function AppStateProvider({ children }: { children: React.ReactNode }) {
   // hidratação a partir da URL e do armazenamento local (uma vez)
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
-    const l = p.get("lang");
+    // idioma: URL primeiro; sem parâmetro, o último escolhido nesta aba (home ↔ /products)
+    let l = p.get("lang");
+    try {
+      if (!l) l = window.sessionStorage.getItem("mpg.lang");
+    } catch {
+      /* ignore */
+    }
     let stored: RfqLine[] = [];
     try {
       const rawStore = window.localStorage.getItem(STORE);
@@ -69,6 +75,11 @@ export function AppStateProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+    try {
+      window.sessionStorage.setItem("mpg.lang", lang);
+    } catch {
+      /* ignore */
+    }
   }, [lang]);
 
   useEffect(() => {
@@ -82,6 +93,11 @@ export function AppStateProvider({ children }: { children: React.ReactNode }) {
 
   const setLang = useCallback((l: Lang) => {
     setLangState(l);
+    try {
+      window.sessionStorage.setItem("mpg.lang", l);
+    } catch {
+      /* ignore */
+    }
     // troca de idioma preserva filtros e lista: só o parâmetro lang muda
     const p = new URLSearchParams(window.location.search);
     if (l === "en") p.delete("lang");

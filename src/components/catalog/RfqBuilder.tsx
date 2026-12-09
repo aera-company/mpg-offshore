@@ -20,10 +20,15 @@ const emptyContact: Contact = { company: "", name: "", email: "", phone: "", ves
 const emptyService: ServiceReq = { category: "", asset: "", equipment: "", need: "", location: "", urgency: 0 };
 const mailOk = (s: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s.trim());
 
-export function RfqBuilder() {
+/**
+ * `only`: mostra uma jornada só (a home usa só serviço; peças ficam em /products).
+ * `embedded`: sem cabeçalho de seção, para viver dentro de outro capítulo.
+ */
+export function RfqBuilder({ only, embedded = false }: { only?: Tab; embedded?: boolean } = {}) {
   const { lang } = useApp();
   const t = CHAPTERS[lang].request;
-  const [tab, setTab] = useState<Tab>("quote");
+  const [tabState, setTab] = useState<Tab>(only ?? "quote");
+  const tab = only ?? tabState;
   const [contact, setContact] = useState<Contact>(emptyContact);
   const [service, setService] = useState<ServiceReq>(emptyService);
 
@@ -38,6 +43,30 @@ export function RfqBuilder() {
     return () => window.removeEventListener("mpg:request", on);
   }, []);
 
+  const journeys = (
+    <>
+      {!only && (
+        <div role="tablist" aria-label={t.eyebrow[1]} className="req-tabs mt-12">
+          {(["quote", "service"] as const).map((k) => (
+            <button key={k} type="button" role="tab" aria-selected={tab === k} onClick={() => setTab(k)} className="req-tab">
+              {t.tabs[k]}
+            </button>
+          ))}
+        </div>
+      )}
+      <div className={only ? "" : "mt-10"}>
+        {tab === "quote" ? (
+          <QuoteJourney contact={contact} setContact={setContact} />
+        ) : (
+          <ServiceJourney contact={contact} setContact={setContact} req={service} setReq={setService} />
+        )}
+      </div>
+      <p className="mt-8 text-[13px] text-ink-3">{t.demo}</p>
+    </>
+  );
+
+  if (embedded) return <div id="rfq" className="scroll-mt-24">{journeys}</div>;
+
   return (
     <section id="rfq" className="bg-white text-ink" aria-labelledby="rfq-title">
       <div className="mx-auto max-w-[1680px] px-[var(--gutter)] py-24 md:py-36">
@@ -51,22 +80,7 @@ export function RfqBuilder() {
           </p>
         </div>
 
-        <div role="tablist" aria-label={t.eyebrow[1]} className="req-tabs mt-12">
-          {(["quote", "service"] as const).map((k) => (
-            <button key={k} type="button" role="tab" aria-selected={tab === k} onClick={() => setTab(k)} className="req-tab">
-              {t.tabs[k]}
-            </button>
-          ))}
-        </div>
-
-        <div className="mt-10">
-          {tab === "quote" ? (
-            <QuoteJourney contact={contact} setContact={setContact} />
-          ) : (
-            <ServiceJourney contact={contact} setContact={setContact} req={service} setReq={setService} />
-          )}
-        </div>
-        <p className="mt-8 text-[13px] text-ink-3">{t.demo}</p>
+        {journeys}
       </div>
     </section>
   );
@@ -423,7 +437,7 @@ function ReviewList({ rows, contact, empty }: { rows: { title: string; meta: str
 }
 
 /** Atalho flutuante para a lista. Some quando a própria seção de solicitação está na tela. */
-export function InquiryChip() {
+export function InquiryChip({ href = "#rfq" }: { href?: string }) {
   const { lang, rfq } = useApp();
   const [atRfq, setAtRfq] = useState(false);
   useEffect(() => {
@@ -435,7 +449,7 @@ export function InquiryChip() {
   }, []);
   if (!rfq.length || atRfq) return null;
   return (
-    <a href="#rfq" className="inquiry-chip">
+    <a href={href} className="inquiry-chip">
       {COPY[lang].rfq.chip(rfq.length)}
       <span aria-hidden>→</span>
     </a>

@@ -3,12 +3,12 @@ import type { Lang } from "@/lib/catalog";
 
 const en = {
   ex: {
-    label: "03 · Product explorer",
-    title: ["Find the line.", "Build the request"],
+    label: "01 · Product explorer",
+    title: ["Find the part.", "Build the request"],
     intro:
       "Engine lines and component families documented in the Marine Power International flyers. Browse by engine or by family, then add what you need to a request for quotation.",
-    byEngine: "By engine",
-    byFamily: "By family",
+    byEngine: "By manufacturer",
+    byFamily: "By component",
     search: "Search product, component or engine model",
     brand: "Reference make",
     model: "Engine model",
@@ -56,7 +56,7 @@ const en = {
     goRfq: "Go to request",
   },
   dx: {
-    label: "05 · Engine performance intelligence",
+    label: "IMES · Engine performance intelligence",
     title: ["Measure what", "the cylinder does"],
     intro:
       "Two handheld engine analysers from IMES for combustion pressure measurement on 2 and 4-stroke diesel engines. One of them adds vibro-acoustic monitoring.",
@@ -115,12 +115,12 @@ const en = {
 
 const pt: typeof en = {
   ex: {
-    label: "03 · Product explorer",
-    title: ["Encontre a linha.", "Monte a consulta"],
+    label: "01 · Product explorer",
+    title: ["Encontre a peça.", "Monte a consulta"],
     intro:
       "Linhas de motor e famílias de componentes documentadas nos flyers da Marine Power International. Navegue por motor ou por família e adicione o que precisa a uma solicitação de cotação.",
-    byEngine: "Por motor",
-    byFamily: "Por família",
+    byEngine: "Por fabricante",
+    byFamily: "Por componente",
     search: "Buscar produto, componente ou modelo de motor",
     brand: "Fabricante de referência",
     model: "Modelo do motor",
@@ -168,7 +168,7 @@ const pt: typeof en = {
     goRfq: "Ir para a consulta",
   },
   dx: {
-    label: "05 · Engine performance intelligence",
+    label: "IMES · Engine performance intelligence",
     title: ["Meça o que o", "cilindro faz"],
     intro:
       "Dois analisadores de motor portáteis da IMES para medição de pressão de combustão em motores diesel 2 e 4 tempos. Um deles acrescenta monitoramento vibroacústico.",

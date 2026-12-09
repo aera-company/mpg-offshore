@@ -1,39 +1,27 @@
 import { CinematicHero } from "@/components/sections/CinematicHero";
-import { ProductExplorer } from "@/components/catalog/ProductExplorer";
-import { InquiryChip, RfqBuilder } from "@/components/catalog/RfqBuilder";
-import { DiagnosticsCompare } from "@/components/sections/DiagnosticsCompare";
+import { InquiryChip } from "@/components/catalog/RfqBuilder";
 import {
-  Closing,
-  CriticalOperations,
-  EngineeringInAction,
-  GlobalCapabilities,
-  Industries,
   IntegratedServices,
-  PrecisionInMotion,
+  PortfolioContact,
+  ProvenExperience,
   SiteFooter,
   TwoForces,
 } from "@/components/sections/Chapters";
+import { localLogos } from "@/lib/local-logos";
 
-// V03 · doze capítulos. Escuro só nos momentos de cinema (01, 04, 12);
-// o resto é claro: ice, branco e mineral, com azul como acento funcional.
-// 08 (cases) só aparece na prévia privada (NEXT_PUBLIC_PRIVATE_PREVIEW=1).
+// V04 · a home vende: cinco capítulos. O catálogo resolve: /products.
+// 01 hero · 02 joint venture · 03 serviços integrados · 04 experiência ·
+// 05 portfólio e contato. Cases e logos de terceiros só na prévia privada.
 export default function Home() {
   return (
     <main>
       <CinematicHero />
-      <CriticalOperations />
-      <ProductExplorer />
-      <PrecisionInMotion />
-      <DiagnosticsCompare />
-      <IntegratedServices />
       <TwoForces />
-      <EngineeringInAction />
-      <GlobalCapabilities />
-      <Industries />
-      <RfqBuilder />
-      <Closing />
+      <IntegratedServices />
+      <ProvenExperience logos={localLogos()} />
+      <PortfolioContact />
       <SiteFooter />
-      <InquiryChip />
+      <InquiryChip href="/products#rfq" />
     </main>
   );
 }
