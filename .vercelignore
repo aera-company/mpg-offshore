@@ -1,0 +1,6 @@
+# Fora do deploy: documentação, originais de imagem e ferramentas locais.
+# A barra inicial ancora na raiz: sem ela, "content" excluiria src/content.
+/docs
+/content
+/scripts
+/intelligence

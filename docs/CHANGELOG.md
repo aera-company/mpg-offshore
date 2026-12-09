@@ -281,3 +281,31 @@ Antes das três mudanças o scroll da hero tinha um quadro de 633 ms no desktop 
 - Branch novo `mpg-offshore-v01`, commit `8efde78`: 65 arquivos (código, catálogo, scripts e os assets web em `public/assets/`). O `main` continua no commit da base.
 - **Sem push e sem deploy.**
 - Ficaram fora, por estarem sob o Git acidental da HOME: `docs/`, `content/`, `source/`, `reference/` (logo original incluído) e os originais das imagens geradas em `docs/hero-v01/` e `docs/industry-candidates/`. Esses arquivos continuam só no disco.
+
+## 2026-12-08 · Publicação no GitHub
+
+- Ordem do Tiago: publicar tudo na íntegra em `https://github.com/aera-company/mpg-offshore` (repositório **público**).
+- Antes do envio avisei que o repositório é público e que o app traz fotos dos flyers da MPI, fotos e tela de software da IMES e o logo da MPG. A decisão foi publicar assim.
+- Enviado no `main` (commits `8efde78` e `11c333f`): app completo, `docs/` com os documentos e os originais das imagens geradas, `content/catalog.seed.json` e README de apresentação.
+- Varredura antes do envio: nenhuma chave, token, e-mail ou telefone nos arquivos. Caminhos fixos da máquina foram retirados dos scripts.
+- **Não enviados:** os PDFs originais da MPI (`source/`), as extrações brutas, a pasta `HUMAN/` e os moodboards e logos originais de `reference/`. O logo aparece no site pelas cópias web.
+- Sem deploy. O site continua com `robots: noindex`.
+- Esta entrada foi escrita depois do push: a cópia de `docs/` no GitHub ainda não a contém.
+
+## 2026-12-08 · Publicação na Vercel
+
+- Ordem do Tiago: publicar no projeto `mpg-offshore`.
+- **No ar em https://mpg-offshore.vercel.app** (projeto `tiagolima-aera-projects/mpg-offshore`, produção, deploy pela CLI).
+- Aberto, sem senha. Eu tinha recomendado senha por causa das autorizações pendentes da MPI e da IMES; a ordem foi publicar.
+- O site sai com `noindex, nofollow`. A imagem de Open Graph agora aponta para o domínio de produção (`metadataBase` lê `VERCEL_PROJECT_PRODUCTION_URL`).
+- `.vercelignore` deixa fora do deploy `docs/`, `content/`, `scripts/` e `intelligence/`. Conferido: `/docs/CHANGELOG.md` responde 404 no site.
+
+### Erro meu no primeiro deploy
+- O primeiro build falhou. Escrevi `content` no `.vercelignore` sem a barra inicial e isso excluiu também `src/content`, onde ficam o catálogo e os textos. Corrigido para `/content` e publicado de novo. O deploy com erro nunca foi ao ar.
+
+### Verificação no ar
+- Resposta 200, título, `noindex`, imagem da hero e Open Graph conferidos por requisição.
+- Chrome headless em 1440×900: a hero renderiza com foto, logo e texto.
+- Navegador embutido: as onze seções presentes, 112 linhas no Explorer, nenhuma imagem quebrada, sem erros no console.
+- Medição no ar (4G lento e CPU 4× simulados): LCP 1,59 s, CLS 0,0003, hero a 60 fps.
+- Não verificado no ar: celular real, Safari, troca de idioma e fluxo do RFQ (conferidos só em local).

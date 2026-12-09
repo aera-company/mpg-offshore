@@ -22,7 +22,12 @@ export const metadata: Metadata = {
   title: "MPG Offshore · Engineered to perform",
   description:
     "Concept preview. Marine engineering, global expertise: OE spare parts, technical services and engine performance solutions for marine, offshore and power generation.",
-  metadataBase: new URL("http://localhost:3140"),
+  // Na Vercel usa o domínio de produção do projeto; local cai na porta de dev.
+  metadataBase: new URL(
+    process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "http://localhost:3140",
+  ),
   // Prévia não aprovada: não indexar até a Fase D (aprovação de marca e contatos).
   robots: { index: false, follow: false },
   openGraph: {
