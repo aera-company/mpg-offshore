@@ -8,20 +8,13 @@ import { CHAPTERS, type ServiceId } from "@/content/chapters";
 import { CASES, CLIENTS_NAMED, REFERENCES_ON, SHOW_CASES } from "@/content/cases";
 import { useApp } from "@/lib/app-state";
 import { Eyebrow, Title, rd, requestService } from "@/components/sections/parts";
-import { families, slug } from "@/lib/catalog";
+import { slug } from "@/lib/catalog";
 import { RfqBuilder } from "@/components/catalog/RfqBuilder";
 import { PortfolioReel } from "@/components/sections/PortfolioReel";
 import { ServiceIcon } from "@/components/sections/ServiceIcons";
 import { ScrollRevealText } from "@/components/ui/ScrollRevealText";
 
 
-function Arrow() {
-  return (
-    <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
-      →
-    </span>
-  );
-}
 
 /** Cena editorial gerada (rotulada como ilustrativa onde aparece). */
 function Scene({ name, alt, priority = false, className = "" }: { name: string; alt: string; priority?: boolean; className?: string }) {
@@ -290,14 +283,11 @@ export function ProvenExperience({ logos }: { logos: LocalLogos }) {
 }
 
 /* ------------------------------------------------------------------ 05 */
-const QUICK_BRANDS = ["Wärtsilä", "MAN", "MaK", "Hyundai HiMSEN", "Yanmar", "IMES"];
-const QUICK_FAMILIES = ["heads", "pistons", "fuel", "bearings", "turbo", "analyzers"];
 
 export function PortfolioContact({ logos }: { logos: LocalLogos }) {
   const { lang } = useApp();
   const t = CHAPTERS[lang].portfolio;
   const x = CHAPTERS[lang].experience;
-  const fam = (id: string) => families.find((f) => f.id === id)!.label[lang];
   return (
     <section id="portfolio" className="bg-white text-ink" aria-labelledby="portfolio-title">
       <PortfolioReel>
@@ -314,9 +304,6 @@ export function PortfolioContact({ logos }: { logos: LocalLogos }) {
                 →
               </span>
             </a>
-            <button type="button" onClick={() => requestService(undefined, t.specialistNeed)} className="cta cta-line">
-              {t.specialist}
-            </button>
           </div>
 
       </PortfolioReel>
@@ -341,35 +328,6 @@ export function PortfolioContact({ logos }: { logos: LocalLogos }) {
         </ul>
       </div>
       <div className="mx-auto max-w-[1680px] px-[var(--gutter)] pb-20 pt-10 md:pt-16">
-            <div className="grid gap-8 sm:grid-cols-2 lg:w-1/2">
-              <div>
-                <p className="text-[13px] text-ink-3">{t.byBrand}</p>
-                <ul className="mt-3 border-t border-rule">
-                  {QUICK_BRANDS.map((b) => (
-                    <li key={b}>
-                      <a href={`/products?brand=${slug(b)}`} className="group flex items-center justify-between border-b border-rule py-3 text-[15px] text-ink transition-colors hover:text-electric">
-                        {b}
-                        <Arrow />
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <p className="text-[13px] text-ink-3">{t.byFamily}</p>
-                <ul className="mt-3 border-t border-rule">
-                  {QUICK_FAMILIES.map((f) => (
-                    <li key={f}>
-                      <a href={`/products?view=family&family=${f}`} className="group flex items-center justify-between border-b border-rule py-3 text-[15px] text-ink transition-colors hover:text-electric">
-                        {fam(f)}
-                        <Arrow />
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
         {/* jornada compacta de serviço (peças ficam em /products) */}
         <div className="mt-24 rounded-[4px] bg-ice p-6 md:mt-32 md:p-12">
           <div className="grid gap-6 border-b border-rule pb-10 md:grid-cols-12 md:items-end">
@@ -404,7 +362,7 @@ export function SiteFooter() {
             <div className="flex items-center gap-8">
               <img src="/assets/brand/mpg-offshore-color.webp" alt="MPG Offshore, JV Gavea | Marine Power" width={720} height={308} loading="lazy" className="h-[72px] w-auto" />
               <span aria-hidden className="h-10 w-px bg-rule" />
-              <img src="/assets/brand/partners/gavea-group-ink.webp" alt="GAVEA GROUP" width={1600} height={312} loading="lazy" className="h-[18px] w-auto" />
+              <img src="/assets/brand/partners/gavea-group-ink.webp" alt="GAVEA GROUP" width={1600} height={312} loading="lazy" className="h-[21px] w-auto" />
             </div>
             <p className="mt-6 max-w-[38ch] text-[15px] leading-relaxed text-ink-2">{t.tagline}</p>
           </div>
