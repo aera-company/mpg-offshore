@@ -11,7 +11,6 @@ import {
   families,
   familyById,
   filterItems,
-  formatDate,
   items,
   filtersToQuery,
   hasFilters,
@@ -393,22 +392,15 @@ const EQUIP: Record<string, { src: string; credit: string; model: string }> = {
   IMES: { src: "/assets/equipment/imes.webp", credit: "imes.de", model: "EPM Next Generation" },
   "fam:turbo": { src: "/assets/equipment/turbo.webp", credit: "everllence.com", model: "TCA turbocharger" },
 };
-const EQ_NOTE = {
-  en: (m: string) => `Reference image published by the manufacturer (${m}). Shown for identification only.`,
-  pt: (m: string) => `Imagem de referência publicada pelo fabricante (${m}). Apenas para identificação.`,
-};
 
 function EquipFigure({ k }: { k: string }) {
-  const { lang } = useApp();
   const eq = EQUIP[k];
   if (!eq) return null;
   return (
     <figure>
       <div className="equip-plate">
         <img src={eq.src} alt={eq.model} loading="lazy" decoding="async" />
-        <span className="photo-tag">{eq.credit}</span>
       </div>
-      <figcaption className="mt-2 text-[12px] text-ink-3">{EQ_NOTE[lang](eq.model)}</figcaption>
     </figure>
   );
 }
@@ -420,19 +412,17 @@ function Gallery({ list, fallback }: { list: Item[]; fallback: React.ReactNode }
     return (
       <div className="ctx-plate ctx-empty">
         {fallback}
-        <p className="absolute bottom-4 left-4 right-4 text-[12px] leading-snug text-ink-3">{X[lang].noPhoto}</p>
       </div>
     );
   return (
     <figure>
       <div className={`ctx-gallery ctx-n${shots.length}`}>
         {shots.map((i) => (
-          <div key={i.id} className={`ctx-plate ${i.familyId === "analyzers" ? "bg-white" : "bg-black"}`}>
+          <div key={i.id} className="ctx-plate ctx-white">
             <img src={i.image!.src} alt={`${itemTitle(i, lang)}, ${lineLabel(lineById.get(i.lineId)!)}`} loading="lazy" decoding="async" />
           </div>
         ))}
       </div>
-      <figcaption className="mt-2 text-[12px] text-ink-3">{X[lang].photo}</figcaption>
     </figure>
   );
 }
@@ -464,9 +454,6 @@ function BrandContext({
           {ls.map((l) => (
             <li key={l.id} className="flex flex-col gap-1 border-b border-rule py-3 text-[15px] text-ink sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
               <span className="font-medium">{lineLabel(l)}</span>
-              <span className="text-[12px] text-ink-3">
-                {x.source}: {l.source.file.replace(".pdf", "")} · {formatDate(l.source.date, lang)}
-              </span>
             </li>
           ))}
         </ul>

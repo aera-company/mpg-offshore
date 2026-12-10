@@ -393,3 +393,12 @@ Preservados: hero e seu funcionamento, Precision in motion, Product Explorer (ca
 - /products: imagem de referência do fabricante no painel (Wärtsilä, MAN, MaK, HiMSEN, IMES) e do turbo na família de turbocompressores, com crédito no selo.
 - Logo da AXIA Energia no lugar de Eletronorte.
 - Detalhes e termos em `IMAGE_SOURCES.md`.
+
+## 2026-12-10 · V04.2 Ajustes do Tiago
+
+- Sem selos "Illustrative", legendas, créditos de site e linhas de fonte nas páginas (rastreabilidade segue nos docs e no detalhe do produto).
+- JV sem o título "Marine Power Services" no diagrama.
+- Desenhos técnicos pequenos nas abas de serviço, fora das fotos.
+- Seção 05: texto preso e seis fotos de produto entrando uma a uma no scroll.
+- Logos em cor com zoom de 10% no hover.
+- Fotos de produto em fundo branco com contorno cinza (originais com fundo preto em `MPG/source/products-black-bg`).

@@ -7,9 +7,10 @@ import { useEffect, useRef, useState } from "react";
 import { CHAPTERS, type ServiceId } from "@/content/chapters";
 import { CASES, CLIENTS_NAMED, REFERENCES_ON, SHOW_CASES } from "@/content/cases";
 import { useApp } from "@/lib/app-state";
-import { Detail, Eyebrow, Title, rd, requestService } from "@/components/sections/parts";
+import { Eyebrow, Title, rd, requestService } from "@/components/sections/parts";
 import { families, slug } from "@/lib/catalog";
 import { RfqBuilder } from "@/components/catalog/RfqBuilder";
+import { PortfolioReel } from "@/components/sections/PortfolioReel";
 import { ServiceSchematic } from "@/components/sections/Schematics";
 
 
@@ -39,9 +40,6 @@ function Scene({ name, alt, priority = false, className = "" }: { name: string; 
   );
 }
 
-function SourceNote({ children, dark = false }: { children: React.ReactNode; dark?: boolean }) {
-  return <p className={`mt-10 text-[12px] leading-relaxed ${dark ? "text-muted" : "text-ink-3"}`}>{children}</p>;
-}
 
 /* ------------------------------------------------------------------ 06 */
 export function IntegratedServices() {
@@ -96,6 +94,9 @@ export function IntegratedServices() {
               onClick={() => setActive(x.id)}
               className="svc-tab"
             >
+              <span className="svc-mini" aria-hidden key={active === x.id ? "on" : "off"}>
+                <ServiceSchematic id={x.id} lang={lang} />
+              </span>
               <span>{x.n}</span>
               <span>{x.name}</span>
             </button>
@@ -107,12 +108,7 @@ export function IntegratedServices() {
           <figure>
             <div className="plate svc-photo">
               <Scene name={item.id} alt="" priority={false} />
-              <span className="photo-tag">{t.figureTag}</span>
-              <div className="svc-inset" aria-hidden>
-                <ServiceSchematic id={item.id} lang={lang} />
-              </div>
             </div>
-            <figcaption className="mt-3 text-[12px] text-ink-3">{t.figureNote}</figcaption>
           </figure>
 
           <div className="mt-10 grid gap-10 lg:grid-cols-12">
@@ -129,7 +125,6 @@ export function IntegratedServices() {
                     →
                   </span>
                 </button>
-                <span className="text-[12px] text-ink-3">Gávea · {item.page}</span>
               </div>
             </div>
 
@@ -164,7 +159,6 @@ export function IntegratedServices() {
             </div>
           </div>
         </div>
-        <SourceNote>{t.source}</SourceNote>
       </div>
     </section>
   );
@@ -204,7 +198,6 @@ export function TwoForces() {
             <figure key={img} data-reveal style={rd(i, 120)}>
               <div className="plate relative aspect-[4/3] bg-black md:aspect-[16/11]">
                 <Scene name={img} alt="" />
-                <span className="photo-tag">{CHAPTERS[lang].services.figureTag}</span>
               </div>
               <figcaption className="mt-4 flex items-baseline justify-between gap-4">
                 <span className="text-[19px] font-medium tracking-[-0.01em] text-ink">{i === 0 ? t.gavea.name : t.mps.name}</span>
@@ -225,7 +218,6 @@ export function TwoForces() {
           <div aria-hidden className="hidden lg:block" />
           <div data-reveal style={rd(1)} className="order-3 mt-6 lg:order-none lg:mt-0">
             <p className="text-[13px] text-ink-3">{t.mps.role}</p>
-            <h3 className="display mt-2 text-[clamp(28px,2.4vw,40px)] text-ink">{t.mps.name}</h3>
           </div>
 
           <ul data-reveal className="order-2 border-t border-ink lg:order-none">
@@ -264,7 +256,6 @@ export function TwoForces() {
           <p className="text-[13px] text-ink-3">{t.mpg.role}</p>
           <p className="display mt-3 text-[clamp(26px,2.6vw,44px)] text-ink">{t.mpg.body}</p>
         </div>
-        <SourceNote>{t.source}</SourceNote>
       </div>
     </section>
   );
@@ -412,10 +403,6 @@ export function ProvenExperience({ logos }: { logos: LocalLogos }) {
             </li>
           </ul>
         </div>
-        <SourceNote>
-          {SHOW_CASES ? `${c.photos} ` : ""}
-          {t.source}
-        </SourceNote>
       </div>
     </section>
   );
@@ -424,11 +411,6 @@ export function ProvenExperience({ logos }: { logos: LocalLogos }) {
 /* ------------------------------------------------------------------ 05 */
 const QUICK_BRANDS = ["Wärtsilä", "MAN", "MaK", "Hyundai HiMSEN", "Yanmar", "IMES"];
 const QUICK_FAMILIES = ["heads", "pistons", "fuel", "bearings", "turbo", "analyzers"];
-const FIGS = [
-  { name: "detail-rings", label: { en: "Piston rings", pt: "Anéis de pistão" } },
-  { name: "detail-rod", label: { en: "Connecting rod", pt: "Biela" } },
-  { name: "detail-bigend", label: { en: "Big end", pt: "Cabeça da biela" } },
-];
 
 export function PortfolioContact() {
   const { lang } = useApp();
@@ -436,28 +418,28 @@ export function PortfolioContact() {
   const fam = (id: string) => families.find((f) => f.id === id)!.label[lang];
   return (
     <section id="portfolio" className="bg-white text-ink" aria-labelledby="portfolio-title">
-      <div className="mx-auto max-w-[1680px] px-[var(--gutter)] pb-20 pt-24 md:pt-36">
-        <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
-          <div className="flex flex-col lg:col-span-6">
+      <PortfolioReel>
             <Eyebrow n={t.eyebrow[0]}>{t.eyebrow[1]}</Eyebrow>
-            <Title lines={t.title} id="portfolio-title" light className="text-[clamp(44px,5.8vw,104px)]" />
-            <p data-reveal style={rd(2)} className="lede mt-8 max-w-[44ch] text-ink-2">
-              {t.lede}
-            </p>
-            <p className="mt-4 text-[13px] text-ink-3">{t.origin}</p>
-            <div className="mt-9 flex flex-wrap gap-3">
-              <a href="/products" className="cta cta-primary">
-                {t.products}
-                <span className="arrow" aria-hidden>
-                  →
-                </span>
-              </a>
-              <button type="button" onClick={() => requestService(undefined, t.specialistNeed)} className="cta cta-line">
-                {t.specialist}
-              </button>
-            </div>
+          <Title lines={t.title} id="portfolio-title" light className="text-[clamp(40px,4.6vw,84px)]" />
+          <p data-reveal style={rd(2)} className="lede mt-8 max-w-[44ch] text-ink-2">
+            {t.lede}
+          </p>
+          <p className="mt-4 text-[13px] text-ink-3">{t.origin}</p>
+          <div className="mt-9 flex flex-wrap gap-3">
+            <a href="/products" className="cta cta-primary">
+              {t.products}
+              <span className="arrow" aria-hidden>
+                →
+              </span>
+            </a>
+            <button type="button" onClick={() => requestService(undefined, t.specialistNeed)} className="cta cta-line">
+              {t.specialist}
+            </button>
+          </div>
 
-            <div className="mt-14 grid gap-8 sm:grid-cols-2">
+      </PortfolioReel>
+      <div className="mx-auto max-w-[1680px] px-[var(--gutter)] pb-20 pt-10 md:pt-16">
+            <div className="grid gap-8 sm:grid-cols-2 lg:w-1/2">
               <div>
                 <p className="text-[13px] text-ink-3">{t.byBrand}</p>
                 <ul className="mt-3 border-t border-rule">
@@ -485,23 +467,6 @@ export function PortfolioContact() {
                 </ul>
               </div>
             </div>
-          </div>
-
-          {/* composição de engenharia: três detalhes em grade técnica */}
-          <figure className="lg:col-span-6">
-            <div className="portfolio-grid">
-              {FIGS.map((f, i) => (
-                <div key={f.name} data-reveal style={rd(i, 120)} className={`plate relative bg-black ${i === 0 ? "portfolio-a" : ""}`}>
-                  <Detail name={f.name} alt="" className="absolute inset-0 h-full w-full object-cover" />
-                  <span className="portfolio-tag">
-                    <b>0{i + 1}</b> {f.label[lang]}
-                  </span>
-                </div>
-              ))}
-            </div>
-            <figcaption className="mt-3 text-[12px] text-ink-3">{t.figure}</figcaption>
-          </figure>
-        </div>
 
         {/* jornada compacta de serviço (peças ficam em /products) */}
         <div className="mt-24 rounded-[4px] bg-ice p-6 md:mt-32 md:p-12">

@@ -862,7 +862,7 @@ html.reveal-on [data-reveal].is-in {
   color: var(--ink-3);
   transition: color 0.25s ease;
 }
-.svc-tab span:first-child {
+.svc-tab > span:nth-last-child(2) {
   font-family: var(--font-mono), ui-monospace, monospace;
   font-size: 11px;
   letter-spacing: 0.12em;
@@ -1345,10 +1345,10 @@ html.reveal-on .jv-lines:not(.is-in) .jv-node {
 }
 .logo-cell img {
   position: absolute;
-  top: 30%;
+  top: 24%;
   left: 18%;
   width: 64%;
-  height: 40%;
+  height: 52%;
   object-fit: contain;
   filter: grayscale(1);
   opacity: 0.78;
@@ -1474,6 +1474,170 @@ html.reveal-on .jv-lines:not(.is-in) .jv-node {
 }
 .equip-plate .photo-tag {
   background: rgba(11, 19, 29, 0.55);
+}
+
+/* ================================================================
+   V04.2 · ajustes do Tiago (10/12)
+   ================================================================ */
+
+/* fotos de produto em fundo branco com contorno cinza */
+.tile-black,
+.ctx-white {
+  background: #fff;
+  border: 1px solid var(--rule);
+}
+.thumb {
+  border: 1px solid var(--rule);
+  background: #fff;
+}
+.pick-thumb:has(img) {
+  border: 1px solid var(--rule);
+  background: #fff;
+}
+.equip-plate {
+  border: 1px solid var(--rule);
+}
+
+/* logos em cor; zoom de 10% no hover */
+.logo-cell {
+  overflow: hidden;
+}
+.logo-cell img {
+  filter: none;
+  opacity: 1;
+  transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.logo-cell:hover img {
+  transform: scale(1.1);
+}
+
+/* abas de serviço com o desenho pequeno junto do título */
+.svc-mini {
+  display: block;
+  width: 84px;
+  height: 63px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: #fff;
+  opacity: 0.55;
+  transition: opacity 0.3s ease, border-color 0.3s ease;
+}
+.svc-tab[aria-selected="true"] .svc-mini,
+.svc-tab:hover .svc-mini {
+  opacity: 1;
+  border-color: rgba(23, 91, 196, 0.45);
+}
+.svc-mini .tag,
+.svc-mini svg > g:first-child {
+  display: none;
+}
+@media (max-width: 767px) {
+  .svc-mini {
+    width: 64px;
+    height: 48px;
+  }
+}
+
+/* 05 · texto preso e fotos entrando uma a uma */
+.p05 {
+  position: relative;
+}
+.p05-sticky {
+  padding: 96px 0 40px;
+}
+.p05-stage {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.p05-card {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: #fff;
+}
+.p05-card img {
+  position: absolute;
+  inset: 8% 8% 16%;
+  width: 84%;
+  height: 76%;
+  object-fit: contain;
+}
+.p05-label {
+  position: absolute;
+  left: 16px;
+  bottom: 12px;
+  font-size: 13px;
+  color: var(--ink-2);
+}
+.p05-label b {
+  margin-right: 6px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--electric);
+}
+.p05-count {
+  display: none;
+}
+@media (max-width: 639px) {
+  .p05-stage {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  .p05 {
+    height: 300vh;
+  }
+  .p05-sticky {
+    position: sticky;
+    top: 0;
+    display: flex;
+    height: 100svh;
+    align-items: center;
+    padding: 72px 0 0;
+  }
+  .p05-stage {
+    position: relative;
+    display: block;
+    height: min(68svh, 620px);
+  }
+  .p05-card {
+    position: absolute;
+    inset: 0;
+    aspect-ratio: auto;
+    opacity: 0;
+    transform: translateY(56px) scale(0.97);
+    transition: opacity 0.6s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .p05-card.on {
+    opacity: 1;
+    transform: none;
+  }
+  /* as anteriores recuam um pouco, como um maço de pranchas */
+  .p05-card.past {
+    transform: translateY(-14px) scale(0.95);
+  }
+  .p05-label {
+    left: 24px;
+    bottom: 20px;
+    font-size: 15px;
+  }
+  .p05-count {
+    display: block;
+    margin-top: 14px;
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    color: var(--ink-3);
+  }
+  .p05-count span {
+    color: var(--ink);
+  }
 }
 
 /* Fica por último de propósito: o data URL deste bloco faz o processador
