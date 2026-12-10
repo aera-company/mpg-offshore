@@ -3,7 +3,7 @@
 // Home V04 · cinco capítulos (a hero vive em CinematicHero.tsx):
 // 02 Two forces, one operation · 03 Integrated services · 04 Proven experience ·
 // 05 Product portfolio & contact · rodapé. Catálogo, RFQ de peças e IMES vivem em /products.
-import { useEffect, useRef, useState } from "react";
+import { useEffect } from "react";
 import { CHAPTERS, type ServiceId } from "@/content/chapters";
 import { CASES, CLIENTS_NAMED, REFERENCES_ON, SHOW_CASES } from "@/content/cases";
 import { useApp } from "@/lib/app-state";
@@ -11,7 +11,8 @@ import { Eyebrow, Title, rd, requestService } from "@/components/sections/parts"
 import { families, slug } from "@/lib/catalog";
 import { RfqBuilder } from "@/components/catalog/RfqBuilder";
 import { PortfolioReel } from "@/components/sections/PortfolioReel";
-import { ServiceSchematic } from "@/components/sections/Schematics";
+import { ServiceIcon } from "@/components/sections/ServiceIcons";
+import { ScrollRevealText } from "@/components/ui/ScrollRevealText";
 
 
 function Arrow() {
@@ -45,32 +46,20 @@ function Scene({ name, alt, priority = false, className = "" }: { name: string; 
 export function IntegratedServices() {
   const { lang } = useApp();
   const t = CHAPTERS[lang].services;
-  const [active, setActive] = useState<ServiceId>("propulsion");
-  const tabsRef = useRef<HTMLDivElement>(null);
-  const item = t.items.find((x) => x.id === active)!;
 
-  // outras seções (territórios, indústrias) abrem uma aba específica
+  // outras seções podem pedir um serviço: rola até o painel dele
   useEffect(() => {
     const on = (e: Event) => {
       const id = (e as CustomEvent<{ service: ServiceId }>).detail?.service;
-      if (id) setActive(id);
+      if (id) document.getElementById(`svc-${id}`)?.scrollIntoView({ behavior: "smooth" });
     };
     window.addEventListener("mpg:service", on);
     return () => window.removeEventListener("mpg:service", on);
   }, []);
 
-  const onKey = (e: React.KeyboardEvent) => {
-    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-    e.preventDefault();
-    const i = t.items.findIndex((x) => x.id === active);
-    const n = (i + (e.key === "ArrowRight" ? 1 : -1) + t.items.length) % t.items.length;
-    setActive(t.items[n].id);
-    tabsRef.current?.querySelectorAll<HTMLButtonElement>("[role=tab]")[n]?.focus();
-  };
-
   return (
     <section id="services" className="bg-white text-ink" aria-labelledby="services-title">
-      <div className="mx-auto max-w-[1680px] px-[var(--gutter)] py-24 md:py-36">
+      <div className="mx-auto max-w-[1680px] px-[var(--gutter)] pb-16 pt-24 md:pb-24 md:pt-36">
         <div className="grid gap-8 md:grid-cols-12 md:items-end">
           <div className="md:col-span-8">
             <Eyebrow n={t.eyebrow[0]}>{t.eyebrow[1]}</Eyebrow>
@@ -80,182 +69,87 @@ export function IntegratedServices() {
             {t.lede}
           </p>
         </div>
+      </div>
 
-        <div ref={tabsRef} role="tablist" aria-label={t.eyebrow[1]} className="svc-tabs mt-14" onKeyDown={onKey}>
-          {t.items.map((x) => (
-            <button
-              key={x.id}
-              type="button"
-              role="tab"
-              id={`svc-tab-${x.id}`}
-              aria-selected={active === x.id}
-              aria-controls="svc-panel"
-              tabIndex={active === x.id ? 0 : -1}
-              onClick={() => setActive(x.id)}
-              className="svc-tab"
-            >
-              <span className="svc-mini" aria-hidden key={active === x.id ? "on" : "off"}>
-                <ServiceSchematic id={x.id} lang={lang} />
-              </span>
-              <span>{x.n}</span>
-              <span>{x.name}</span>
-            </button>
-          ))}
-        </div>
-
-        <div key={item.id} id="svc-panel" role="tabpanel" aria-labelledby={`svc-tab-${item.id}`} className="svc-panel mt-8">
-          {/* foto grande da cena + o desenho técnico se montando por cima */}
-          <figure>
-            <div className="plate svc-photo">
-              <Scene name={item.id} alt="" priority={false} />
-            </div>
-          </figure>
-
-          <div className="mt-10 grid gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-5">
-              <p className="text-[13px] text-ink-3">
-                {t.providerLabel} <span className="font-medium text-ink">{item.provider}</span>
-              </p>
-              <h3 className="display mt-4 text-[clamp(32px,3.2vw,54px)] text-ink">{item.title}</h3>
-              <p className="mt-5 max-w-[46ch] text-[17px] leading-relaxed text-ink-2">{item.body}</p>
-              <div className="mt-8 flex flex-wrap items-center gap-5">
-                <button type="button" onClick={() => requestService(item.id)} className="cta cta-primary">
-                  {t.cta}
-                  <span className="arrow" aria-hidden>
-                    →
+      {/* um painel por serviço, cada um com a sua cor; grudam no topo e o
+          próximo sobe por cima (ref. petesena.com, seção 3) */}
+      <div className="svc-stack">
+        {t.items.map((item) => (
+          <article key={item.id} id={`svc-${item.id}`} className={`svc-card svc-${item.id}`} aria-labelledby={`svc-h-${item.id}`}>
+            <div className="mx-auto grid h-full max-w-[1680px] gap-8 px-[var(--gutter)] py-10 md:py-14 lg:grid-cols-12 lg:gap-10">
+              <div className="flex min-w-0 flex-col lg:col-span-6">
+                <div className="flex items-start justify-between gap-6">
+                  <div>
+                    <p className="svc-n">{item.n}</p>
+                    <h3 id={`svc-h-${item.id}`} className="svc-name">
+                      {item.name}
+                    </h3>
+                  </div>
+                  <span className="svc-glyph" data-reveal aria-hidden>
+                    <ServiceIcon id={item.id} />
                   </span>
+                </div>
+                <div className="plate svc-shot mt-6 md:mt-8">
+                  <Scene name={item.id} alt="" />
+                </div>
+              </div>
+
+              <div className="flex min-w-0 flex-col lg:col-span-5 lg:col-start-8">
+                <p className="svc-title">{item.title}</p>
+                <p className="svc-body mt-4">{item.body}</p>
+                <p className="mt-5 text-[13px] svc-mute">
+                  {t.providerLabel} <span className="font-medium">{item.provider}</span>
+                </p>
+
+                <p className="mt-8 text-[13px] svc-mute">{t.highlightsLabel}</p>
+                <ul className="svc-list mt-2">
+                  {item.highlights.map((h) => (
+                    <li key={h}>{h}</li>
+                  ))}
+                </ul>
+
+                <details className="scope svc-scope mt-1">
+                  <summary className="flex items-center justify-between py-3 text-[15px] font-medium">
+                    <span>
+                      {t.scopeLabel} <span className="svc-mute">({item.scope.length})</span>
+                    </span>
+                    <span aria-hidden className="scope-sign ml-auto text-[22px] font-light leading-none">
+                      +
+                    </span>
+                  </summary>
+                  <ul className="grid gap-x-6 pb-3 pt-1 sm:grid-cols-2">
+                    {item.scope.map((x) => (
+                      <li key={x} className="svc-mute py-1 text-[14px] leading-snug">
+                        {x}
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+
+                <button type="button" onClick={() => requestService(item.id)} className="svc-pill mt-8 lg:mt-auto">
+                  {t.cta}
+                  <span aria-hidden>→</span>
                 </button>
               </div>
             </div>
-
-            <div className="lg:col-span-6 lg:col-start-7">
-              <p className="eyebrow text-ink-3">{t.highlightsLabel}</p>
-              <ul className="mt-3 border-t border-rule">
-                {item.highlights.map((h) => (
-                  <li key={h} className="flex items-baseline gap-3 border-b border-rule py-3.5 text-[15px] text-ink">
-                    <span aria-hidden className="h-[6px] w-[6px] shrink-0 translate-y-[-2px] rounded-full bg-electric" />
-                    {h}
-                  </li>
-                ))}
-              </ul>
-
-              <details className="scope mt-6 border-b border-rule pb-1">
-                <summary className="flex items-center justify-between py-3 text-[15px] font-medium text-ink">
-                  <span>
-                    {t.scopeLabel} <span className="text-ink-3">({item.scope.length})</span>
-                  </span>
-                  <span aria-hidden className="scope-sign ml-auto text-[22px] font-light leading-none text-electric">
-                    +
-                  </span>
-                </summary>
-                <ul className="grid gap-x-6 pb-4 pt-1 sm:grid-cols-2">
-                  {item.scope.map((x) => (
-                    <li key={x} className="py-1.5 text-[14px] leading-snug text-ink-2">
-                      {x}
-                    </li>
-                  ))}
-                </ul>
-              </details>
-            </div>
-          </div>
-        </div>
+          </article>
+        ))}
       </div>
     </section>
   );
 }
 
-/* ------------------------------------------------------------------ 07 */
+/* ------------------------------------------------------------------ 02 */
+// Só o título e o texto da joint venture; as palavras se acendem com o scroll.
 export function TwoForces() {
   const { lang } = useApp();
   const t = CHAPTERS[lang].jv;
-  const L = t.gavea.items.length;
-  const R = t.mps.items.length;
-  const H = 420;
-  const ly = (i: number) => (H / L) * (i + 0.5);
-  const ry = (i: number) => (H / R) * (i + 0.5);
-
   return (
-    <section id="jv" className="bg-mineral text-ink" aria-labelledby="jv-title">
-      <div className="mx-auto max-w-[1680px] px-[var(--gutter)] py-24 md:py-36">
-        <div className="grid gap-8 md:grid-cols-12 md:items-end">
-          <div className="md:col-span-7">
-            <Eyebrow n={t.eyebrow[0]}>{t.eyebrow[1]}</Eyebrow>
-            <Title lines={t.title} id="jv-title" light className="text-[clamp(44px,6.4vw,112px)]" />
-          </div>
-          <p data-reveal style={rd(2)} className="lede text-ink-2 md:col-span-5">
-            {t.lede}
-          </p>
-        </div>
-
-        {/* as duas forças em imagem: infraestrutura (Gávea) e engenharia (MPS) */}
-        <div className="mt-14 grid gap-4 md:mt-20 md:grid-cols-2">
-          {(
-            [
-              ["jv-gavea", t.gavea.role],
-              ["jv-mps", t.mps.role],
-            ] as const
-          ).map(([img, role], i) => (
-            <figure key={img} data-reveal style={rd(i, 120)}>
-              <div className="plate relative aspect-[4/3] bg-black md:aspect-[16/11]">
-                <Scene name={img} alt="" />
-              </div>
-              <figcaption className="mt-4 flex items-baseline justify-between gap-4">
-                <span className="text-[19px] font-medium tracking-[-0.01em] text-ink">{i === 0 ? t.gavea.name : t.mps.name}</span>
-                <span className="text-[14px] text-ink-3">{role}</span>
-              </figcaption>
-            </figure>
-          ))}
-        </div>
-
-        {/* grade 3×2: cabeçalhos em cima, listas e linhas embaixo; no celular vira coluna única */}
-        <div className="mt-16 grid gap-x-0 gap-y-6 md:mt-24 lg:grid-cols-[minmax(0,1fr)_minmax(240px,420px)_minmax(0,1fr)]">
-          <div data-reveal className="order-1 lg:order-none">
-            <p className="text-[13px] text-ink-3 lg:text-right">{t.gavea.role}</p>
-            <h3 className="mt-3 flex lg:justify-end">
-              <img src="/assets/brand/partners/gavea-group-ink.webp" alt={t.gavea.name} width={1600} height={312} loading="lazy" className="h-[26px] w-auto md:h-[30px]" />
-            </h3>
-          </div>
-          <div aria-hidden className="hidden lg:block" />
-          <div data-reveal style={rd(1)} className="order-3 mt-6 lg:order-none lg:mt-0">
-            <p className="text-[13px] text-ink-3">{t.mps.role}</p>
-          </div>
-
-          <ul data-reveal className="order-2 border-t border-ink lg:order-none">
-            {t.gavea.items.map((x) => (
-              <li key={x} className="flex items-center border-b border-rule text-[16px] text-ink lg:justify-end" style={{ height: `${H / L}px` }}>
-                {x}
-              </li>
-            ))}
-          </ul>
-
-          {/* linhas que convergem para a MPG */}
-          <div className="relative hidden lg:block" style={{ height: `${H}px` }}>
-            <svg data-reveal className="jv-lines absolute inset-0 h-full w-full" viewBox={`0 0 400 ${H}`} preserveAspectRatio="none" fill="none" aria-hidden>
-              {t.gavea.items.map((_, i) => (
-                <path key={`g${i}`} pathLength={1} style={rd(i, 70)} d={`M0 ${ly(i)} C 130 ${ly(i)}, 120 ${H / 2}, 200 ${H / 2}`} stroke="var(--ink)" strokeOpacity="0.45" strokeWidth="1.2" vectorEffect="non-scaling-stroke" />
-              ))}
-              {t.mps.items.map((_, i) => (
-                <path key={`m${i}`} pathLength={1} style={rd(i, 70)} d={`M400 ${ry(i)} C 270 ${ry(i)}, 280 ${H / 2}, 200 ${H / 2}`} stroke="var(--electric)" strokeWidth="1.2" vectorEffect="non-scaling-stroke" />
-              ))}
-            </svg>
-            <div className="absolute left-1/2 top-1/2 grid h-[132px] w-[132px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-ink bg-ice">
-              <img src="/assets/brand/mpg-offshore-color.webp" alt="MPG Offshore" width={720} height={308} className="h-auto w-[96px]" />
-            </div>
-          </div>
-
-          <ul data-reveal style={rd(1)} className="order-4 border-t border-electric lg:order-none">
-            {t.mps.items.map((x) => (
-              <li key={x} className="flex items-center border-b border-rule text-[16px] text-ink" style={{ height: `${H / R}px` }}>
-                {x}
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        <div data-reveal className="mx-auto mt-16 max-w-[760px] border-t border-ink pt-8 text-center md:mt-20">
-          <p className="text-[13px] text-ink-3">{t.mpg.role}</p>
-          <p className="display mt-3 text-[clamp(26px,2.6vw,44px)] text-ink">{t.mpg.body}</p>
-        </div>
+    <section id="jv" className="bg-white text-ink" aria-labelledby="jv-title">
+      <div className="mx-auto max-w-[1680px] px-[var(--gutter)] pb-32 pt-28 md:pb-48 md:pt-44">
+        <Eyebrow n={t.eyebrow[0]}>{t.eyebrow[1]}</Eyebrow>
+        <Title lines={t.title} id="jv-title" light className="text-[clamp(44px,6.4vw,112px)]" />
+        <ScrollRevealText key={lang} body={t.story} className="jv-story mt-14 md:mt-24" from="#c9cfd6" to="var(--ink)" />
       </div>
     </section>
   );
@@ -395,7 +289,7 @@ export function ProvenExperience({ logos }: { logos: LocalLogos }) {
           <p className="eyebrow text-ink-3 md:col-span-3">{t.partnersTitle}</p>
           <ul className="flex flex-wrap items-center gap-x-12 gap-y-6 md:col-span-9">
             <li>
-              <img src="/assets/brand/partners/gavea-group-ink.webp" alt="Gávea Group" width={1600} height={312} loading="lazy" className="h-[22px] w-auto" />
+              <img src="/assets/brand/partners/gavea-group-ink.webp" alt="GAVEA GROUP" width={1600} height={312} loading="lazy" className="h-[22px] w-auto" />
             </li>
             <li className="text-[19px] font-medium tracking-[-0.01em] text-ink">Marine Power Services</li>
             <li>
@@ -502,7 +396,7 @@ export function SiteFooter() {
             <div className="flex items-center gap-8">
               <img src="/assets/brand/mpg-offshore-color.webp" alt="MPG Offshore, JV Gavea | Marine Power" width={720} height={308} loading="lazy" className="h-[72px] w-auto" />
               <span aria-hidden className="h-10 w-px bg-rule" />
-              <img src="/assets/brand/partners/gavea-group-ink.webp" alt="Gávea Group" width={1600} height={312} loading="lazy" className="h-[18px] w-auto" />
+              <img src="/assets/brand/partners/gavea-group-ink.webp" alt="GAVEA GROUP" width={1600} height={312} loading="lazy" className="h-[18px] w-auto" />
             </div>
             <p className="mt-6 max-w-[38ch] text-[15px] leading-relaxed text-ink-2">{t.tagline}</p>
           </div>

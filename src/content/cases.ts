@@ -1,4 +1,4 @@
-// Base de cases (V03). Fonte única: apresentação MPG Offshore · Gávea, p.3.
+// Base de cases (V03). Fonte única: apresentação MPG Offshore · GAVEA GROUP, p.3.
 // Cada registro guarda só o que a página diz. Sem resultados, métricas, datas
 // ou imagens. Empresa executora e autorização: a confirmar caso a caso.
 //

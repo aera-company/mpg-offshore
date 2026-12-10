@@ -1521,17 +1521,50 @@ html.reveal-on .jv-lines:not(.is-in) .jv-node {
   border: 1px solid var(--rule);
   border-radius: 3px;
   background: #fff;
-  opacity: 0.55;
-  transition: opacity 0.3s ease, border-color 0.3s ease;
+  transition: color 0.3s ease, border-color 0.3s ease;
 }
 .svc-tab[aria-selected="true"] .svc-mini,
 .svc-tab:hover .svc-mini {
   opacity: 1;
   border-color: rgba(23, 91, 196, 0.45);
 }
-.svc-mini .tag,
-.svc-mini svg > g:first-child {
-  display: none;
+.svc-mini {
+  padding: 8px 10px;
+  color: var(--ink-3);
+}
+.svc-tab[aria-selected="true"] .svc-mini,
+.svc-tab:hover .svc-mini {
+  color: var(--ink);
+}
+.svc-icon .acc {
+  stroke: var(--electric);
+}
+.svc-icon .dash {
+  opacity: 0.5;
+}
+.svc-icon .ln {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+.svc-tab[aria-selected="true"] .svc-icon .ln {
+  animation: icon-draw 1.1s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+.svc-tab[aria-selected="true"] .svc-icon .acc {
+  animation-delay: 0.35s;
+}
+@keyframes icon-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+/* 02 · texto da JV que se acende palavra a palavra */
+.jv-story p {
+  max-width: 30ch;
+  font-size: clamp(30px, 3.9vw, 64px) !important;
+  font-weight: 500;
+  line-height: 1.12 !important;
+  letter-spacing: -0.035em;
 }
 @media (max-width: 767px) {
   .svc-mini {
@@ -1638,6 +1671,280 @@ html.reveal-on .jv-lines:not(.is-in) .jv-node {
   .p05-count span {
     color: var(--ink);
   }
+}
+
+/* ================================================================
+   V04.3 · hero em profundidade (ref. petesena.com)
+   ================================================================ */
+.dh {
+  position: relative;
+  height: 260vh;
+  background: #05080b;
+}
+.dh-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+}
+.dh-space {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+/* halo escuro atrás do texto para a leitura nunca depender das imagens */
+.dh-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(ellipse 46% 40% at 50% 52%, rgba(5, 8, 11, 0.92), rgba(5, 8, 11, 0) 100%);
+}
+.dh-tile {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #0e151d;
+  will-change: transform, opacity;
+}
+.dh-tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* imagens oficiais em fundo branco: mostra a peça inteira */
+.dh-tile img[src*="/equipment/"] {
+  object-fit: contain;
+  background: #fff;
+  padding: 6%;
+}
+.dh-copy {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 72px var(--gutter) 40px;
+  text-align: center;
+  pointer-events: none;
+}
+.dh-copy a,
+.dh-copy button {
+  pointer-events: auto;
+}
+.dh-copy h1 {
+  line-height: 0.9;
+  transform-origin: 50% 50%;
+  text-shadow: 0 2px 40px rgba(5, 8, 11, 0.6);
+}
+.dh-jv {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 12px;
+  margin-bottom: 26px;
+  font-size: 13px;
+  color: var(--titanium);
+}
+.dh-late {
+  margin-top: 28px;
+  opacity: 0.35;
+}
+.dh-cue {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  z-index: 3;
+  display: flex;
+  transform: translateX(-50%);
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+}
+@media (max-width: 767px) {
+  .dh-desk {
+    display: none;
+  }
+  .dh-tile {
+    width: 34vw !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dh {
+    height: 100svh;
+  }
+  .dh-late {
+    opacity: 1;
+  }
+}
+
+/* ================================================================
+   V04.4 · serviços em painéis empilhados com cor própria
+   (ref. petesena.com, seção 3)
+   ================================================================ */
+.svc-card {
+  --bg: var(--ice);
+  --fg: var(--ink);
+  --mute: var(--ink-3);
+  --line: rgba(11, 19, 29, 0.14);
+  --acc: var(--electric);
+  --pill-bg: var(--ink);
+  --pill-fg: var(--ice);
+  position: relative;
+  background: var(--bg);
+  color: var(--fg);
+}
+.svc-engines {
+  --bg: #175bc4;
+  --fg: #fff;
+  --mute: rgba(255, 255, 255, 0.78);
+  --line: rgba(255, 255, 255, 0.26);
+  --acc: #fff;
+  --pill-bg: #fff;
+  --pill-fg: #0b131d;
+}
+.svc-turbo {
+  --bg: #0b131d;
+  --fg: #f5f6f7;
+  --mute: #a4adb7;
+  --line: rgba(245, 246, 247, 0.16);
+  --acc: #5b9bf0;
+  --pill-bg: #f5f6f7;
+  --pill-fg: #0b131d;
+}
+.svc-automation {
+  --bg: #103c39;
+  --fg: #e8e7e1;
+  --mute: rgba(232, 231, 225, 0.74);
+  --line: rgba(232, 231, 225, 0.2);
+  --acc: #e8e7e1;
+  --pill-bg: #e8e7e1;
+  --pill-fg: #103c39;
+}
+.svc-logistics {
+  --bg: #e87316;
+  --fg: #0b131d;
+  --mute: rgba(11, 19, 29, 0.74);
+  --line: rgba(11, 19, 29, 0.2);
+  --acc: #0b131d;
+  --pill-bg: #0b131d;
+  --pill-fg: #f5f6f7;
+}
+.svc-management {
+  --bg: #dde1e5;
+  --fg: #0b131d;
+  --mute: var(--ink-2);
+  --line: rgba(11, 19, 29, 0.14);
+  --acc: var(--electric);
+  --pill-bg: #0b131d;
+  --pill-fg: #f5f6f7;
+}
+@media (min-width: 1024px) {
+  .svc-card {
+    position: sticky;
+    top: 0;
+    min-height: 100svh;
+  }
+  .svc-card > div {
+    min-height: 100svh;
+    align-content: center;
+    padding-top: 96px;
+  }
+}
+.svc-n {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: var(--mute);
+}
+.svc-name {
+  margin-top: 10px;
+  font-size: clamp(34px, 3.6vw, 60px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+.svc-glyph {
+  display: block;
+  width: 88px;
+  height: 66px;
+  flex: none;
+  color: var(--fg);
+}
+.svc-card .svc-icon .acc {
+  stroke: var(--acc);
+}
+.svc-card .svc-icon .ln {
+  stroke-dasharray: 1;
+}
+.svc-glyph.is-in .svc-icon .ln {
+  animation: icon-draw 1.2s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+.svc-shot {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: rgba(0, 0, 0, 0.2);
+}
+@media (min-width: 1024px) {
+  .svc-shot {
+    aspect-ratio: auto;
+    flex: 1;
+    min-height: 320px;
+    max-height: 56svh;
+  }
+}
+.svc-title {
+  font-size: clamp(20px, 1.7vw, 26px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.svc-body {
+  max-width: 48ch;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--mute);
+}
+.svc-mute {
+  color: var(--mute);
+}
+.svc-list {
+  border-top: 1px solid var(--line);
+}
+.svc-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+}
+.svc-scope {
+  border-bottom: 1px solid var(--line);
+}
+.svc-scope .scope-sign {
+  color: var(--acc);
+}
+.svc-pill {
+  display: inline-flex;
+  align-self: stretch;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: var(--pill-bg);
+  color: var(--pill-fg);
+  font-size: 15px;
+  font-weight: 500;
+  transition: transform 0.3s ease;
+}
+.svc-pill:hover {
+  transform: translateY(-2px);
 }
 
 /* Fica por último de propósito: o data URL deste bloco faz o processador

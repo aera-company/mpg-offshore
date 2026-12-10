@@ -1,6 +1,6 @@
 // Conteúdo das seções institucionais (V03).
 // Fontes:
-// - "Mpg_gavea_.pdf" (apresentação MPG Offshore · Gávea Group + MPS, 10 p.) para
+// - "Mpg_gavea_.pdf" (apresentação MPG Offshore · GAVEA GROUP + MPS, 10 p.) para
 //   posicionamento, joint venture, serviços, histórico da MPS e cases;
 // - "MPI INTRODUCTION.pdf" (25/10/2025) para os números da Marine Power
 //   International, sempre separados e atribuídos à MPI.
@@ -11,15 +11,15 @@ import type { Lang } from "@/lib/catalog";
 export type ServiceId = "propulsion" | "engines" | "turbo" | "automation" | "logistics" | "management";
 export type Schematic = ServiceId;
 
-const SRC_SERVICES = "MPG Offshore · Gávea presentation, p.5";
+const SRC_SERVICES = "MPG Offshore · GAVEA GROUP presentation, p.5";
 
 const en = {
   about: {
     eyebrow: ["02", "Built for critical operations"],
     title: ["Engineering expertise.", "Operational strength."],
     lede: "Integrated technical and operational solutions for marine, offshore and energy industries.",
-    body: "MPG Offshore is a joint venture between Gávea Group and Marine Power Services (MPS). Maintenance, propulsion, engines, automation, logistics and shorebase, connected in one platform.",
-    source: "Source: MPG Offshore · Gávea presentation, p.1 and p.4.",
+    body: "MPG Offshore is a joint venture between GAVEA GROUP and Marine Power Services (MPS). Maintenance, propulsion, engines, automation, logistics and shorebase, connected in one platform.",
+    source: "Source: MPG Offshore · GAVEA GROUP presentation, p.1 and p.4.",
     territories: [
       { n: "01", t: "Parts & equipment", b: "OE spare parts and engine performance analysers, documented line by line.", href: "#products", cta: "Open the product explorer" },
       { n: "02", t: "Engineering & maintenance", b: "Propulsion, engines, turbochargers, automation and control.", href: "#services", cta: "See engineering services" },
@@ -47,7 +47,7 @@ const en = {
     cta: "Request this service",
     figureNote: "Illustrative image, AI-generated. Not a record of an MPG operation.",
     figureTag: "Illustrative",
-    source: "Source: MPG Offshore · Gávea presentation, p.4 to p.9. Commercial scope of each service is confirmed in your request.",
+    source: "Source: MPG Offshore · GAVEA GROUP presentation, p.4 to p.9. Commercial scope of each service is confirmed in your request.",
     items: [
       {
         id: "propulsion" as ServiceId,
@@ -148,7 +148,7 @@ const en = {
         name: "Logistics & shorebase",
         title: "From the quay to the operation.",
         body: "Mobilisation, storage, docking, handling, port support and supply chain integration.",
-        provider: "Gávea Group",
+        provider: "GAVEA GROUP",
         highlights: ["Mobilisation", "Storage and handling", "Port support"],
         scope: ["Mobilisation", "Storage", "Docking", "Handling", "Port support", "Supply chain integration"],
         page: "p.5",
@@ -169,9 +169,11 @@ const en = {
   jv: {
     eyebrow: ["02", "Joint venture"],
     title: ["Two forces.", "One operation."],
-    lede: "The operational capacity and infrastructure of Gávea Group, with the technical specialisation of Marine Power Services.",
+    lede: "The operational capacity and infrastructure of GAVEA GROUP, with the technical specialisation of Marine Power Services.",
+    story:
+      "The operational capacity and infrastructure of GAVEA GROUP, with the technical specialisation of Marine Power Services. One integrated operation: planning, mobilisation, technical execution, operational base and performance documentation.",
     gavea: {
-      name: "Gávea Group",
+      name: "GAVEA GROUP",
       role: "Infrastructure and operations",
       items: ["Logistics", "Terminals", "Shorebase", "Storage", "Offshore support", "Handling", "Operational integration"],
     },
@@ -185,12 +187,12 @@ const en = {
       role: "Integrated engineering and operational solutions",
       body: "Planning, mobilisation, technical execution, operational base and performance documentation.",
     },
-    source: "Source: MPG Offshore · Gávea presentation, p.4.",
+    source: "Source: MPG Offshore · GAVEA GROUP presentation, p.4.",
   },
   cases: {
     eyebrow: ["08", "Engineering in action"],
     title: ["Selected", "operations"],
-    lede: "Operations listed in the MPG Offshore · Gávea presentation. Executing company, scope and authorisation to be confirmed case by case.",
+    lede: "Operations listed in the MPG Offshore · GAVEA GROUP presentation. Executing company, scope and authorisation to be confirmed case by case.",
     preview: "Private preview. Client names are shown for internal review only and are not published.",
     featured: "Featured",
     index: "Index",
@@ -204,14 +206,14 @@ const en = {
     oemTitle: "Equipment and manufacturers referenced",
     oemNote: "Manufacturers are equipment references, not clients or partners.",
     photos: "Original project photography requested. No generated image is used as a record of these operations.",
-    source: "Source: MPG Offshore · Gávea presentation, p.3.",
+    source: "Source: MPG Offshore · GAVEA GROUP presentation, p.3.",
   },
   global: {
     eyebrow: ["09", "Experience & capabilities"],
     title: ["Fifteen years", "in critical operations"],
     lede: "Marine Power Services has worked for more than 15 years in the naval, offshore and energy markets, combining experience, engineering and technical excellence.",
     mpsLabel: "Marine Power Services (MPS)",
-    mpsSource: "Source: MPG Offshore · Gávea presentation, p.2.",
+    mpsSource: "Source: MPG Offshore · GAVEA GROUP presentation, p.2.",
     years: "15+",
     yearsLabel: "years of MPS in naval, offshore and energy",
     timeline: [
@@ -287,7 +289,7 @@ const en = {
     equipNote: "Manufacturers are equipment references, not clients or partners.",
     equipment: ["Wärtsilä", "MAN", "MaK", "Kawasaki", "ABB", "Bergen Engines", "Schottel", "Ulstein"],
     partnersTitle: "Joint venture partners",
-    source: "Source: MPG Offshore · Gávea presentation, p.2 and p.3.",
+    source: "Source: MPG Offshore · GAVEA GROUP presentation, p.2 and p.3.",
   },
   portfolio: {
     eyebrow: ["05", "Product portfolio"],
@@ -329,8 +331,8 @@ const pt: typeof en = {
     eyebrow: ["02", "Built for critical operations"],
     title: ["Experiência em engenharia.", "Força operacional."],
     lede: "Soluções técnicas e operacionais integradas para os setores marítimo, offshore e de energia.",
-    body: "A MPG Offshore é uma joint venture entre Gávea Group e Marine Power Services (MPS). Manutenção, propulsão, motores, automação, logística e shorebase conectados em uma plataforma única.",
-    source: "Fonte: apresentação MPG Offshore · Gávea, p.1 e p.4.",
+    body: "A MPG Offshore é uma joint venture entre GAVEA GROUP e Marine Power Services (MPS). Manutenção, propulsão, motores, automação, logística e shorebase conectados em uma plataforma única.",
+    source: "Fonte: apresentação MPG Offshore · GAVEA GROUP, p.1 e p.4.",
     territories: [
       { n: "01", t: "Peças e equipamentos", b: "Peças OE e analisadores de desempenho de motor, documentados linha a linha.", href: "#products", cta: "Abrir o product explorer" },
       { n: "02", t: "Engenharia e manutenção", b: "Propulsão, motores, turbocompressores, automação e controle.", href: "#services", cta: "Ver serviços de engenharia" },
@@ -358,7 +360,7 @@ const pt: typeof en = {
     cta: "Solicitar este serviço",
     figureNote: "Imagem ilustrativa, gerada por IA. Não é registro de operação da MPG.",
     figureTag: "Ilustrativa",
-    source: "Fonte: apresentação MPG Offshore · Gávea, p.4 a p.9. O escopo comercial de cada serviço é confirmado na sua solicitação.",
+    source: "Fonte: apresentação MPG Offshore · GAVEA GROUP, p.4 a p.9. O escopo comercial de cada serviço é confirmado na sua solicitação.",
     items: [
       {
         id: "propulsion",
@@ -459,7 +461,7 @@ const pt: typeof en = {
         name: "Logística e shorebase",
         title: "Do cais à operação.",
         body: "Mobilização, armazenagem, docagem, movimentação, suporte portuário e integração de cadeia.",
-        provider: "Gávea Group",
+        provider: "GAVEA GROUP",
         highlights: ["Mobilização", "Armazenagem e movimentação", "Suporte portuário"],
         scope: ["Mobilização", "Armazenagem", "Docagem", "Movimentação", "Suporte portuário", "Integração de cadeia"],
         page: "p.5",
@@ -480,9 +482,11 @@ const pt: typeof en = {
   jv: {
     eyebrow: ["02", "Joint venture"],
     title: ["Duas forças.", "Uma operação."],
-    lede: "A capacidade operacional e a infraestrutura do Gávea Group com a especialização técnica da Marine Power Services.",
+    lede: "A capacidade operacional e a infraestrutura do GAVEA GROUP com a especialização técnica da Marine Power Services.",
+    story:
+      "A capacidade operacional e a infraestrutura do GAVEA GROUP com a especialização técnica da Marine Power Services. Uma operação integrada: planejamento, mobilização, execução técnica, base operacional e documentação de performance.",
     gavea: {
-      name: "Gávea Group",
+      name: "GAVEA GROUP",
       role: "Infraestrutura e operação",
       items: ["Logística", "Terminais", "Shorebase", "Armazenagem", "Suporte offshore", "Movimentação", "Integração operacional"],
     },
@@ -496,12 +500,12 @@ const pt: typeof en = {
       role: "Soluções integradas de engenharia e operação",
       body: "Planejamento, mobilização, execução técnica, base operacional e documentação de performance.",
     },
-    source: "Fonte: apresentação MPG Offshore · Gávea, p.4.",
+    source: "Fonte: apresentação MPG Offshore · GAVEA GROUP, p.4.",
   },
   cases: {
     eyebrow: ["08", "Engineering in action"],
     title: ["Operações", "selecionadas"],
-    lede: "Operações citadas na apresentação MPG Offshore · Gávea. Empresa executora, escopo e autorização a confirmar caso a caso.",
+    lede: "Operações citadas na apresentação MPG Offshore · GAVEA GROUP. Empresa executora, escopo e autorização a confirmar caso a caso.",
     preview: "Prévia privada. Os nomes de clientes aparecem só para revisão interna e não são publicados.",
     featured: "Destaques",
     index: "Índice",
@@ -515,14 +519,14 @@ const pt: typeof en = {
     oemTitle: "Equipamentos e fabricantes referenciados",
     oemNote: "Fabricantes são referências de equipamento, não clientes nem parceiros.",
     photos: "Fotografias originais dos projetos solicitadas. Nenhuma imagem gerada é usada como registro destas operações.",
-    source: "Fonte: apresentação MPG Offshore · Gávea, p.3.",
+    source: "Fonte: apresentação MPG Offshore · GAVEA GROUP, p.3.",
   },
   global: {
     eyebrow: ["09", "Experience & capabilities"],
     title: ["Quinze anos em", "operações críticas"],
     lede: "A Marine Power Services atua há mais de 15 anos nos mercados naval, offshore e de energia, combinando experiência, engenharia e excelência técnica.",
     mpsLabel: "Marine Power Services (MPS)",
-    mpsSource: "Fonte: apresentação MPG Offshore · Gávea, p.2.",
+    mpsSource: "Fonte: apresentação MPG Offshore · GAVEA GROUP, p.2.",
     years: "15+",
     yearsLabel: "anos da MPS nos mercados naval, offshore e de energia",
     timeline: [
@@ -598,7 +602,7 @@ const pt: typeof en = {
     equipNote: "Fabricantes são referências de equipamento, não clientes nem parceiros.",
     equipment: ["Wärtsilä", "MAN", "MaK", "Kawasaki", "ABB", "Bergen Engines", "Schottel", "Ulstein"],
     partnersTitle: "Parceiros da joint venture",
-    source: "Fonte: apresentação MPG Offshore · Gávea, p.2 e p.3.",
+    source: "Fonte: apresentação MPG Offshore · GAVEA GROUP, p.2 e p.3.",
   },
   portfolio: {
     eyebrow: ["05", "Product portfolio"],

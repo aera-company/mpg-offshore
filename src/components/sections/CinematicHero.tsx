@@ -374,12 +374,12 @@ export function CinematicHero() {
             }}
             className="absolute inset-x-[var(--gutter)] bottom-[96px] will-change-transform md:bottom-[112px]"
           >
-            {/* as duas marcas da JV com peso equilibrado: logo oficial da Gávea Group
+            {/* as duas marcas da JV com peso equilibrado: logo oficial da GAVEA GROUP
                 e o nome da Marine Power Services (sem logo aprovado ainda) */}
             <p className="rise mb-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-[13px] text-titanium" style={{ animationDelay: "0.1s" }}>
               <span className="inline-block h-px w-10 bg-electric max-md:hidden" aria-hidden />
               <span>{t.jv}</span>
-              <img src="/assets/brand/partners/gavea-group-white.webp" alt="Gávea Group" width={1600} height={312} className="h-[15px] w-auto md:h-[18px]" />
+              <img src="/assets/brand/partners/gavea-group-white.webp" alt="GAVEA GROUP" width={1600} height={312} className="h-[15px] w-auto md:h-[18px]" />
               <span>{t.and}</span>
               <span className="font-medium tracking-[0.02em] text-ice">Marine Power Services</span>
             </p>

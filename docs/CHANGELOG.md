@@ -402,3 +402,12 @@ Preservados: hero e seu funcionamento, Precision in motion, Product Explorer (ca
 - Seção 05: texto preso e seis fotos de produto entrando uma a uma no scroll.
 - Logos em cor com zoom de 10% no hover.
 - Fotos de produto em fundo branco com contorno cinza (originais com fundo preto em `MPG/source/products-black-bg`).
+
+## 2026-12-10 · V04.3 Referência petesena.com
+
+- Hero nova (DepthHero): título central e imagens da operação avançando em profundidade no scroll. A hero 3D anterior (CinematicHero) segue no código, fora da página.
+- Header separado (SiteHeader).
+- Seção 02 só com título e o texto da JV, que se acende palavra a palavra no scroll.
+- Seção 03 em seis painéis de tela cheia com cor própria, empilhados no scroll (ref. seção 3 do petesena.com).
+- Ícones de serviço redesenhados (ServiceIcons).
+- GAVEA GROUP em todo o site (sem acento, caixa alta).
