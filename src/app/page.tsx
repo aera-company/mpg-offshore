@@ -13,13 +13,14 @@ import { localLogos } from "@/lib/local-logos";
 // 01 hero · 02 joint venture · 03 serviços integrados · 04 experiência ·
 // 05 portfólio e contato. Cases e logos de terceiros só na prévia privada.
 export default function Home() {
+  const logos = localLogos();
   return (
     <main>
       <CinematicHero />
       <TwoForces />
       <IntegratedServices />
-      <ProvenExperience logos={localLogos()} />
-      <PortfolioContact />
+      <ProvenExperience logos={logos} />
+      <PortfolioContact logos={logos} />
       <SiteFooter />
       <InquiryChip href="/products#rfq" />
     </main>

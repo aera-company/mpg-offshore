@@ -271,19 +271,6 @@ export function ProvenExperience({ logos }: { logos: LocalLogos }) {
           )}
         </div>
 
-        {/* fabricantes de referência */}
-        <div className="mt-16">
-          <div className="flex flex-wrap items-baseline justify-between gap-3">
-            <p className="eyebrow text-ink-3">{t.equipTitle}</p>
-            <p className="text-[13px] text-ink-3">{t.equipNote}</p>
-          </div>
-          <ul className="logo-wall mt-4">
-            {t.equipment.map((n) => (
-              <LogoCell key={n} name={n} src={findLogo(logos.manufacturers, n)} />
-            ))}
-          </ul>
-        </div>
-
         {/* parceiros da JV: as únicas marcas usadas como marca */}
         <div className="mt-16 grid gap-6 md:grid-cols-12 md:items-center">
           <p className="eyebrow text-ink-3 md:col-span-3">{t.partnersTitle}</p>
@@ -306,9 +293,10 @@ export function ProvenExperience({ logos }: { logos: LocalLogos }) {
 const QUICK_BRANDS = ["Wärtsilä", "MAN", "MaK", "Hyundai HiMSEN", "Yanmar", "IMES"];
 const QUICK_FAMILIES = ["heads", "pistons", "fuel", "bearings", "turbo", "analyzers"];
 
-export function PortfolioContact() {
+export function PortfolioContact({ logos }: { logos: LocalLogos }) {
   const { lang } = useApp();
   const t = CHAPTERS[lang].portfolio;
+  const x = CHAPTERS[lang].experience;
   const fam = (id: string) => families.find((f) => f.id === id)!.label[lang];
   return (
     <section id="portfolio" className="bg-white text-ink" aria-labelledby="portfolio-title">
@@ -332,6 +320,26 @@ export function PortfolioContact() {
           </div>
 
       </PortfolioReel>
+      {/* fabricantes de referência: faixa em loop logo abaixo das fotos */}
+      <div className="mx-auto max-w-[1680px] px-[var(--gutter)] pt-6 md:pt-10">
+        <div className="flex flex-wrap items-baseline justify-between gap-3">
+          <p className="eyebrow text-ink-3">{x.equipTitle}</p>
+          <p className="text-[13px] text-ink-3">{x.equipNote}</p>
+        </div>
+      </div>
+      <div className="marquee mt-5" aria-label={x.equipTitle}>
+        <ul className="marquee-track">
+          {[...x.equipment, ...x.equipment].map((n, i) => (
+            <li key={`${n}-${i}`} className="marquee-item" aria-hidden={i >= x.equipment.length}>
+              {LOGOS_ON && findLogo(logos.manufacturers, n) ? (
+                <img src={findLogo(logos.manufacturers, n)} alt={n} loading="lazy" decoding="async" />
+              ) : (
+                <span className="logo-word">{n}</span>
+              )}
+            </li>
+          ))}
+        </ul>
+      </div>
       <div className="mx-auto max-w-[1680px] px-[var(--gutter)] pb-20 pt-10 md:pt-16">
             <div className="grid gap-8 sm:grid-cols-2 lg:w-1/2">
               <div>
