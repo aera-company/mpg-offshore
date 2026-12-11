@@ -1,25 +1,28 @@
-import { HeroV05 } from "@/components/v05/HeroV05";
-import { JointVentureV05 } from "@/components/v05/JointVentureV05";
-import { ServicesShowcase } from "@/components/v05/ServicesShowcase";
-import { ExperienceV05 } from "@/components/v05/ExperienceV05";
-import { ContactV05, FooterV05, PortfolioV05, RequestPanel } from "@/components/v05/ClosingV05";
-import { V5_FONTS } from "@/lib/v05-fonts";
-import "@/styles/v05.css";
+import { CinematicHero } from "@/components/sections/CinematicHero";
+import { InquiryChip } from "@/components/catalog/RfqBuilder";
+import {
+  IntegratedServices,
+  PortfolioContact,
+  ProvenExperience,
+  SiteFooter,
+  TwoForces,
+} from "@/components/sections/Chapters";
+import { localLogos } from "@/lib/local-logos";
 
-// V05 · "Precision without compromise". A home vende, o catálogo (/products) resolve.
+// V04 · a home vende: cinco capítulos. O catálogo resolve: /products.
 // 01 hero · 02 joint venture · 03 serviços integrados · 04 experiência ·
-// 05 portfólio, contato e rodapé. A home V04 segue em /v04 para comparação.
+// 05 portfólio e contato. Cases e logos de terceiros só na prévia privada.
 export default function Home() {
+  const logos = localLogos();
   return (
-    <main className={`v5 ${V5_FONTS}`}>
-      <HeroV05 />
-      <JointVentureV05 />
-      <ServicesShowcase />
-      <ExperienceV05 />
-      <PortfolioV05 />
-      <ContactV05 />
-      <FooterV05 />
-      <RequestPanel />
+    <main>
+      <CinematicHero />
+      <TwoForces />
+      <IntegratedServices />
+      <ProvenExperience logos={logos} />
+      <PortfolioContact logos={logos} />
+      <SiteFooter />
+      <InquiryChip href="/products#rfq" />
     </main>
   );
 }

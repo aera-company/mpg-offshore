@@ -2,9 +2,7 @@ import type { Metadata } from "next";
 import { ProductsHeader } from "@/components/catalog/ProductsHeader";
 import { ProductExplorer } from "@/components/catalog/ProductExplorer";
 import { InquiryChip, RfqBuilder } from "@/components/catalog/RfqBuilder";
-import { FooterV05 } from "@/components/v05/ClosingV05";
-import { V5_FONTS } from "@/lib/v05-fonts";
-import "@/styles/v05.css";
+import { SiteFooter } from "@/components/sections/Chapters";
 
 export const metadata: Metadata = {
   title: "Product explorer · MPG Offshore",
@@ -13,16 +11,13 @@ export const metadata: Metadata = {
 };
 
 // V04 · o catálogo resolve: pesquisa técnica independente, clara e funcional.
-// V05: só os tokens (tipografia e cobalto) seguem o novo sistema; estrutura intacta.
 export default function ProductsPage() {
   return (
-    <main className={`bg-ice v5-tokens ${V5_FONTS}`}>
+    <main className="bg-ice">
       <ProductsHeader />
       <ProductExplorer />
       <RfqBuilder />
-      <div className="v5">
-        <FooterV05 />
-      </div>
+      <SiteFooter />
       <InquiryChip />
     </main>
   );
